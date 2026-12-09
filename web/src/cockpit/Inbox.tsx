@@ -12,7 +12,7 @@ import {
 } from "../lib/advisor";
 import { prefs } from "../lib/prefs";
 import type { EvidenceItem, EvidenceSource, ThreadSummary, ThreadView, TicketRecord } from "../lib/types";
-import { Button, Empty, MoodBadge, Notice, Pill, UrgencyBadge } from "../components/ui";
+import { Button, Empty, MaskedValue, MoodBadge, Notice, Pill, UrgencyBadge } from "../components/ui";
 import { useCockpit } from "./data";
 import { isTyping } from "./Layout";
 
@@ -405,7 +405,7 @@ export function Timeline({ thread, focus }: { thread: ThreadView; focus: Evidenc
                 <div className="mb-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[12px] text-fg-3">
                   <span className={`font-medium ${mine ? "text-accent" : "text-fg-2"}`}>{mine ? "Dealership" : "Customer"}</span>
                   <span className="inline-flex items-center gap-1">{m.channel === "whatsapp" ? <MessageCircle className="h-3 w-3" /> : <MessageSquare className="h-3 w-3" />}{m.channel === "whatsapp" ? "WhatsApp" : "SMS"}</span>
-                  {!mine && <span>{m.number}</span>}
+                  {!mine && <MaskedValue value={m.number} />}
                   {m.type === "voice_note_transcript" && <span className="inline-flex items-center gap-1 rounded-md bg-white/[0.07] px-1.5 text-fg-2"><Mic className="h-3 w-3" />Voice note</span>}
                   {m.type === "forwarded" && <span className="inline-flex items-center gap-1 rounded-md bg-white/[0.07] px-1.5 text-fg-2"><Forward className="h-3 w-3" />Forwarded</span>}
                   <span>{fmtTime(m.ts)}</span>

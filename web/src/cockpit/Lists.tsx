@@ -1,4 +1,4 @@
-import { useEffect, useState, type ReactNode } from "react";
+import { Fragment, useEffect, useState, type ReactNode } from "react";
 import { Link, useLocation } from "react-router-dom";
 import {
   AlertTriangle, ArrowRight, CalendarCheck2, Check, CheckCheck, ClipboardCopy, Hourglass, MessageSquareQuote, ShieldAlert, Tag,
@@ -9,7 +9,7 @@ import {
   ESCALATION_LABEL, MANAGER_NOTICE, REQUEST_LABEL, SALES_STATUS, fmtTime, nextStepFor, priority, slotText, statusOf,
 } from "../lib/advisor";
 import type { AppointmentState, SalesOpportunity, SalesStatus, TicketRecord } from "../lib/types";
-import { Button, Card, Empty, Notice, PageBody, Pill, SectionHeader } from "../components/ui";
+import { Button, Card, Empty, MaskedValue, Notice, PageBody, Pill, SectionHeader } from "../components/ui";
 import { useCockpit } from "./data";
 
 const prio = (r: TicketRecord) => priority(r.ticket, r.handover, r.advice?.appointment);
@@ -288,7 +288,7 @@ function OpportunityCard({ r, o }: { r: TicketRecord; o: SalesOpportunity }) {
           </div>
           <dl className="divide-y divide-white/[0.06] self-start rounded-xl border hairline px-4 py-1">
             <Fact label="Customer" basis={o.customer_id ? "Dealership records" : "Not in records"}>{o.customer_id ?? "Not identified"}</Fact>
-            <Fact label="Contact" basis="Masked">{o.contact.length ? o.contact.join(", ") : "Not given"}</Fact>
+            <Fact label="Contact" basis="Masked">{o.contact.length ? o.contact.map((c, i) => <Fragment key={c}>{i > 0 && ", "}<MaskedValue value={c} /></Fragment>) : "Not given"}</Fact>
             <Fact label="Current vehicle" basis={o.vehicle ? basis(o.vehicle.basis) : "Not established"}>{o.vehicle ? [o.vehicle.value, o.vehicle.reg].filter(Boolean).join(" · ") : "Not known"}</Fact>
             <Fact label="Interest" basis="Servix worked out">{o.category_label}</Fact>
             <Fact label="Service side" basis="Unchanged">{REQUEST_LABEL[o.service_request] ?? o.service_request} · {statusOf(r.ticket, r.handover).label}</Fact>

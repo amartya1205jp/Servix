@@ -479,6 +479,29 @@ try {
     assert((await text()).includes("Service appointment"), "D015 service request kept");
   });
 
+  await check("masked phone numbers: even CSS dots, last four digits, accessible label (sales card and conversation)", async () => {
+    const inspect = (sel) => js(`(() => { const all = [...document.querySelectorAll(${JSON.stringify(sel)})];
+      if (!all.length) return null;
+      return all.map((v) => { const dots = [...v.querySelectorAll(".mask-dots > span")]; const r = dots.map((d) => d.getBoundingClientRect());
+        const gaps = r.slice(1).map((b, i) => +(b.left - r[i].right).toFixed(2));
+        return { dots: dots.length, sizes: [...new Set(r.map((b) => b.width.toFixed(2) + "x" + b.height.toFixed(2)))], gaps: [...new Set(gaps)],
+          glyphs: v.textContent.includes("•"), digits: (v.textContent.match(/\\d{4}$/) || [""])[0],
+          label: v.parentElement.querySelector(".sr-only")?.textContent || "" }; }); })()`);
+    await open("/app/sales");
+    const sales = await inspect('[data-opportunity] [data-testid="masked-value"]');
+    await open("/app/inbox/D047");
+    const timeline = await inspect('ol [data-testid="masked-value"]');
+    for (const [where, list] of [["sales card", sales], ["conversation header", timeline]]) {
+      assert(list && list.length, `${where}: no masked value rendered`);
+      for (const v of list) {
+        assert(v.dots === 6 && v.sizes.length === 1 && v.gaps.length === 1, `${where}: uneven dots ${JSON.stringify(v)}`);
+        assert(!v.glyphs && /^\d{4}$/.test(v.digits), `${where}: glyphs or digits wrong ${JSON.stringify(v)}`);
+        assert(new RegExp("phone number ending in " + v.digits).test(v.label), `${where}: accessible label ${v.label}`);
+      }
+    }
+    assert(!/\+91\d{10}|\b[6-9]\d{9}\b/.test(await text()), "a full phone number is visible");
+  });
+
   await check("sales: follow-up actions update status, counts and wording; summary copies exactly", async () => {
     await send("Browser.grantPermissions", { origin: new URL(BASE).origin, permissions: ["clipboardReadWrite", "clipboardSanitizedWrite"] });
     await send("Emulation.setFocusEmulationEnabled", { enabled: true });

@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import { Loader2 } from "lucide-react";
 import { toneClasses, type Tone } from "../lib/advisor";
 
@@ -105,6 +105,24 @@ export function UrgencyBadge({ value }: { value: string }) {
 }
 export function MoodBadge({ value }: { value: string }) {
   return <MetaBadge testId="mood-badge" style={MOOD_STYLE[value] ?? [value, MOOD_STYLE.neutral[1]]} />;
+}
+
+// Masked values arrive from the server already masked ("••••••3852"); the full number never reaches the browser.
+// The bullet character is a small, low-set glyph in Inter (about 4.4 px of ink in a 7.9 px advance at 14 px, with its
+// centre ~1 px below the digits' centre), so a run of them looks loose and misaligned. Each run is drawn instead as
+// evenly sized CSS dots (.mask-dots in index.css) centred on the digits, and announced as "phone number ending in …".
+export function MaskedValue({ value }: { value: string }) {
+  const spoken = value.replace(/•+(\d+)/g, "phone number ending in $1").replace(/•+/g, "hidden digits");
+  return (
+    <span className="whitespace-nowrap">
+      <span className="sr-only">{spoken}</span>
+      <span aria-hidden="true" data-testid="masked-value">
+        {value.split(/(•+)/).map((part, i) => /^•+$/.test(part)
+          ? <span key={i} className="mask-dots" data-dots={part.length}>{Array.from({ length: part.length }, (_, k) => <span key={k} />)}</span>
+          : <Fragment key={i}>{part}</Fragment>)}
+      </span>
+    </span>
+  );
 }
 
 export function Kbd({ children }: { children: ReactNode }) {
