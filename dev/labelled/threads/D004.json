@@ -1,0 +1,43 @@
+{
+  "thread_id": "D004",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-13T12:30:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917362694554",
+      "ts": "2027-01-13T12:20:00+05:30",
+      "type": "text",
+      "text": "Seltos ki service due hai, 19th shaam ko slot milega?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+917362694554",
+      "ts": "2027-01-13T12:24:00+05:30",
+      "type": "text",
+      "text": "Yes sir, 19 Jan evening available. Booking kar dein?"
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917362694554",
+      "ts": "2027-01-13T12:28:00+05:30",
+      "type": "text",
+      "text": "haan please. aur ek baat, gaadi 74k cross kar gayi hai, extended warranty le sakte hai kya abhi? kitne ka padega"
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+917362694554",
+      "ts": "2027-01-13T12:30:00+05:30",
+      "type": "text",
+      "text": "Booked sir. Warranty details hum share karte hai."
+    }
+  ]
+}

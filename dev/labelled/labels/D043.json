@@ -1,0 +1,36 @@
+{
+  "thread_id": "D043",
+  "expected": {
+    "customer_id": "C0035",
+    "intent": "status_query",
+    "vehicle": {
+      "model": "Maruti Brezza",
+      "reg_number": "AP28JN4195"
+    },
+    "issue_category": "none",
+    "urgency": "medium",
+    "mood": "positive",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "two_vehicles",
+    "dealer_replies"
+  ],
+  "notes": "Brezza job J95220 ready_for_delivery. Weekend = medium."
+}

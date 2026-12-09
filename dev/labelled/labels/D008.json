@@ -1,0 +1,36 @@
+{
+  "thread_id": "D008",
+  "expected": {
+    "customer_id": "C0029",
+    "intent": "status_query",
+    "vehicle": {
+      "model": "Hyundai Verna",
+      "reg_number": "KA03JT8341"
+    },
+    "issue_category": "none",
+    "urgency": "high",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "two_vehicles",
+    "voice_note"
+  ],
+  "notes": "Verna job J92109 in_progress. Needs it tomorrow = high. 'kal subah' is a deadline, not a slot request."
+}

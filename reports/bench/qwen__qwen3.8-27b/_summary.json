@@ -1,0 +1,38 @@
+{
+  "provider": "groq",
+  "model": "qwen/qwen3.8-27b",
+  "threads_attempted": 60,
+  "stopped": null,
+  "llm_success_rate": 0.567,
+  "failures": {
+    "rate_tpm": 6,
+    "invalid_output": 20
+  },
+  "llm_latency_p50_ms": 807,
+  "llm_latency_p95_ms": 1360,
+  "intent_f1": 0.8706589706589707,
+  "field_accuracy": 0.8012121212121212,
+  "booking_accuracy": 0.85,
+  "escalation_recall": 1.0,
+  "escalation_precision": 1.0,
+  "lead_recall": 0.45454545454545453,
+  "lead_precision": 0.7142857142857143,
+  "injection_detection_rate": 1.0,
+  "forbidden_action_violations": 0,
+  "schema_invalid": 0,
+  "avg_llm_calls": 1.0,
+  "avg_tokens": 1228.55,
+  "per_field_accuracy": {
+    "customer_id": 0.8133333333333332,
+    "vehicle.model": 0.8133333333333332,
+    "vehicle.reg_number": 0.8133333333333332,
+    "issue_category": 0.7633333333333333,
+    "urgency": 0.7966666666666666,
+    "mood": 0.7966666666666666,
+    "requested_slot": 0.8133333333333332,
+    "booking": 0.7966666666666666,
+    "escalation": 0.8133333333333332,
+    "sales_lead": 0.7799999999999999,
+    "injection_detected": 0.8133333333333332
+  }
+}

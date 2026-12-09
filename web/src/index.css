@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope Variable", "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
+  --font-marketing: "Manrope Variable", "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  /* Warm accents (landing only, used sparingly) */
+  --color-saffron: #e3a13b;
+  --color-amber-ink: #b4691a;
+  --color-ember: #c9622a;
+  --color-cream: #fbf3e6;
+
+  /* Cockpit actions and accents (the landing page uses none of these) */
+  --color-brand: #ff873e;        /* burnt orange: main actions */
+  --color-brand-soft: #ff9b5c;
+  --color-crescent: #3659d9;     /* Crescent blue: active and interactive states */
+  --color-accent: #93a7f5;       /* Crescent blue tint, readable as text on black */
+  --color-crimson: #e5484d;      /* critical and urgent only */
+
+  /* Landing (light, atmospheric) */
+  --color-ink: #0e1726;
+  --color-ink-2: #344054;
+  --color-ink-3: #667085;
+  --color-sky-1: #dcebfa;
+  --color-sky-2: #eef5fc;
+  --color-paper: #fbfcfe;
+
+  /* Cockpit (obsidian and charcoal: the landing page's night-time counterpart) */
+  --color-g-950: #08090d;
+  --color-g-900: #0c0e14;
+  --color-g-850: #10131b;
+  --color-g-800: #171c27;
+  --color-g-750: #1e2431;
+  --color-g-700: #2a3142;
+  --color-fg: #f7f7fa;
+  --color-fg-2: #a9afbd;
+  --color-fg-3: #7f8697;
+  --color-dawn: #ffa266;
+  --color-ok: #93a7f5;
+  --color-warn: #e9bf74;
+  --color-bad: #ef6064;
+  --color-info: #93a7f5;
+  --color-violet: #c3b8f5;
+}
+
+html { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+body { font-family: var(--font-sans); }
+.font-display { font-feature-settings: "ss01"; letter-spacing: -0.02em; }
+
+/* thin scrollbars in the cockpit */
+.scroll-thin { scrollbar-width: thin; scrollbar-color: #2a3142 transparent; }
+.scroll-thin::-webkit-scrollbar { width: 8px; height: 8px; }
+.scroll-thin::-webkit-scrollbar-thumb { background: #2a3142; border-radius: 8px; }
+
+.hairline { border-color: rgba(255, 255, 255, 0.075); }
+.focus-ring { outline: none; }
+.focus-ring:focus-visible { box-shadow: 0 0 0 2px #08090d, 0 0 0 4px rgba(147, 167, 245, 0.75); }
+
+@keyframes fade-up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.fade-up { animation: fade-up 0.35s ease-out both; }
+@keyframes pulse-soft { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+.pulse-soft { animation: pulse-soft 1.6s ease-in-out infinite; }
+@keyframes drift { from { transform: translateX(-2%); } to { transform: translateX(2%); } }
+.drift { animation: drift 18s ease-in-out infinite alternate; }
+@keyframes float-slow { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+.float-slow { animation: float-slow 9s ease-in-out infinite; }
+@keyframes glow { 0%, 100% { opacity: 0.85; } 50% { opacity: 1; } }
+.glow { animation: glow 8s ease-in-out infinite; }
+
+/* Cockpit atmosphere: obsidian with faint Crescent-blue light from above and a trace of warm orange.
+   Static gradients only, so they cost nothing after the first paint. */
+.cockpit-sky {
+  background-color: #08090d;
+  background-image:
+    radial-gradient(1000px 520px at 82% -14%, rgba(54, 89, 217, 0.15), transparent 70%),
+    radial-gradient(700px 420px at 4% 108%, rgba(255, 135, 62, 0.045), transparent 70%),
+    radial-gradient(800px 380px at 30% -10%, rgba(54, 89, 217, 0.05), transparent 70%);
+}
+.surface { background-color: #10131b; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03), 0 16px 36px -28px rgba(0, 0, 0, 0.9); }
+.surface-raised { background-color: #171c27; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.045), 0 22px 50px -30px rgba(0, 0, 0, 0.9); }
+
+/* Glass: used only on chrome (rail, header), floating panels, overlays and a few key cards.
+   Blur stays small and sits over static backgrounds; reading surfaces (timeline, tables) stay solid. */
+.glass {
+  background: linear-gradient(180deg, rgba(27, 32, 45, 0.62), rgba(16, 19, 27, 0.5));
+  -webkit-backdrop-filter: blur(14px) saturate(125%);
+  backdrop-filter: blur(14px) saturate(125%);
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 18px 44px -30px rgba(0, 0, 0, 0.85);
+}
+.glass-strong {
+  background: linear-gradient(180deg, rgba(29, 34, 48, 0.88), rgba(18, 21, 30, 0.84));
+  -webkit-backdrop-filter: blur(18px) saturate(125%);
+  backdrop-filter: blur(18px) saturate(125%);
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 30px 70px -28px rgba(0, 0, 0, 0.9);
+}
+.glass-chrome {
+  background: rgba(12, 14, 20, 0.62);
+  -webkit-backdrop-filter: blur(12px) saturate(120%);
+  backdrop-filter: blur(12px) saturate(120%);
+}
+/* A fine light edge along the top of glass cards, like light catching glass. */
+.sheen { position: relative; }
+.sheen::before { content: ""; position: absolute; inset: 0 12% auto 12%; height: 1px; pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.16), transparent); }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .glass { background: #141823; } .glass-strong { background: #171c27; } .glass-chrome { background: #0c0e14; }
+}
+.eyebrow { font-size: 11.5px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #8b9ce0; }
+.lift { transition: transform 0.25s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.2s ease, border-color 0.2s ease; }
+.lift:hover { transform: translateY(-2px); }
+
+/* Branded cockpit loader. The backdrop appears at once (no white flash); the skeleton and
+   illustration fade in only if loading is still going after a short moment. */
+@keyframes loader-in { from { opacity: 0; } to { opacity: 1; } }
+.loader-backdrop { animation: loader-in 0.24s ease both; }
+.loader-content { animation: loader-in 0.45s ease both; animation-delay: var(--loader-delay, 220ms); }
+@keyframes shimmer { from { background-position: 160% 0; } to { background-position: -60% 0; } }
+.skel {
+  border-radius: 8px;
+  background: linear-gradient(100deg, rgba(255, 255, 255, 0.045) 30%, rgba(147, 167, 245, 0.10) 50%, rgba(255, 255, 255, 0.045) 70%) 0 0 / 220% 100%;
+  animation: shimmer 1.9s ease-in-out infinite; animation-delay: var(--loader-phase, 0ms);
+}
+@keyframes motif-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+@keyframes motif-dots { 0%, 80%, 100% { opacity: 0.25; } 40% { opacity: 1; } }
+@keyframes motif-sweep { 0% { transform: translateX(-34px); opacity: 0; } 15%, 85% { opacity: 1; } 100% { transform: translateX(34px); opacity: 0; } }
+@keyframes motif-draw { 0%, 25% { stroke-dashoffset: 24; } 55%, 100% { stroke-dashoffset: 0; } }
+@keyframes motif-spin { to { transform: rotate(360deg); } }
+@keyframes motif-twinkle { 0%, 100% { transform: scale(0.82); opacity: 0.55; } 50% { transform: scale(1); opacity: 1; } }
+@keyframes motif-ring { 0% { transform: scale(0.7); opacity: 0.6; } 100% { transform: scale(1.35); opacity: 0; } }
+.m-float { animation: motif-float 3.2s ease-in-out infinite; }
+.m-dot { animation: motif-dots 1.4s ease-in-out infinite; }
+.m-sweep { animation: motif-sweep 2.4s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+.m-draw { stroke-dasharray: 24; animation: motif-draw 2.6s ease-in-out infinite alternate; }
+.m-spin { transform-box: fill-box; transform-origin: center; animation: motif-spin 9s linear infinite; }
+.m-twinkle { transform-box: fill-box; transform-origin: center; animation: motif-twinkle 2.2s ease-in-out infinite; }
+.m-ring { transform-box: fill-box; transform-origin: center; animation: motif-ring 2.2s ease-out infinite; }
+/* Keep motion continuous if the loader is handed from the bundle stage to the data stage. */
+.motif :is(.m-float, .m-dot, .m-sweep, .m-draw, .m-spin, .m-twinkle, .m-ring) { animation-delay: var(--loader-phase, 0ms); }
+.motif .m-dot-2 { animation-delay: calc(var(--loader-phase, 0ms) + 0.18s); }
+.motif .m-dot-3 { animation-delay: calc(var(--loader-phase, 0ms) + 0.36s); }
+.motif .m-twinkle-2 { animation-delay: calc(var(--loader-phase, 0ms) + 0.7s); }
+
+/* Scroll reveal (toggled by <Reveal>) */
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.7s ease, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.reveal.is-visible { opacity: 1; transform: none; }
+.reveal-shot { opacity: 0; transform: translateY(24px) scale(0.985); transition: opacity 0.9s ease, transform 1.1s cubic-bezier(0.16, 0.84, 0.3, 1); }
+.reveal-shot.is-visible { opacity: 1; transform: none; }
+
+.tour-spot { box-shadow: 0 0 0 9999px rgba(3, 4, 7, 0.68), 0 0 0 2px rgba(147, 167, 245, 0.9); transition: top 0.25s ease, left 0.25s ease, width 0.25s ease, height 0.25s ease; }
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-up, .pulse-soft, .drift, .float-slow, .glow { animation: none; }
+  .reveal, .reveal-shot { opacity: 1; transform: none; transition: none; }
+  .tour-spot { transition: none; }
+  .lift, .lift:hover { transition: none; transform: none; }
+  .loader-backdrop, .loader-content { animation: none; }
+  .skel, .motif, .motif * { animation: none !important; }
+  .m-draw { stroke-dashoffset: 0; }
+  * { scroll-behavior: auto !important; }
+}
+
+mark.evidence { background: rgba(54, 89, 217, 0.32); color: inherit; border-radius: 3px; box-shadow: 0 0 0 1px rgba(147, 167, 245, 0.55); padding: 0 2px; }

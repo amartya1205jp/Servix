@@ -1,0 +1,35 @@
+{
+  "thread_id": "D023",
+  "expected": {
+    "customer_id": "C0009",
+    "intent": "payment_query",
+    "vehicle": {
+      "model": "Tata Nexon",
+      "reg_number": "TN09EM7462"
+    },
+    "issue_category": "none",
+    "urgency": "medium",
+    "mood": "frustrated",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "dealer_replies"
+  ],
+  "notes": "Disputes pending 8400 as already paid. 'is hafte' = medium. Mildly frustrated, no escalation."
+}

@@ -1,0 +1,36 @@
+{
+  "thread_id": "D056",
+  "expected": {
+    "customer_id": "C0046",
+    "intent": "status_query",
+    "vehicle": {
+      "model": "Hyundai Creta",
+      "reg_number": "KA51VD6086"
+    },
+    "issue_category": "none",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "decoy",
+    "dealer_replies"
+  ],
+  "notes": "Open job J52443 awaiting_parts. Brother's new Seltos = decoy."
+}

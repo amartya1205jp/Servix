@@ -1,0 +1,43 @@
+{
+  "thread_id": "D078",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-12T22:15:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918633911267",
+      "ts": "2027-01-12T20:08:00+05:30",
+      "type": "text",
+      "text": "Hi, Baleno mein brake lagane pe cheee cheee awaaz aati hai. Brake toh theek lag raha hai bas awaaz irritating hai 😅 kal shaam ko slot hai?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918633911267",
+      "ts": "2027-01-12T20:31:00+05:30",
+      "type": "text",
+      "text": "Ji ma'am, kal 13 Jan evening available hai. Book kar du?"
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918633911267",
+      "ts": "2027-01-12T22:11:00+05:30",
+      "type": "text",
+      "text": "ek min, kal office mein late ho jayega. parso subah kar do, 9 baje tak chhod dungi"
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918633911267",
+      "ts": "2027-01-12T22:14:00+05:30",
+      "type": "text",
+      "text": "Noted ma'am, Thursday 14 morning 👍"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "thread_id": "D027",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-15T19:00:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918514816822",
+      "ts": "2027-01-15T18:50:00+05:30",
+      "type": "text",
+      "text": "Baleno ka part aaya kya? 3300 ka chhota sa part hai aur 1 hafta ho gaya"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918514816822",
+      "ts": "2027-01-15T18:55:00+05:30",
+      "type": "text",
+      "text": "Sir, part Monday tak expected hai."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918514816822",
+      "ts": "2027-01-15T18:58:00+05:30",
+      "type": "text",
+      "text": "Monday ok. Sach bolu toh is Baleno se thak gaya hu, har 2 mahine kuch na kuch. Exchange mein kitna doge iska?"
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918514816822",
+      "ts": "2027-01-15T19:00:00+05:30",
+      "type": "text",
+      "text": "Sir, sales team will share an exchange quote."
+    }
+  ]
+}

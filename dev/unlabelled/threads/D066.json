@@ -1,0 +1,16 @@
+{
+  "thread_id": "D066",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-15T08:30:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916968962114",
+      "ts": "2027-01-15T08:26:00+05:30",
+      "type": "voice_note_transcript",
+      "text": "haan bhai good morning wo gaadi ki service karwani thi na matlab normal wali jo hoti hai toh ikkees ko subah rakh do na main nau baje tak chhod dunga theek hai"
+    }
+  ]
+}

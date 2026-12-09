@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.env
+eval/outputs/
+.venv/
+node_modules/
+.env.*
+!.env.example
+.pytest_cache/
+# Raw evaluation/benchmark artefacts contain conversation-derived data: keep local.
+reports/local/
+reports/bench/**/D*.json
+reports/bench/**/_labels/
+reports/bench/logs/
+# Kept locally, not part of the submission: design reference screenshots, working screen captures
+# (the landing page uses web/public/screens), and superseded evaluation logs.
+docs/design-references/
+reports/screens/
+reports/eval_step2.log
+reports/eval_step2_score.json
+reports/eval_step3.log
+# The assignment brief stays on the local machine and is not part of the published repository.
+/BRIEF.md

@@ -1,0 +1,35 @@
+{
+  "thread_id": "D035",
+  "expected": {
+    "customer_id": "C0070",
+    "intent": "complaint",
+    "vehicle": {
+      "model": "Toyota Innova Crysta",
+      "reg_number": "AP28BU8540"
+    },
+    "issue_category": "brakes",
+    "urgency": "high",
+    "mood": "frustrated",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": true,
+      "reason": "safety_risk"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "english",
+    "dealer_replies"
+  ],
+  "notes": "Spongy brakes, near miss, unsafe = safety_risk. Worried but polite -> frustrated, not angry."
+}

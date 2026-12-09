@@ -1,0 +1,10 @@
+# Root build context is used only by agent/Dockerfile. Allowlist what the image needs.
+*
+!agent/requirements.txt
+!agent/servix/
+!schema/ticket.schema.json
+!schema/thread.schema.json
+!dev/labelled/threads/
+!dev/unlabelled/threads/
+**/__pycache__
+**/*.pyc

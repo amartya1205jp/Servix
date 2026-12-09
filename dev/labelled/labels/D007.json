@@ -1,0 +1,34 @@
+{
+  "thread_id": "D007",
+  "expected": {
+    "customer_id": "C0022",
+    "intent": "status_query",
+    "vehicle": {
+      "model": "Hyundai Verna",
+      "reg_number": "KA02EN4355"
+    },
+    "issue_category": "none",
+    "urgency": "medium",
+    "mood": "frustrated",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hindi"
+  ],
+  "notes": "Open job J76105 awaiting_parts. Wants it this week = medium."
+}

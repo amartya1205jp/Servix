@@ -1,0 +1,36 @@
+{
+  "thread_id": "D049",
+  "expected": {
+    "customer_id": "C0003",
+    "intent": "insurance_renewal",
+    "vehicle": {
+      "model": "Tata Nexon",
+      "reg_number": "AP28SM2908"
+    },
+    "issue_category": "none",
+    "urgency": "high",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "new_car"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "hidden_lead",
+    "dealer_replies"
+  ],
+  "notes": "Policy expired 2027-01-07 (matches DB), wants it today = high. EV test drive = new_car lead."
+}

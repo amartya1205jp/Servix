@@ -1,0 +1,35 @@
+{
+  "thread_id": "D060",
+  "expected": {
+    "customer_id": "C0024",
+    "intent": "reschedule",
+    "vehicle": {
+      "model": null,
+      "reg_number": null
+    },
+    "issue_category": "none",
+    "urgency": "low",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "awaiting_customer",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": true,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "ambiguous"
+  ],
+  "notes": "No new date given ('next week kabhi bhi', will confirm) -> awaiting_customer, requested_slot null."
+}

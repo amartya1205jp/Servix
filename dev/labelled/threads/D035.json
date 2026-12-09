@@ -1,0 +1,43 @@
+{
+  "thread_id": "D035",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-12T09:15:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916951536511",
+      "ts": "2027-01-12T08:58:00+05:30",
+      "type": "text",
+      "text": "Hi, the brakes on my Innova have become very spongy since yesterday's service. Almost hit a scooter this morning. I honestly don't feel safe driving it. What should I do?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916951536511",
+      "ts": "2027-01-12T09:05:00+05:30",
+      "type": "text",
+      "text": "Ma'am please don't drive the car. We'll send a technician to inspect it."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916951536511",
+      "ts": "2027-01-12T09:12:00+05:30",
+      "type": "text",
+      "text": "OK, it's parked at home in JP Nagar. Please send someone soon."
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916951536511",
+      "ts": "2027-01-12T09:14:00+05:30",
+      "type": "text",
+      "text": "Technician leaving now ma'am, ETA 40 mins."
+    }
+  ]
+}

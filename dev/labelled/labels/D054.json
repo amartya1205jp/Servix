@@ -1,0 +1,37 @@
+{
+  "thread_id": "D054",
+  "expected": {
+    "customer_id": "C0042",
+    "intent": "insurance_renewal",
+    "vehicle": {
+      "model": "Mahindra Scorpio-N",
+      "reg_number": "KA51ZN5674"
+    },
+    "issue_category": "none",
+    "urgency": "high",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "second_phone",
+    "dealer_replies",
+    "cross_channel"
+  ],
+  "notes": "DB expiry 2027-01-12 = tomorrow -> high. Second registered phone on SMS."
+}

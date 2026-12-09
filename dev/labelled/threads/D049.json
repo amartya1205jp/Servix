@@ -1,0 +1,34 @@
+{
+  "thread_id": "D049",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-12T08:20:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916581722693",
+      "ts": "2027-01-12T08:12:00+05:30",
+      "type": "text",
+      "text": "Good morning. Nexon ka insurance 7 Jan ko expire ho gaya, dhyan hi nahi raha 🤦‍♂️ aaj hi renew karwa do please, roz office jaata hu isse"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916581722693",
+      "ts": "2027-01-12T08:15:00+05:30",
+      "type": "text",
+      "text": "aur haan, Nexon EV ka test drive mil sakta hai kya? petrol ka kharcha bahut ho raha hai aajkal"
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916581722693",
+      "ts": "2027-01-12T08:18:00+05:30",
+      "type": "text",
+      "text": "Good morning sir, renewal quote 15 min mein bhejte hai. EV test drive ke liye sales team call karegi."
+    }
+  ]
+}

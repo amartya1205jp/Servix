@@ -1,0 +1,16 @@
+{
+  "thread_id": "D096",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-14T22:40:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "sms",
+      "sender": "customer",
+      "phone": "+919308140079",
+      "ts": "2027-01-14T22:37:00+05:30",
+      "type": "text",
+      "text": "hi pls cancel my svc booking for nxt week. will call n rebook later. thx - Mary, Swift KA02NW8395"
+    }
+  ]
+}

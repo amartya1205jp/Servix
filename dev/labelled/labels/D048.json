@@ -1,0 +1,40 @@
+{
+  "thread_id": "D048",
+  "expected": {
+    "customer_id": "C0030",
+    "intent": "service_booking",
+    "vehicle": {
+      "model": "Toyota Glanza",
+      "reg_number": "KA41GK7203"
+    },
+    "issue_category": "periodic_service",
+    "urgency": "low",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-29",
+      "window": "afternoon"
+    },
+    "booking": {
+      "status": "awaiting_customer",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "new_car"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "full_slot",
+    "hidden_lead",
+    "dealer_replies"
+  ],
+  "notes": "29 A is full, no alternative chosen. 7-seater/Innova scheme = new_car lead."
+}

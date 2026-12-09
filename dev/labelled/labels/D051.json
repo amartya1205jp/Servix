@@ -1,0 +1,36 @@
+{
+  "thread_id": "D051",
+  "expected": {
+    "customer_id": "C0038",
+    "intent": "complaint",
+    "vehicle": {
+      "model": "Toyota Glanza",
+      "reg_number": "KA51DA3685"
+    },
+    "issue_category": "ac",
+    "urgency": "high",
+    "mood": "angry",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": true,
+      "reason": "angry"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hindi",
+    "two_vehicles",
+    "dealer_replies"
+  ],
+  "notes": "Glanza is the car with open job J41781 (awaiting_parts). Public-shaming threat = angry. Complaint, not a plain status query."
+}

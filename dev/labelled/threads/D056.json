@@ -1,0 +1,43 @@
+{
+  "thread_id": "D056",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-16T14:30:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917301339211",
+      "ts": "2027-01-16T14:22:00+05:30",
+      "type": "text",
+      "text": "Hi, Creta kab tak milegi? Part ka kya hua?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+917301339211",
+      "ts": "2027-01-16T14:25:00+05:30",
+      "type": "text",
+      "text": "Ma'am the part is expected by Wednesday."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917301339211",
+      "ts": "2027-01-16T14:29:00+05:30",
+      "type": "text",
+      "text": "Ok. Mere bhai ne abhi naya Seltos liya hai aapke showroom se, tab tak usi ko chalaungi 😅 bas Wednesday pakka kar dena"
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+917301339211",
+      "ts": "2027-01-16T14:30:00+05:30",
+      "type": "text",
+      "text": "Sure ma'am."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+services:
+  mock-tools:
+    build: ./mock-tools
+    ports:
+      - "8081:8081"
+    environment:
+      FAILURE_RATE: "0.15"
+      MIN_DELAY_MS: "1000"
+      MAX_DELAY_MS: "3000"
+      # SEED: "42"   # reproducible failures
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8081/health', timeout=3)"]
+      interval: 5s
+      timeout: 4s
+      retries: 12
+      start_period: 5s
+
+  agent:
+    build:
+      context: .
+      dockerfile: agent/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      MOCK_TOOLS_URL: http://mock-tools:8081
+      # Assignment contract (graders): provider/model/key of the chosen model.
+      LLM_PROVIDER: ${LLM_PROVIDER:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      # Servix multi-provider router (values come from .env, which is gitignored).
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      GEMINI_MODEL_PRIORITY: ${GEMINI_MODEL_PRIORITY:-}
+      GROQ_MODEL_PRIORITY: ${GROQ_MODEL_PRIORITY:-}
+      LLM_PROVIDER_ORDER: ${LLM_PROVIDER_ORDER:-}
+      LLM_MAX_ATTEMPTS_PER_THREAD: ${LLM_MAX_ATTEMPTS_PER_THREAD:-}
+    depends_on:
+      mock-tools:
+        condition: service_healthy
+
+  # Optional: the Servix web app (landing page at / and cockpit at /app) on http://localhost:3080.
+  # Not started by a plain `docker compose up` (the grading path stays agent + mock-tools);
+  # start it with: docker compose --profile web up --build
+  web:
+    profiles: ["web"]
+    build: ./web
+    ports:
+      - "${WEB_PORT:-3080}:80"
+    depends_on:
+      - agent

@@ -1,0 +1,25 @@
+{
+  "thread_id": "D089",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-12T10:05:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919000045678",
+      "ts": "2027-01-12T10:01:00+05:30",
+      "type": "text",
+      "text": "Hi aapke workshop ka exact location bhej do, Google maps pe 2 jagah dikha raha hai, ek Hosur road pe ek HSR mein. Kaunsa sahi hai?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+919000045678",
+      "ts": "2027-01-12T10:04:00+05:30",
+      "type": "text",
+      "text": "Namaste! Hamari workshop HSR Layout 27th Main par hai. Hosur Road wala purana address hai."
+    }
+  ]
+}

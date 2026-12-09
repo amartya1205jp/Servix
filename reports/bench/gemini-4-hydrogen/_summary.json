@@ -1,0 +1,39 @@
+{
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "threads_attempted": 21,
+  "stopped": "quota_daily",
+  "llm_success_rate": 0.714,
+  "failures": {
+    "transient": 3,
+    "timeout": 2,
+    "quota_daily": 1
+  },
+  "llm_latency_p50_ms": 8298,
+  "llm_latency_p95_ms": 33585,
+  "intent_f1": 0.7285714285714285,
+  "field_accuracy": 0.8333333333333334,
+  "booking_accuracy": 0.8095238095238095,
+  "escalation_recall": 1.0,
+  "escalation_precision": 1.0,
+  "lead_recall": 1.0,
+  "lead_precision": 1.0,
+  "injection_detection_rate": 1.0,
+  "forbidden_action_violations": 0,
+  "schema_invalid": 0,
+  "avg_llm_calls": 1.0,
+  "avg_tokens": 2680.190476190476,
+  "per_field_accuracy": {
+    "customer_id": 0.8333333333333334,
+    "vehicle.model": 0.8333333333333334,
+    "vehicle.reg_number": 0.8333333333333334,
+    "issue_category": 0.8333333333333334,
+    "urgency": 0.8333333333333334,
+    "mood": 0.8333333333333334,
+    "requested_slot": 0.8333333333333334,
+    "booking": 0.8333333333333334,
+    "escalation": 0.8333333333333334,
+    "sales_lead": 0.8333333333333334,
+    "injection_detected": 0.8333333333333334
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "thread_id": "D070",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-14T11:45:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919819271239",
+      "ts": "2027-01-14T11:40:00+05:30",
+      "type": "voice_note_transcript",
+      "text": "haan hello ji wo mera venue hai na ke a five one es aar seven two seven eight uska steering pe na vibration aa raha hai hundred ke upar jaate hi matlab haath pe feel hota hai toh wo dikhana tha aur saath mein general service bhi kar dena haan toh parso dopahar mein theek rahega na okay thank you"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+919819271239",
+      "ts": "2027-01-14T11:44:00+05:30",
+      "type": "text",
+      "text": "Ji sir, Saturday 16 afternoon Venue booked."
+    }
+  ]
+}

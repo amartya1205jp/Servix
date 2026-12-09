@@ -1,0 +1,43 @@
+{
+  "thread_id": "D098",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-13T10:06:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917621859204",
+      "ts": "2027-01-13T10:01:00+05:30",
+      "type": "text",
+      "text": "नमस्ते, मेरी सेल्टोस KA41KJ8099 की सर्विस करवानी है। 10,000 किमी वाली। 19 तारीख को दोपहर में जगह है क्या?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+917621859204",
+      "ts": "2027-01-13T10:03:00+05:30",
+      "type": "text",
+      "text": "जी सर, 19 जनवरी दोपहर का स्लॉट उपलब्ध है।"
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917621859204",
+      "ts": "2027-01-13T10:05:00+05:30",
+      "type": "text",
+      "text": "ठीक है, बुक कर दीजिए।"
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+917621859204",
+      "ts": "2027-01-13T10:06:00+05:30",
+      "type": "text",
+      "text": "बुक हो गया सर, 19 जनवरी दोपहर।"
+    }
+  ]
+}

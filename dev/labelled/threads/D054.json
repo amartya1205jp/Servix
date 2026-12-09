@@ -1,0 +1,43 @@
+{
+  "thread_id": "D054",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-11T18:30:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916765517423",
+      "ts": "2027-01-11T11:05:00+05:30",
+      "type": "text",
+      "text": "Hi, Scorpio-N ka insurance renewal karwana hai. Kya process hai?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916765517423",
+      "ts": "2027-01-11T11:20:00+05:30",
+      "type": "text",
+      "text": "Ma'am please share the reg number and previous policy copy."
+    },
+    {
+      "id": "m3",
+      "channel": "sms",
+      "sender": "customer",
+      "phone": "+919976814028",
+      "ts": "2027-01-11T18:26:00+05:30",
+      "type": "text",
+      "text": "Hi Sneha here, KA51ZN5674 Scorpio. Ye mera dusra number hai. Policy kal expire ho rahi hai, quote aaj hi bhej do please, copy mail kar di hai"
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916765517423",
+      "ts": "2027-01-11T18:30:00+05:30",
+      "type": "text",
+      "text": "Got it ma'am, sharing the quote shortly."
+    }
+  ]
+}

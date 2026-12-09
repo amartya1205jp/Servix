@@ -1,0 +1,4 @@
+# README.md keeps the starter kit's original CRLF line endings; CR at end of line is expected there.
+README.md whitespace=cr-at-eol
+# Verbatim terminal export of the AI development session: kept byte-for-byte, so whitespace checks do not apply.
+ai-logs/servix-development-session.txt -whitespace

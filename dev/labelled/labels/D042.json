@@ -1,0 +1,39 @@
+{
+  "thread_id": "D042",
+  "expected": {
+    "customer_id": "C0003",
+    "intent": "pickup_drop",
+    "vehicle": {
+      "model": "Tata Nexon",
+      "reg_number": "AP28SM2908"
+    },
+    "issue_category": "periodic_service",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-14",
+      "window": "morning"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0114M"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "extended_warranty"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "english",
+    "hidden_lead",
+    "dealer_replies"
+  ],
+  "notes": "Pickup Thu 14 10am -> morning, free."
+}

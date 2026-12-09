@@ -1,0 +1,25 @@
+{
+  "thread_id": "D044",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-15T14:20:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "sms",
+      "sender": "dealer",
+      "phone": "+918714160262",
+      "ts": "2027-01-14T18:00:00+05:30",
+      "type": "text",
+      "text": "Dear Mary, your Kia Seltos KA51XY6374 is booked for service on 16-Jan, morning. - Sharma Motors Service"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916397958356",
+      "ts": "2027-01-15T14:15:00+05:30",
+      "type": "voice_note_transcript",
+      "text": "haan hi main Mary bol rahi hoon Seltos wali ke a five one ex wai six three seven four mera service kal ka tha na wo hum log achanak bahar ja rahe hai toh usko agle hafte Wednesday ko kar do subah subah hi theek rahega aur haan ye mera doosra number hai"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "thread_id": "D053",
+  "expected": {
+    "customer_id": "C0055",
+    "intent": "reschedule",
+    "vehicle": {
+      "model": "Tata Punch",
+      "reg_number": "KA04GE6503"
+    },
+    "issue_category": "none",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-21",
+      "window": "afternoon"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0121A"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "accessories"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "hidden_lead",
+    "dealer_replies"
+  ],
+  "notes": "Wed 20 -> Thu 21 A (free). Alloys + seat covers = accessories."
+}

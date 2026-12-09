@@ -1,0 +1,34 @@
+{
+  "thread_id": "D062",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-15T13:15:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916413473543",
+      "ts": "2027-01-15T11:30:00+05:30",
+      "type": "text",
+      "text": "Hi, Scorpio ka kya status hai? aaj mil jayegi?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916413473543",
+      "ts": "2027-01-15T12:50:00+05:30",
+      "type": "text",
+      "text": "Good afternoon ma'am, aapki Scorpio-N (KA51RR1591) ready for delivery hai. Job J96832."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916413473543",
+      "ts": "2027-01-15T13:10:00+05:30",
+      "type": "text",
+      "text": "Great thanks! Kya aap drop kar sakte ho? Aaj shaam 6-7 baje, Indiranagar 100ft road. Main office se late aaungi"
+    }
+  ]
+}

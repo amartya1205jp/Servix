@@ -1,0 +1,16 @@
+{
+  "thread_id": "D092",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-13T10:20:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919000034567",
+      "ts": "2027-01-13T10:12:00+05:30",
+      "type": "voice_note_transcript",
+      "text": "hi yeah um this is Deepak I don't think I'm in your system yet uh I have a Toyota Innova Crysta ka zero three em see four four one one and um it's due for service can someone pick it up from Bellandur on uh Tuesday next week like morning-ish nine ten"
+    }
+  ]
+}

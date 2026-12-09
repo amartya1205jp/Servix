@@ -1,0 +1,39 @@
+{
+  "thread_id": "D015",
+  "expected": {
+    "customer_id": "C0052",
+    "intent": "service_booking",
+    "vehicle": {
+      "model": "Hyundai Venue",
+      "reg_number": "KA53XR3682"
+    },
+    "issue_category": "periodic_service",
+    "urgency": "low",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-25",
+      "window": "morning"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0125M"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "exchange"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "hidden_lead",
+    "dealer_replies"
+  ],
+  "notes": "Mon 25 morning free, 10 days = low. Asking trade-in value of own car = exchange lead."
+}

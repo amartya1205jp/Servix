@@ -1,0 +1,43 @@
+{
+  "thread_id": "D065",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-11T20:50:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919565814423",
+      "ts": "2027-01-11T20:33:00+05:30",
+      "type": "text",
+      "text": "नमस्ते। कल दोपहर इनोवा उठवा लीजिए, सर्विस ड्यू है। ड्राइवर छुट्टी पर है इस हफ्ते।"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+919565814423",
+      "ts": "2027-01-11T20:41:00+05:30",
+      "type": "text",
+      "text": "जी मैडम, कल दोपहर पिकअप हो जाएगा। पता बता दीजिए।"
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919565814423",
+      "ts": "2027-01-11T20:47:00+05:30",
+      "type": "text",
+      "text": "जेपी नगर 6th फेज़, 15th क्रॉस। गेट पर गार्ड को बोल दूँगी।"
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+919565814423",
+      "ts": "2027-01-11T20:50:00+05:30",
+      "type": "text",
+      "text": "ठीक है मैडम, कल दोपहर ड्राइवर आ जाएगा।"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "thread_id": "D016",
+  "expected": {
+    "customer_id": "C0060",
+    "intent": "status_query",
+    "vehicle": {
+      "model": "Toyota Innova Crysta",
+      "reg_number": "KA53DF5326"
+    },
+    "issue_category": "none",
+    "urgency": "high",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "two_vehicles"
+  ],
+  "notes": "Innova job J26758 ready_for_delivery. Wants it today = high."
+}

@@ -1,0 +1,43 @@
+{
+  "thread_id": "D055",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-16T12:30:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919294561846",
+      "ts": "2027-01-16T10:05:00+05:30",
+      "type": "text",
+      "text": "Can you pick up my Nexon tomorrow morning? Battery drains overnight, had to jumpstart twice this week"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+919294561846",
+      "ts": "2027-01-16T10:20:00+05:30",
+      "type": "text",
+      "text": "Sir, tomorrow is Sunday, workshop is closed. Earliest is Monday."
+    },
+    {
+      "id": "m3",
+      "channel": "sms",
+      "sender": "customer",
+      "phone": "+917212159540",
+      "ts": "2027-01-16T12:26:00+05:30",
+      "type": "text",
+      "text": "Karthik here (Nexon KA19YU5060), texting from my other number. OK Monday evening pickup then, after 5"
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+919294561846",
+      "ts": "2027-01-16T12:30:00+05:30",
+      "type": "text",
+      "text": "Done sir, Monday 18 evening pickup."
+    }
+  ]
+}

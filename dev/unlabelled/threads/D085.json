@@ -1,0 +1,43 @@
+{
+  "thread_id": "D085",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-13T11:40:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "sms",
+      "sender": "customer",
+      "phone": "+918236432491",
+      "ts": "2027-01-13T10:55:00+05:30",
+      "type": "text",
+      "text": "hi"
+    },
+    {
+      "id": "m2",
+      "channel": "sms",
+      "sender": "customer",
+      "phone": "+918236432491",
+      "ts": "2027-01-13T10:58:00+05:30",
+      "type": "text",
+      "text": "Glanza svc 24 ko kr do subah. KA05YC7343"
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918236432491",
+      "ts": "2027-01-13T11:10:00+05:30",
+      "type": "text",
+      "text": "Sir 24 Jan Sunday hai, workshop closed. 23 ya 25 Jan?"
+    },
+    {
+      "id": "m4",
+      "channel": "sms",
+      "sender": "customer",
+      "phone": "+918236432491",
+      "ts": "2027-01-13T11:36:00+05:30",
+      "type": "text",
+      "text": "ok 23 subah hi kr do"
+    }
+  ]
+}

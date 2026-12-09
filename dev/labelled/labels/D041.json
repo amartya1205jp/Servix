@@ -1,0 +1,35 @@
+{
+  "thread_id": "D041",
+  "expected": {
+    "customer_id": "C0072",
+    "intent": "cancel",
+    "vehicle": {
+      "model": "Toyota Innova Crysta",
+      "reg_number": "KA03JE4176"
+    },
+    "issue_category": "none",
+    "urgency": "low",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "voice_note"
+  ],
+  "notes": "KA03JE4176 spoken. Cancel, will rebook later; no slot asked."
+}

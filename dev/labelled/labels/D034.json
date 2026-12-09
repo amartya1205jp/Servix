@@ -1,0 +1,35 @@
+{
+  "thread_id": "D034",
+  "expected": {
+    "customer_id": "C0076",
+    "intent": "payment_query",
+    "vehicle": {
+      "model": "Maruti Swift",
+      "reg_number": "KA01AF8371"
+    },
+    "issue_category": "none",
+    "urgency": "low",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "voice_note"
+  ],
+  "notes": "18,700 = DB pending. How to pay."
+}

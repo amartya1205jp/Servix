@@ -1,0 +1,43 @@
+{
+  "thread_id": "D059",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-14T16:50:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917326341908",
+      "ts": "2027-01-14T16:41:00+05:30",
+      "type": "text",
+      "text": "Creta ki service 19 se 26 ko shift kar do, subah. Pichli baar 6 ghante wait karaya tha, isliye is baar pura din free rakh ke aaungi"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917326341908",
+      "ts": "2027-01-14T16:44:00+05:30",
+      "type": "text",
+      "text": "honestly agli baar Toyota hi lungi, kam se kam unka service centre time pe kaam karta hai 🙄"
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+917326341908",
+      "ts": "2027-01-14T16:48:00+05:30",
+      "type": "text",
+      "text": "Ma'am sorry for last time. 26 Jan morning confirmed."
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917326341908",
+      "ts": "2027-01-14T16:49:00+05:30",
+      "type": "text",
+      "text": "ok"
+    }
+  ]
+}

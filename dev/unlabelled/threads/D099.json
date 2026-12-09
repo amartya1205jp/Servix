@@ -1,0 +1,43 @@
+{
+  "thread_id": "D099",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-14T17:50:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919129769460",
+      "ts": "2027-01-14T17:40:00+05:30",
+      "type": "text",
+      "text": "Hi, got the message that the Verna is ready. How much do I need to pay to collect it, and can I pay by card at the counter?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+919129769460",
+      "ts": "2027-01-14T17:45:00+05:30",
+      "type": "text",
+      "text": "Ma'am the pending amount is Rs 6,400. Card, UPI, everything is accepted."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919129769460",
+      "ts": "2027-01-14T17:48:00+05:30",
+      "type": "text",
+      "text": "Great. Btw what would I get for the Verna in exchange? Thinking of upgrading to something bigger this year."
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+919129769460",
+      "ts": "2027-01-14T17:50:00+05:30",
+      "type": "text",
+      "text": "Sure ma'am, our sales team will call you with an exchange valuation."
+    }
+  ]
+}

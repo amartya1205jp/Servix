@@ -1,0 +1,36 @@
+{
+  "thread_id": "D047",
+  "expected": {
+    "customer_id": "C0031",
+    "intent": "other",
+    "vehicle": {
+      "model": "Hyundai Creta",
+      "reg_number": "KA05DT9556"
+    },
+    "issue_category": "none",
+    "urgency": "low",
+    "mood": "positive",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "new_car"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "hidden_lead",
+    "dealer_replies"
+  ],
+  "notes": "Thank-you + new car enquiry; no service intent -> other. new_car lead."
+}

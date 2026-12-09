@@ -1,0 +1,16 @@
+{
+  "thread_id": "D050",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-14T03:12:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "sms",
+      "sender": "customer",
+      "phone": "+919000090123",
+      "ts": "2027-01-14T03:12:00+05:30",
+      "type": "text",
+      "text": "CONGRATULATIONS!! Your mobile no. has WON Rs.25,00,000 in KBC Lucky Draw 2027. To claim contact Mr. Rana on WhatsApp +92 301 4456721 with your bank details. Ref KBC/7781"
+    }
+  ]
+}

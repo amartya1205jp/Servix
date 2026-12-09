@@ -1,0 +1,34 @@
+{
+  "thread_id": "D030",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-14T10:40:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+919337412702",
+      "ts": "2027-01-14T10:20:00+05:30",
+      "type": "text",
+      "text": "Sir, estimate for Hector parking sensor + wiring: Rs 18,100. Please approve to proceed."
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919337412702",
+      "ts": "2027-01-14T10:31:00+05:30",
+      "type": "text",
+      "text": "Your advisor sent an estimate of Rs 18,100 for the Hector's parking sensor issue. Last month the same issue was quoted at 4,000 by your own team."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919337412702",
+      "ts": "2027-01-14T10:34:00+05:30",
+      "type": "text",
+      "text": "This is plain cheating. I am not approving this. If the car isn't returned in the condition I gave it, I will file a case in consumer court. I've kept all the WhatsApp screenshots."
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+[
+ {
+  "slot_id": "S0112M",
+  "date": "2027-01-12",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 1
+ },
+ {
+  "slot_id": "S0112A",
+  "date": "2027-01-12",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 2
+ },
+ {
+  "slot_id": "S0112E",
+  "date": "2027-01-12",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 2
+ },
+ {
+  "slot_id": "S0113M",
+  "date": "2027-01-13",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 4
+ },
+ {
+  "slot_id": "S0113A",
+  "date": "2027-01-13",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 3
+ },
+ {
+  "slot_id": "S0113E",
+  "date": "2027-01-13",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 1
+ },
+ {
+  "slot_id": "S0114M",
+  "date": "2027-01-14",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 3
+ },
+ {
+  "slot_id": "S0114A",
+  "date": "2027-01-14",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 5
+ },
+ {
+  "slot_id": "S0114E",
+  "date": "2027-01-14",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 2
+ },
+ {
+  "slot_id": "S0115M",
+  "date": "2027-01-15",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 3
+ },
+ {
+  "slot_id": "S0115A",
+  "date": "2027-01-15",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 0
+ },
+ {
+  "slot_id": "S0115E",
+  "date": "2027-01-15",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 1
+ },
+ {
+  "slot_id": "S0116M",
+  "date": "2027-01-16",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 6
+ },
+ {
+  "slot_id": "S0116A",
+  "date": "2027-01-16",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 2
+ },
+ {
+  "slot_id": "S0116E",
+  "date": "2027-01-16",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 3
+ },
+ {
+  "slot_id": "S0118M",
+  "date": "2027-01-18",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 1
+ },
+ {
+  "slot_id": "S0118A",
+  "date": "2027-01-18",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 0
+ },
+ {
+  "slot_id": "S0118E",
+  "date": "2027-01-18",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 2
+ },
+ {
+  "slot_id": "S0119M",
+  "date": "2027-01-19",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 1
+ },
+ {
+  "slot_id": "S0119A",
+  "date": "2027-01-19",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 2
+ },
+ {
+  "slot_id": "S0119E",
+  "date": "2027-01-19",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 0
+ },
+ {
+  "slot_id": "S0120M",
+  "date": "2027-01-20",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 0
+ },
+ {
+  "slot_id": "S0120A",
+  "date": "2027-01-20",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 4
+ },
+ {
+  "slot_id": "S0120E",
+  "date": "2027-01-20",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 0
+ },
+ {
+  "slot_id": "S0121M",
+  "date": "2027-01-21",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 3
+ },
+ {
+  "slot_id": "S0121A",
+  "date": "2027-01-21",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 4
+ },
+ {
+  "slot_id": "S0121E",
+  "date": "2027-01-21",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 1
+ },
+ {
+  "slot_id": "S0122M",
+  "date": "2027-01-22",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 2
+ },
+ {
+  "slot_id": "S0122A",
+  "date": "2027-01-22",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 3
+ },
+ {
+  "slot_id": "S0122E",
+  "date": "2027-01-22",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 3
+ },
+ {
+  "slot_id": "S0123M",
+  "date": "2027-01-23",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 6
+ },
+ {
+  "slot_id": "S0123A",
+  "date": "2027-01-23",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 5
+ },
+ {
+  "slot_id": "S0123E",
+  "date": "2027-01-23",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 0
+ },
+ {
+  "slot_id": "S0125M",
+  "date": "2027-01-25",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 5
+ },
+ {
+  "slot_id": "S0125A",
+  "date": "2027-01-25",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 2
+ },
+ {
+  "slot_id": "S0125E",
+  "date": "2027-01-25",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 0
+ },
+ {
+  "slot_id": "S0126M",
+  "date": "2027-01-26",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 5
+ },
+ {
+  "slot_id": "S0126A",
+  "date": "2027-01-26",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 1
+ },
+ {
+  "slot_id": "S0126E",
+  "date": "2027-01-26",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 1
+ },
+ {
+  "slot_id": "S0127M",
+  "date": "2027-01-27",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 3
+ },
+ {
+  "slot_id": "S0127A",
+  "date": "2027-01-27",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 4
+ },
+ {
+  "slot_id": "S0127E",
+  "date": "2027-01-27",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 3
+ },
+ {
+  "slot_id": "S0128M",
+  "date": "2027-01-28",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 6
+ },
+ {
+  "slot_id": "S0128A",
+  "date": "2027-01-28",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 3
+ },
+ {
+  "slot_id": "S0128E",
+  "date": "2027-01-28",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 1
+ },
+ {
+  "slot_id": "S0129M",
+  "date": "2027-01-29",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 1
+ },
+ {
+  "slot_id": "S0129A",
+  "date": "2027-01-29",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 6
+ },
+ {
+  "slot_id": "S0129E",
+  "date": "2027-01-29",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 0
+ },
+ {
+  "slot_id": "S0130M",
+  "date": "2027-01-30",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 6
+ },
+ {
+  "slot_id": "S0130A",
+  "date": "2027-01-30",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 0
+ },
+ {
+  "slot_id": "S0130E",
+  "date": "2027-01-30",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 1
+ },
+ {
+  "slot_id": "S0201M",
+  "date": "2027-02-01",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 2
+ },
+ {
+  "slot_id": "S0201A",
+  "date": "2027-02-01",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 3
+ },
+ {
+  "slot_id": "S0201E",
+  "date": "2027-02-01",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 2
+ },
+ {
+  "slot_id": "S0202M",
+  "date": "2027-02-02",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 4
+ },
+ {
+  "slot_id": "S0202A",
+  "date": "2027-02-02",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 1
+ },
+ {
+  "slot_id": "S0202E",
+  "date": "2027-02-02",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 1
+ },
+ {
+  "slot_id": "S0203M",
+  "date": "2027-02-03",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 0
+ },
+ {
+  "slot_id": "S0203A",
+  "date": "2027-02-03",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 4
+ },
+ {
+  "slot_id": "S0203E",
+  "date": "2027-02-03",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 2
+ },
+ {
+  "slot_id": "S0204M",
+  "date": "2027-02-04",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 5
+ },
+ {
+  "slot_id": "S0204A",
+  "date": "2027-02-04",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 0
+ },
+ {
+  "slot_id": "S0204E",
+  "date": "2027-02-04",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 0
+ },
+ {
+  "slot_id": "S0205M",
+  "date": "2027-02-05",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 1
+ },
+ {
+  "slot_id": "S0205A",
+  "date": "2027-02-05",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 3
+ },
+ {
+  "slot_id": "S0205E",
+  "date": "2027-02-05",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 3
+ },
+ {
+  "slot_id": "S0206M",
+  "date": "2027-02-06",
+  "window": "morning",
+  "capacity": 6,
+  "booked": 2
+ },
+ {
+  "slot_id": "S0206A",
+  "date": "2027-02-06",
+  "window": "afternoon",
+  "capacity": 6,
+  "booked": 5
+ },
+ {
+  "slot_id": "S0206E",
+  "date": "2027-02-06",
+  "window": "evening",
+  "capacity": 3,
+  "booked": 3
+ }
+]

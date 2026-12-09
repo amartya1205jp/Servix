@@ -1,0 +1,39 @@
+{
+  "thread_id": "D032",
+  "expected": {
+    "customer_id": "C0047",
+    "intent": "service_booking",
+    "vehicle": {
+      "model": "Maruti Swift",
+      "reg_number": "MH12HR2816"
+    },
+    "issue_category": "tyres",
+    "urgency": "high",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-14",
+      "window": "morning"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0114M"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "accessories"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hindi",
+    "hidden_lead",
+    "voice_note"
+  ],
+  "notes": "MH12HR2816 spoken. kal = Thu 14 morning (free); tomorrow = high. Reverse camera/music system = accessories."
+}

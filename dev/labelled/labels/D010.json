@@ -1,0 +1,36 @@
+{
+  "thread_id": "D010",
+  "expected": {
+    "customer_id": "C0077",
+    "intent": "cancel",
+    "vehicle": {
+      "model": "Hyundai Creta",
+      "reg_number": "MH12FZ2674"
+    },
+    "issue_category": "none",
+    "urgency": "low",
+    "mood": "neutral",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "dealer_replies",
+    "cross_channel"
+  ],
+  "notes": "Booking made on WA, cancelled on SMS. No new slot."
+}

@@ -1,0 +1,4853 @@
+[
+ {
+  "customer_id": "C0001",
+  "name": "Rahul Fernandes",
+  "phones": [
+   "+917232425978"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05RY5217",
+    "model": "Kia Seltos",
+    "year": 2018,
+    "last_service_date": "2026-09-26",
+    "odometer_km": 36524,
+    "insurance_expiry": "2027-01-06"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0002",
+  "name": "Nisha Fernandes",
+  "phones": [
+   "+917686907545"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51RF3136",
+    "model": "MG Hector",
+    "year": 2018,
+    "last_service_date": "2026-02-19",
+    "odometer_km": 43304,
+    "insurance_expiry": "2026-10-13"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0003",
+  "name": "Joseph Sharma",
+  "phones": [
+   "+916581722693"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28SM2908",
+    "model": "Tata Nexon",
+    "year": 2021,
+    "last_service_date": "2026-04-25",
+    "odometer_km": 90423,
+    "insurance_expiry": "2027-01-07"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0004",
+  "name": "Venkatesh Singh",
+  "phones": [
+   "+918928043132"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51JX1253",
+    "model": "Maruti Dzire",
+    "year": 2022,
+    "last_service_date": "2026-07-11",
+    "odometer_km": 8501,
+    "insurance_expiry": "2027-02-02"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0005",
+  "name": "Mary Malhotra",
+  "phones": [
+   "+916557191942"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09VK1999",
+    "model": "Maruti Baleno",
+    "year": 2026,
+    "last_service_date": "2026-01-23",
+    "odometer_km": 134644,
+    "insurance_expiry": "2027-03-24"
+   },
+   {
+    "reg_number": "TN09WY2465",
+    "model": "Mahindra Scorpio-N",
+    "year": 2017,
+    "last_service_date": "2026-05-02",
+    "odometer_km": 34836,
+    "insurance_expiry": "2027-02-15"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0006",
+  "name": "Anjali Malhotra",
+  "phones": [
+   "+916924141380",
+   "+918308810841"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA01BJ4628",
+    "model": "MG Hector",
+    "year": 2016,
+    "last_service_date": "2026-11-11",
+    "odometer_km": 100118,
+    "insurance_expiry": "2026-09-01"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0007",
+  "name": "Rahul Fernandes",
+  "phones": [
+   "+918727510115"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51ET6254",
+    "model": "Toyota Innova Crysta",
+    "year": 2026,
+    "last_service_date": "2026-05-07",
+    "odometer_km": 114127,
+    "insurance_expiry": "2026-12-01"
+   },
+   {
+    "reg_number": "KA02WM5911",
+    "model": "MG Hector",
+    "year": 2022,
+    "last_service_date": "2026-08-03",
+    "odometer_km": 94713,
+    "insurance_expiry": "2027-02-13"
+   }
+  ],
+  "pending_payment_inr": 24600
+ },
+ {
+  "customer_id": "C0008",
+  "name": "Naveen Singh",
+  "phones": [
+   "+916575243855"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09AB2444",
+    "model": "Kia Sonet",
+    "year": 2025,
+    "last_service_date": "2026-06-03",
+    "odometer_km": 52679,
+    "insurance_expiry": "2026-07-15"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0009",
+  "name": "Bhavna Gupta",
+  "phones": [
+   "+918415343385"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09EM7462",
+    "model": "Tata Nexon",
+    "year": 2024,
+    "last_service_date": "2026-01-16",
+    "odometer_km": 128670,
+    "insurance_expiry": "2026-12-20",
+    "open_job": {
+     "job_id": "J18444",
+     "status": "awaiting_parts",
+     "estimate_inr": 37000
+    }
+   }
+  ],
+  "pending_payment_inr": 8400
+ },
+ {
+  "customer_id": "C0010",
+  "name": "Vikram Nair",
+  "phones": [
+   "+916284905150"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA01DK6145",
+    "model": "Hyundai Venue",
+    "year": 2019,
+    "last_service_date": "2026-11-16",
+    "odometer_km": 32244,
+    "insurance_expiry": "2027-01-15"
+   },
+   {
+    "reg_number": "MH12KB1943",
+    "model": "Toyota Glanza",
+    "year": 2018,
+    "last_service_date": "2026-06-04",
+    "odometer_km": 114404,
+    "insurance_expiry": "2026-12-07",
+    "open_job": {
+     "job_id": "J57587",
+     "status": "awaiting_approval",
+     "estimate_inr": 11900
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0011",
+  "name": "Sunita Malhotra",
+  "phones": [
+   "+917585340453"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03WB6910",
+    "model": "Maruti Brezza",
+    "year": 2020,
+    "last_service_date": "2026-06-08",
+    "odometer_km": 91973,
+    "insurance_expiry": "2027-05-12"
+   }
+  ],
+  "pending_payment_inr": 12200
+ },
+ {
+  "customer_id": "C0012",
+  "name": "Mary Fernandes",
+  "phones": [
+   "+919129769460"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51RJ7568",
+    "model": "Hyundai Verna",
+    "year": 2020,
+    "last_service_date": "2026-06-19",
+    "odometer_km": 33869,
+    "insurance_expiry": "2026-09-03",
+    "open_job": {
+     "job_id": "J62620",
+     "status": "ready_for_delivery",
+     "estimate_inr": 19000
+    }
+   },
+   {
+    "reg_number": "KA53SP4768",
+    "model": "Mahindra Scorpio-N",
+    "year": 2021,
+    "last_service_date": "2026-05-05",
+    "odometer_km": 90510,
+    "insurance_expiry": "2027-06-11"
+   }
+  ],
+  "pending_payment_inr": 6400
+ },
+ {
+  "customer_id": "C0013",
+  "name": "Kavya Iyer",
+  "phones": [
+   "+916953980476"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04YG5702",
+    "model": "MG Hector",
+    "year": 2023,
+    "last_service_date": "2026-02-14",
+    "odometer_km": 118056,
+    "insurance_expiry": "2026-07-01"
+   }
+  ],
+  "pending_payment_inr": 10500
+ },
+ {
+  "customer_id": "C0014",
+  "name": "Tanvi Pillai",
+  "phones": [
+   "+918749917191"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12YA1245",
+    "model": "Maruti Swift",
+    "year": 2025,
+    "last_service_date": "2026-04-09",
+    "odometer_km": 70270,
+    "insurance_expiry": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0015",
+  "name": "Mary Das",
+  "phones": [
+   "+918714160262",
+   "+916397958356"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51XY6374",
+    "model": "Kia Seltos",
+    "year": 2018,
+    "last_service_date": "2026-02-05",
+    "odometer_km": 80504,
+    "insurance_expiry": "2027-01-18"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0016",
+  "name": "Priya Hegde",
+  "phones": [
+   "+918633911267"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41RY7390",
+    "model": "Maruti Baleno",
+    "year": 2025,
+    "last_service_date": "2026-10-17",
+    "odometer_km": 17655,
+    "insurance_expiry": "2027-03-26"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0017",
+  "name": "Vikram Singh",
+  "phones": [
+   "+917621859204"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41KJ8099",
+    "model": "Kia Seltos",
+    "year": 2022,
+    "last_service_date": "2026-01-22",
+    "odometer_km": 56883,
+    "insurance_expiry": "2027-03-25"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0018",
+  "name": "Abdul Sharma",
+  "phones": [
+   "+916928533754"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05ZH5311",
+    "model": "Kia Seltos",
+    "year": 2017,
+    "last_service_date": "2026-08-21",
+    "odometer_km": 89080,
+    "insurance_expiry": "2027-01-19",
+    "open_job": {
+     "job_id": "J58423",
+     "status": "awaiting_parts",
+     "estimate_inr": 25700
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0019",
+  "name": "Arjun Nair",
+  "phones": [
+   "+917102701743"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12ZU7821",
+    "model": "Honda City",
+    "year": 2021,
+    "last_service_date": "2026-04-26",
+    "odometer_km": 137422,
+    "insurance_expiry": "2027-01-06",
+    "open_job": {
+     "job_id": "J91881",
+     "status": "awaiting_parts",
+     "estimate_inr": 12600
+    }
+   }
+  ],
+  "pending_payment_inr": 9700
+ },
+ {
+  "customer_id": "C0020",
+  "name": "Manoj Sheikh",
+  "phones": [
+   "+919325491695"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05BU4031",
+    "model": "Maruti Baleno",
+    "year": 2024,
+    "last_service_date": "2026-04-20",
+    "odometer_km": 12610,
+    "insurance_expiry": "2027-01-04"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0021",
+  "name": "Divya Menon",
+  "phones": [
+   "+916630214228"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05DV6127",
+    "model": "Hyundai i20",
+    "year": 2016,
+    "last_service_date": "2026-01-16",
+    "odometer_km": 48714,
+    "insurance_expiry": "2027-05-01",
+    "open_job": {
+     "job_id": "J84863",
+     "status": "awaiting_approval",
+     "estimate_inr": 19700
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0022",
+  "name": "Neha Kulkarni",
+  "phones": [
+   "+917336097286"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02EN4355",
+    "model": "Hyundai Verna",
+    "year": 2021,
+    "last_service_date": "2026-09-15",
+    "odometer_km": 116881,
+    "insurance_expiry": "2026-12-24",
+    "open_job": {
+     "job_id": "J76105",
+     "status": "awaiting_parts",
+     "estimate_inr": 15200
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0023",
+  "name": "Ayesha Kulkarni",
+  "phones": [
+   "+916413473543"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51RR1591",
+    "model": "Mahindra Scorpio-N",
+    "year": 2022,
+    "last_service_date": "2026-04-24",
+    "odometer_km": 15069,
+    "insurance_expiry": "2026-09-21",
+    "open_job": {
+     "job_id": "J96832",
+     "status": "ready_for_delivery",
+     "estimate_inr": 8000
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0024",
+  "name": "Usha Kulkarni",
+  "phones": [
+   "+916707600332",
+   "+918830692456"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53TR4260",
+    "model": "Maruti Baleno",
+    "year": 2017,
+    "last_service_date": "2026-09-22",
+    "odometer_km": 123235,
+    "insurance_expiry": "2026-08-13"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0025",
+  "name": "Suresh Reddy",
+  "phones": [
+   "+918443796723"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41WG3686",
+    "model": "Mahindra XUV700",
+    "year": 2016,
+    "last_service_date": "2026-08-09",
+    "odometer_km": 115499,
+    "insurance_expiry": "2026-10-07",
+    "open_job": {
+     "job_id": "J22263",
+     "status": "in_progress",
+     "estimate_inr": 37500
+    }
+   },
+   {
+    "reg_number": "KA03HB8990",
+    "model": "Toyota Glanza",
+    "year": 2022,
+    "last_service_date": "2026-04-02",
+    "odometer_km": 88042,
+    "insurance_expiry": "2026-08-05"
+   }
+  ],
+  "pending_payment_inr": 24000
+ },
+ {
+  "customer_id": "C0026",
+  "name": "Siddharth Mishra",
+  "phones": [
+   "+919337412702"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA01ZE2480",
+    "model": "MG Hector",
+    "year": 2024,
+    "last_service_date": "2026-07-18",
+    "odometer_km": 122418,
+    "insurance_expiry": "2027-06-27",
+    "open_job": {
+     "job_id": "J22673",
+     "status": "awaiting_approval",
+     "estimate_inr": 18100
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0027",
+  "name": "Rahul Gowda",
+  "phones": [
+   "+919819271239"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51SR7278",
+    "model": "Hyundai Venue",
+    "year": 2021,
+    "last_service_date": "2026-02-26",
+    "odometer_km": 18846,
+    "insurance_expiry": "2027-01-26"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0028",
+  "name": "Kiran Sharma",
+  "phones": [
+   "+917896779335"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53AV6777",
+    "model": "Kia Seltos",
+    "year": 2016,
+    "last_service_date": "2026-12-06",
+    "odometer_km": 99188,
+    "insurance_expiry": "2027-02-19"
+   },
+   {
+    "reg_number": "KA01SR5566",
+    "model": "Toyota Innova Crysta",
+    "year": 2016,
+    "last_service_date": "2026-05-26",
+    "odometer_km": 92583,
+    "insurance_expiry": "2027-06-03"
+   }
+  ],
+  "pending_payment_inr": 24000
+ },
+ {
+  "customer_id": "C0029",
+  "name": "Bhavna Kulkarni",
+  "phones": [
+   "+918710950601"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03JT8341",
+    "model": "Hyundai Verna",
+    "year": 2023,
+    "last_service_date": "2026-11-18",
+    "odometer_km": 121195,
+    "insurance_expiry": "2026-12-15",
+    "open_job": {
+     "job_id": "J92109",
+     "status": "in_progress",
+     "estimate_inr": 24900
+    }
+   },
+   {
+    "reg_number": "MH12SM5168",
+    "model": "Honda City",
+    "year": 2018,
+    "last_service_date": "2026-10-06",
+    "odometer_km": 137825,
+    "insurance_expiry": "2026-06-14"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0030",
+  "name": "Shalini Gowda",
+  "phones": [
+   "+917772167198"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41GK7203",
+    "model": "Toyota Glanza",
+    "year": 2022,
+    "last_service_date": "2026-04-01",
+    "odometer_km": 28314,
+    "insurance_expiry": "2026-09-17"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0031",
+  "name": "Arjun Kulkarni",
+  "phones": [
+   "+918711473852"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05DT9556",
+    "model": "Hyundai Creta",
+    "year": 2020,
+    "last_service_date": "2026-01-13",
+    "odometer_km": 48701,
+    "insurance_expiry": "2026-07-08"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0032",
+  "name": "Rohit Jain",
+  "phones": [
+   "+918514816822"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51BC2398",
+    "model": "Maruti Baleno",
+    "year": 2023,
+    "last_service_date": "2026-11-19",
+    "odometer_km": 36915,
+    "insurance_expiry": "2026-10-25",
+    "open_job": {
+     "job_id": "J90080",
+     "status": "awaiting_parts",
+     "estimate_inr": 3300
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0033",
+  "name": "Mary Menon",
+  "phones": [
+   "+919580514874"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53RZ6021",
+    "model": "Mahindra Scorpio-N",
+    "year": 2021,
+    "last_service_date": "2026-09-04",
+    "odometer_km": 139681,
+    "insurance_expiry": "2026-08-01"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0034",
+  "name": "Siddharth Gowda",
+  "phones": [
+   "+917671122805"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05GW6387",
+    "model": "Hyundai Creta",
+    "year": 2023,
+    "last_service_date": "2026-12-20",
+    "odometer_km": 138149,
+    "insurance_expiry": "2027-01-12",
+    "open_job": {
+     "job_id": "J78064",
+     "status": "awaiting_parts",
+     "estimate_inr": 6300
+    }
+   },
+   {
+    "reg_number": "MH12YH1822",
+    "model": "Toyota Innova Crysta",
+    "year": 2019,
+    "last_service_date": "2026-05-24",
+    "odometer_km": 83507,
+    "insurance_expiry": "2026-09-26"
+   }
+  ],
+  "pending_payment_inr": 16400
+ },
+ {
+  "customer_id": "C0035",
+  "name": "Swati Patel",
+  "phones": [
+   "+918983424871"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28JN4195",
+    "model": "Maruti Brezza",
+    "year": 2017,
+    "last_service_date": "2026-09-18",
+    "odometer_km": 111120,
+    "insurance_expiry": "2026-07-01",
+    "open_job": {
+     "job_id": "J95220",
+     "status": "ready_for_delivery",
+     "estimate_inr": 22100
+    }
+   },
+   {
+    "reg_number": "TN09CV5689",
+    "model": "Hyundai i20",
+    "year": 2018,
+    "last_service_date": "2026-02-23",
+    "odometer_km": 91116,
+    "insurance_expiry": "2026-08-15"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0036",
+  "name": "Kiran Patel",
+  "phones": [
+   "+917632480227"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41YW4857",
+    "model": "MG Hector",
+    "year": 2021,
+    "last_service_date": "2026-10-23",
+    "odometer_km": 50083,
+    "insurance_expiry": "2027-01-25"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0037",
+  "name": "Fatima Iyer",
+  "phones": [
+   "+916395357768"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41DB7030",
+    "model": "Honda City",
+    "year": 2020,
+    "last_service_date": "2026-12-26",
+    "odometer_km": 76447,
+    "insurance_expiry": "2026-11-28"
+   },
+   {
+    "reg_number": "KA02AU4276",
+    "model": "Kia Seltos",
+    "year": 2021,
+    "last_service_date": "2026-04-25",
+    "odometer_km": 44320,
+    "insurance_expiry": "2027-02-09"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0038",
+  "name": "Nisha Joshi",
+  "phones": [
+   "+919917693110"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51DA3685",
+    "model": "Toyota Glanza",
+    "year": 2023,
+    "last_service_date": "2026-11-01",
+    "odometer_km": 69165,
+    "insurance_expiry": "2027-04-04",
+    "open_job": {
+     "job_id": "J41781",
+     "status": "awaiting_parts",
+     "estimate_inr": 12200
+    }
+   },
+   {
+    "reg_number": "KA53BX2089",
+    "model": "Mahindra Scorpio-N",
+    "year": 2021,
+    "last_service_date": "2026-07-07",
+    "odometer_km": 121282,
+    "insurance_expiry": "2027-01-22"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0039",
+  "name": "Rohit Patel",
+  "phones": [
+   "+918304596504"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09ZK5748",
+    "model": "Hyundai Verna",
+    "year": 2016,
+    "last_service_date": "2026-05-23",
+    "odometer_km": 48310,
+    "insurance_expiry": "2027-06-20"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0040",
+  "name": "Priya Kulkarni",
+  "phones": [
+   "+918440105253",
+   "+916668964061"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02RK2335",
+    "model": "Hyundai i20",
+    "year": 2019,
+    "last_service_date": "2026-10-27",
+    "odometer_km": 39835,
+    "insurance_expiry": "2027-06-02"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0041",
+  "name": "Sunita Yadav",
+  "phones": [
+   "+919423184295"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA01PU4736",
+    "model": "Maruti Brezza",
+    "year": 2022,
+    "last_service_date": "2026-03-22",
+    "odometer_km": 121032,
+    "insurance_expiry": "2027-06-05"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0042",
+  "name": "Sneha Mehta",
+  "phones": [
+   "+916765517423",
+   "+919976814028"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51ZN5674",
+    "model": "Mahindra Scorpio-N",
+    "year": 2021,
+    "last_service_date": "2026-01-10",
+    "odometer_km": 77693,
+    "insurance_expiry": "2027-01-12"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0043",
+  "name": "Zoya Das",
+  "phones": [
+   "+917609194209"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04ZU9220",
+    "model": "Maruti Baleno",
+    "year": 2023,
+    "last_service_date": "2026-04-01",
+    "odometer_km": 42794,
+    "insurance_expiry": "2026-10-04"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0044",
+  "name": "Kiran Das",
+  "phones": [
+   "+919435708268"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53FC2767",
+    "model": "Tata Punch",
+    "year": 2021,
+    "last_service_date": "2026-03-22",
+    "odometer_km": 110403,
+    "insurance_expiry": "2027-06-24"
+   }
+  ],
+  "pending_payment_inr": 14600
+ },
+ {
+  "customer_id": "C0045",
+  "name": "Prakash Gowda",
+  "phones": [
+   "+917809436097"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02FR4788",
+    "model": "Hyundai Verna",
+    "year": 2022,
+    "last_service_date": "2026-11-21",
+    "odometer_km": 127606,
+    "insurance_expiry": "2027-03-01"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0046",
+  "name": "Lakshmi Mehta",
+  "phones": [
+   "+917301339211"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51VD6086",
+    "model": "Hyundai Creta",
+    "year": 2019,
+    "last_service_date": "2026-12-19",
+    "odometer_km": 11064,
+    "insurance_expiry": "2026-12-12",
+    "open_job": {
+     "job_id": "J52443",
+     "status": "awaiting_parts",
+     "estimate_inr": 32500
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0047",
+  "name": "Naveen Sheikh",
+  "phones": [
+   "+916787988163"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12HR2816",
+    "model": "Maruti Swift",
+    "year": 2022,
+    "last_service_date": "2026-02-02",
+    "odometer_km": 35682,
+    "insurance_expiry": "2026-11-02"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0048",
+  "name": "Aditya Das",
+  "phones": [
+   "+917362694554"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04PG1047",
+    "model": "Kia Seltos",
+    "year": 2017,
+    "last_service_date": "2026-05-15",
+    "odometer_km": 74374,
+    "insurance_expiry": "2027-06-11"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0049",
+  "name": "Ritu Chopra",
+  "phones": [
+   "+919800598882"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05MN8565",
+    "model": "Tata Nexon",
+    "year": 2023,
+    "last_service_date": "2026-02-21",
+    "odometer_km": 108378,
+    "insurance_expiry": "2027-03-08",
+    "open_job": {
+     "job_id": "J56432",
+     "status": "awaiting_parts",
+     "estimate_inr": 22100
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0050",
+  "name": "Nisha Menon",
+  "phones": [
+   "+916942153467"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA19YK9213",
+    "model": "Kia Sonet",
+    "year": 2018,
+    "last_service_date": "2026-09-08",
+    "odometer_km": 104831,
+    "insurance_expiry": "2027-01-26"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0051",
+  "name": "Pooja Verma",
+  "phones": [
+   "+918153143632"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41UX6460",
+    "model": "Maruti Swift",
+    "year": 2016,
+    "last_service_date": "2026-01-23",
+    "odometer_km": 38035,
+    "insurance_expiry": "2027-03-07"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0052",
+  "name": "Gurpreet Bhat",
+  "phones": [
+   "+918889227687"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53XR3682",
+    "model": "Hyundai Venue",
+    "year": 2020,
+    "last_service_date": "2026-03-18",
+    "odometer_km": 137035,
+    "insurance_expiry": "2027-02-02"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0053",
+  "name": "Ravi Sharma",
+  "phones": [
+   "+919973861406"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53TJ4181",
+    "model": "Maruti Dzire",
+    "year": 2023,
+    "last_service_date": "2026-08-07",
+    "odometer_km": 54669,
+    "insurance_expiry": "2027-01-21",
+    "open_job": {
+     "job_id": "J60526",
+     "status": "awaiting_approval",
+     "estimate_inr": 2200
+    }
+   }
+  ],
+  "pending_payment_inr": 15700
+ },
+ {
+  "customer_id": "C0054",
+  "name": "Amit Rao",
+  "phones": [
+   "+918236432491"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05YC7343",
+    "model": "Toyota Glanza",
+    "year": 2021,
+    "last_service_date": "2026-07-20",
+    "odometer_km": 81084,
+    "insurance_expiry": "2027-01-16"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0055",
+  "name": "Gurpreet Verma",
+  "phones": [
+   "+917732157656"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04GE6503",
+    "model": "Tata Punch",
+    "year": 2017,
+    "last_service_date": "2026-05-11",
+    "odometer_km": 70373,
+    "insurance_expiry": "2026-07-26"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0056",
+  "name": "Rekha Chopra",
+  "phones": [
+   "+919565814423"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41XV4637",
+    "model": "Toyota Innova Crysta",
+    "year": 2026,
+    "last_service_date": "2026-01-08",
+    "odometer_km": 49144,
+    "insurance_expiry": "2027-01-11"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0057",
+  "name": "Sunita Shetty",
+  "phones": [
+   "+918758086918"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09TU6036",
+    "model": "Toyota Glanza",
+    "year": 2021,
+    "last_service_date": "2026-10-05",
+    "odometer_km": 40181,
+    "insurance_expiry": "2027-04-19"
+   }
+  ],
+  "pending_payment_inr": 5100
+ },
+ {
+  "customer_id": "C0058",
+  "name": "Sunita Mehta",
+  "phones": [
+   "+918696358859"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51XJ2286",
+    "model": "Kia Seltos",
+    "year": 2018,
+    "last_service_date": "2026-10-15",
+    "odometer_km": 113423,
+    "insurance_expiry": "2027-05-18"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0059",
+  "name": "Manoj Patel",
+  "phones": [
+   "+917136943986"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04NW8576",
+    "model": "Maruti Swift",
+    "year": 2016,
+    "last_service_date": "2026-08-03",
+    "odometer_km": 35959,
+    "insurance_expiry": "2026-07-12",
+    "open_job": {
+     "job_id": "J59130",
+     "status": "awaiting_approval",
+     "estimate_inr": 17200
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0060",
+  "name": "Ishita Pillai",
+  "phones": [
+   "+918102323715"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28EF9773",
+    "model": "Honda City",
+    "year": 2025,
+    "last_service_date": "2026-02-21",
+    "odometer_km": 14042,
+    "insurance_expiry": "2026-09-24"
+   },
+   {
+    "reg_number": "KA53DF5326",
+    "model": "Toyota Innova Crysta",
+    "year": 2017,
+    "last_service_date": "2026-12-12",
+    "odometer_km": 28737,
+    "insurance_expiry": "2027-03-18",
+    "open_job": {
+     "job_id": "J26758",
+     "status": "ready_for_delivery",
+     "estimate_inr": 38100
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0061",
+  "name": "Sunita Jain",
+  "phones": [
+   "+916165389096"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03CP8772",
+    "model": "Kia Sonet",
+    "year": 2023,
+    "last_service_date": "2026-12-04",
+    "odometer_km": 102443,
+    "insurance_expiry": "2027-05-16"
+   },
+   {
+    "reg_number": "KA04PK3645",
+    "model": "Tata Nexon",
+    "year": 2020,
+    "last_service_date": "2026-02-16",
+    "odometer_km": 64826,
+    "insurance_expiry": "2026-09-17"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0062",
+  "name": "Meera Jain",
+  "phones": [
+   "+919916942479"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12VY3623",
+    "model": "Tata Punch",
+    "year": 2019,
+    "last_service_date": "2026-09-09",
+    "odometer_km": 127757,
+    "insurance_expiry": "2027-06-13"
+   },
+   {
+    "reg_number": "KA53YU5195",
+    "model": "Maruti Baleno",
+    "year": 2019,
+    "last_service_date": "2026-07-02",
+    "odometer_km": 20982,
+    "insurance_expiry": "2027-02-02"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0063",
+  "name": "Kavya Agarwal",
+  "phones": [
+   "+917326341908"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02XY1741",
+    "model": "Hyundai Creta",
+    "year": 2023,
+    "last_service_date": "2026-05-13",
+    "odometer_km": 104089,
+    "insurance_expiry": "2027-06-18"
+   }
+  ],
+  "pending_payment_inr": 1200
+ },
+ {
+  "customer_id": "C0064",
+  "name": "Sneha Agarwal",
+  "phones": [
+   "+919355463551"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04YW2022",
+    "model": "Toyota Glanza",
+    "year": 2025,
+    "last_service_date": "2026-01-03",
+    "odometer_km": 15865,
+    "insurance_expiry": "2026-07-18"
+   },
+   {
+    "reg_number": "KA02MH8141",
+    "model": "Tata Punch",
+    "year": 2025,
+    "last_service_date": "2026-04-06",
+    "odometer_km": 98527,
+    "insurance_expiry": "2026-07-24"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0065",
+  "name": "Tanvi Sharma",
+  "phones": [
+   "+916593529117"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12NM9592",
+    "model": "MG Hector",
+    "year": 2025,
+    "last_service_date": "2026-10-18",
+    "odometer_km": 122082,
+    "insurance_expiry": "2026-08-04"
+   }
+  ],
+  "pending_payment_inr": 9700
+ },
+ {
+  "customer_id": "C0066",
+  "name": "Ishita Mishra",
+  "phones": [
+   "+916380067602"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51VN7284",
+    "model": "MG Hector",
+    "year": 2023,
+    "last_service_date": "2026-09-19",
+    "odometer_km": 45454,
+    "insurance_expiry": "2026-11-12"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0067",
+  "name": "Mary Khan",
+  "phones": [
+   "+919308140079"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02NW8395",
+    "model": "Maruti Swift",
+    "year": 2017,
+    "last_service_date": "2026-02-09",
+    "odometer_km": 19090,
+    "insurance_expiry": "2027-01-01"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0068",
+  "name": "Arjun Reddy",
+  "phones": [
+   "+916968962114"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02SR9972",
+    "model": "Toyota Innova Crysta",
+    "year": 2025,
+    "last_service_date": "2026-01-21",
+    "odometer_km": 119347,
+    "insurance_expiry": "2027-04-19"
+   },
+   {
+    "reg_number": "KA04YF2996",
+    "model": "Maruti Dzire",
+    "year": 2017,
+    "last_service_date": "2026-08-27",
+    "odometer_km": 37079,
+    "insurance_expiry": "2026-08-09"
+   }
+  ],
+  "pending_payment_inr": 17900
+ },
+ {
+  "customer_id": "C0069",
+  "name": "Venkatesh Agarwal",
+  "phones": [
+   "+916953243702"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02NW8890",
+    "model": "Tata Nexon",
+    "year": 2018,
+    "last_service_date": "2026-08-26",
+    "odometer_km": 29498,
+    "insurance_expiry": "2027-01-13"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0070",
+  "name": "Anjali Malhotra",
+  "phones": [
+   "+916951536511"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28BU8540",
+    "model": "Toyota Innova Crysta",
+    "year": 2016,
+    "last_service_date": "2026-01-05",
+    "odometer_km": 87254,
+    "insurance_expiry": "2026-12-28"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0071",
+  "name": "Rohit Rao",
+  "phones": [
+   "+919246065541",
+   "+917402942254"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04BZ3682",
+    "model": "Maruti Dzire",
+    "year": 2025,
+    "last_service_date": "2026-04-26",
+    "odometer_km": 112151,
+    "insurance_expiry": "2027-01-28",
+    "open_job": {
+     "job_id": "J73338",
+     "status": "awaiting_approval",
+     "estimate_inr": 12700
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0072",
+  "name": "Swati Gupta",
+  "phones": [
+   "+916987594074"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03JE4176",
+    "model": "Toyota Innova Crysta",
+    "year": 2023,
+    "last_service_date": "2026-04-21",
+    "odometer_km": 89410,
+    "insurance_expiry": "2027-05-21"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0073",
+  "name": "Karthik Hegde",
+  "phones": [
+   "+919294561846",
+   "+917212159540"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA19YU5060",
+    "model": "Tata Nexon",
+    "year": 2026,
+    "last_service_date": "2026-04-18",
+    "odometer_km": 20869,
+    "insurance_expiry": "2027-04-02"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0074",
+  "name": "Kiran Patel",
+  "phones": [
+   "+917914541191"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA01VB9701",
+    "model": "Kia Seltos",
+    "year": 2018,
+    "last_service_date": "2026-08-14",
+    "odometer_km": 23621,
+    "insurance_expiry": "2026-06-12",
+    "open_job": {
+     "job_id": "J53745",
+     "status": "awaiting_approval",
+     "estimate_inr": 2000
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0075",
+  "name": "Usha Sheikh",
+  "phones": [
+   "+916799438006"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51RM3426",
+    "model": "Maruti Swift",
+    "year": 2021,
+    "last_service_date": "2026-07-26",
+    "odometer_km": 6798,
+    "insurance_expiry": "2027-06-18"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0076",
+  "name": "Sunita Sharma",
+  "phones": [
+   "+916389506155"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA01AF8371",
+    "model": "Maruti Swift",
+    "year": 2021,
+    "last_service_date": "2026-03-26",
+    "odometer_km": 59201,
+    "insurance_expiry": "2027-06-01"
+   }
+  ],
+  "pending_payment_inr": 18700
+ },
+ {
+  "customer_id": "C0077",
+  "name": "Ravi Patel",
+  "phones": [
+   "+916660667437"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12FZ2674",
+    "model": "Hyundai Creta",
+    "year": 2021,
+    "last_service_date": "2026-10-17",
+    "odometer_km": 102015,
+    "insurance_expiry": "2027-01-24"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0078",
+  "name": "Mary Reddy",
+  "phones": [
+   "+916779716125"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02HU3697",
+    "model": "Tata Nexon",
+    "year": 2021,
+    "last_service_date": "2026-11-26",
+    "odometer_km": 26327,
+    "insurance_expiry": "2026-09-21"
+   },
+   {
+    "reg_number": "KA41SX4321",
+    "model": "Toyota Innova Crysta",
+    "year": 2023,
+    "last_service_date": "2026-11-19",
+    "odometer_km": 18196,
+    "insurance_expiry": "2027-05-11"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0079",
+  "name": "Ramesh Agarwal",
+  "phones": [
+   "+917281170450"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28AS1968",
+    "model": "Hyundai i20",
+    "year": 2025,
+    "last_service_date": "2026-01-17",
+    "odometer_km": 132185,
+    "insurance_expiry": "2026-11-10"
+   },
+   {
+    "reg_number": "MH12NK4237",
+    "model": "Tata Nexon",
+    "year": 2021,
+    "last_service_date": "2026-09-01",
+    "odometer_km": 52002,
+    "insurance_expiry": "2026-06-14"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0080",
+  "name": "Arjun Gupta",
+  "phones": [
+   "+917716139704",
+   "+919552201420"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51RS3308",
+    "model": "Toyota Glanza",
+    "year": 2024,
+    "last_service_date": "2026-02-15",
+    "odometer_km": 52151,
+    "insurance_expiry": "2027-03-03"
+   }
+  ],
+  "pending_payment_inr": 8700
+ },
+ {
+  "customer_id": "C0081",
+  "name": "Ritu Jain",
+  "phones": [
+   "+917727265574"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53RX9562",
+    "model": "Hyundai i20",
+    "year": 2016,
+    "last_service_date": "2026-08-10",
+    "odometer_km": 59335,
+    "insurance_expiry": "2026-06-13",
+    "open_job": {
+     "job_id": "J39048",
+     "status": "in_progress",
+     "estimate_inr": 29800
+    }
+   }
+  ],
+  "pending_payment_inr": 5200
+ },
+ {
+  "customer_id": "C0082",
+  "name": "Aditya Yadav",
+  "phones": [
+   "+918192185462",
+   "+919871879764"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28YC1451",
+    "model": "Hyundai Verna",
+    "year": 2025,
+    "last_service_date": "2026-07-15",
+    "odometer_km": 76045,
+    "insurance_expiry": "2027-04-02"
+   }
+  ],
+  "pending_payment_inr": 17600
+ },
+ {
+  "customer_id": "C0083",
+  "name": "Priya Kulkarni",
+  "phones": [
+   "+916730557396",
+   "+917579069960"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51SY1522",
+    "model": "Honda City",
+    "year": 2019,
+    "last_service_date": "2026-07-27",
+    "odometer_km": 46096,
+    "insurance_expiry": "2027-06-07"
+   },
+   {
+    "reg_number": "AP28WB1604",
+    "model": "Kia Seltos",
+    "year": 2017,
+    "last_service_date": "2026-10-14",
+    "odometer_km": 121475,
+    "insurance_expiry": "2027-05-25",
+    "open_job": {
+     "job_id": "J89157",
+     "status": "awaiting_approval",
+     "estimate_inr": 5900
+    }
+   }
+  ],
+  "pending_payment_inr": 11300
+ },
+ {
+  "customer_id": "C0084",
+  "name": "Abdul Agarwal",
+  "phones": [
+   "+918451369801"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12JP5673",
+    "model": "Hyundai Venue",
+    "year": 2019,
+    "last_service_date": "2026-05-14",
+    "odometer_km": 26575,
+    "insurance_expiry": "2027-04-24",
+    "open_job": {
+     "job_id": "J85147",
+     "status": "in_progress",
+     "estimate_inr": 32300
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0085",
+  "name": "Divya Singh",
+  "phones": [
+   "+919884588876"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41ZW8022",
+    "model": "Maruti Swift",
+    "year": 2022,
+    "last_service_date": "2026-12-18",
+    "odometer_km": 139400,
+    "insurance_expiry": "2027-02-14"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0086",
+  "name": "Mohit Verma",
+  "phones": [
+   "+916956304689"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12CW2631",
+    "model": "Toyota Glanza",
+    "year": 2021,
+    "last_service_date": "2026-12-17",
+    "odometer_km": 108303,
+    "insurance_expiry": "2026-08-11"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0087",
+  "name": "Pooja Khan",
+  "phones": [
+   "+919174585138"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA19CH7505",
+    "model": "Toyota Glanza",
+    "year": 2026,
+    "last_service_date": "2026-11-16",
+    "odometer_km": 69931,
+    "insurance_expiry": "2026-08-27"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0088",
+  "name": "Farhan Iyer",
+  "phones": [
+   "+917188300178"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02XT6444",
+    "model": "Honda City",
+    "year": 2024,
+    "last_service_date": "2026-02-27",
+    "odometer_km": 16563,
+    "insurance_expiry": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0089",
+  "name": "Pooja Shetty",
+  "phones": [
+   "+919586203020"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA01MK6573",
+    "model": "Mahindra XUV700",
+    "year": 2021,
+    "last_service_date": "2026-02-20",
+    "odometer_km": 87501,
+    "insurance_expiry": "2026-07-19"
+   },
+   {
+    "reg_number": "KA53YU6153",
+    "model": "Toyota Glanza",
+    "year": 2023,
+    "last_service_date": "2026-02-27",
+    "odometer_km": 30923,
+    "insurance_expiry": "2027-01-10",
+    "open_job": {
+     "job_id": "J72359",
+     "status": "in_progress",
+     "estimate_inr": 25400
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0090",
+  "name": "Ashok Khan",
+  "phones": [
+   "+916424917399"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41BY1920",
+    "model": "Hyundai Creta",
+    "year": 2019,
+    "last_service_date": "2026-11-02",
+    "odometer_km": 85377,
+    "insurance_expiry": "2026-09-16"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0091",
+  "name": "Swati Singh",
+  "phones": [
+   "+919250071911"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA01BV3166",
+    "model": "MG Hector",
+    "year": 2024,
+    "last_service_date": "2026-09-16",
+    "odometer_km": 93242,
+    "insurance_expiry": "2027-01-13"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0092",
+  "name": "Meera Kulkarni",
+  "phones": [
+   "+917386103801"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09BP6159",
+    "model": "Maruti Dzire",
+    "year": 2025,
+    "last_service_date": "2026-07-25",
+    "odometer_km": 104136,
+    "insurance_expiry": "2026-07-10"
+   }
+  ],
+  "pending_payment_inr": 23600
+ },
+ {
+  "customer_id": "C0093",
+  "name": "Ashok Mehta",
+  "phones": [
+   "+919470497623",
+   "+917170748985"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA19PA6737",
+    "model": "Tata Punch",
+    "year": 2026,
+    "last_service_date": "2026-12-14",
+    "odometer_km": 17986,
+    "insurance_expiry": "2027-04-22"
+   }
+  ],
+  "pending_payment_inr": 1300
+ },
+ {
+  "customer_id": "C0094",
+  "name": "Karthik Mishra",
+  "phones": [
+   "+916661199090"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02VF4496",
+    "model": "Hyundai Creta",
+    "year": 2022,
+    "last_service_date": "2026-10-04",
+    "odometer_km": 137421,
+    "insurance_expiry": "2027-06-07"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0095",
+  "name": "Lakshmi Shetty",
+  "phones": [
+   "+918771415921"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12KU1518",
+    "model": "Hyundai Creta",
+    "year": 2021,
+    "last_service_date": "2026-05-03",
+    "odometer_km": 53249,
+    "insurance_expiry": "2027-05-27",
+    "open_job": {
+     "job_id": "J36165",
+     "status": "awaiting_parts",
+     "estimate_inr": 26900
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0096",
+  "name": "Gurpreet Khan",
+  "phones": [
+   "+916679445920"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02AW5079",
+    "model": "MG Hector",
+    "year": 2020,
+    "last_service_date": "2026-09-17",
+    "odometer_km": 82421,
+    "insurance_expiry": "2027-04-03"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0097",
+  "name": "Arjun Chopra",
+  "phones": [
+   "+917575665194"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12MY2406",
+    "model": "Toyota Glanza",
+    "year": 2017,
+    "last_service_date": "2026-07-12",
+    "odometer_km": 31173,
+    "insurance_expiry": "2027-06-24",
+    "open_job": {
+     "job_id": "J67950",
+     "status": "ready_for_delivery",
+     "estimate_inr": 12700
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0098",
+  "name": "Tanvi Kulkarni",
+  "phones": [
+   "+918558758572",
+   "+919667176021"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04VP1153",
+    "model": "Honda City",
+    "year": 2023,
+    "last_service_date": "2026-12-12",
+    "odometer_km": 73440,
+    "insurance_expiry": "2027-04-13"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0099",
+  "name": "Sunita Hegde",
+  "phones": [
+   "+916988427365"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28YB8444",
+    "model": "Maruti Dzire",
+    "year": 2024,
+    "last_service_date": "2026-04-09",
+    "odometer_km": 81856,
+    "insurance_expiry": "2027-03-15"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0100",
+  "name": "Priya Chopra",
+  "phones": [
+   "+917981553962"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41WM6870",
+    "model": "Hyundai i20",
+    "year": 2025,
+    "last_service_date": "2026-05-03",
+    "odometer_km": 14792,
+    "insurance_expiry": "2027-05-22"
+   },
+   {
+    "reg_number": "KA02KS5900",
+    "model": "Hyundai Verna",
+    "year": 2025,
+    "last_service_date": "2026-03-27",
+    "odometer_km": 103438,
+    "insurance_expiry": "2027-05-26"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0101",
+  "name": "Sunita Bhat",
+  "phones": [
+   "+918696142747"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12TU1068",
+    "model": "MG Hector",
+    "year": 2017,
+    "last_service_date": "2026-01-03",
+    "odometer_km": 122806,
+    "insurance_expiry": "2027-05-20"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0102",
+  "name": "Divya Menon",
+  "phones": [
+   "+916252335695"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41JP3610",
+    "model": "Toyota Innova Crysta",
+    "year": 2026,
+    "last_service_date": "2026-09-07",
+    "odometer_km": 100436,
+    "insurance_expiry": "2026-06-13"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0103",
+  "name": "Swati Yadav",
+  "phones": [
+   "+919364310888"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05XC3379",
+    "model": "MG Hector",
+    "year": 2023,
+    "last_service_date": "2026-09-19",
+    "odometer_km": 85362,
+    "insurance_expiry": "2027-05-14",
+    "open_job": {
+     "job_id": "J34033",
+     "status": "ready_for_delivery",
+     "estimate_inr": 35000
+    }
+   },
+   {
+    "reg_number": "KA51JA6222",
+    "model": "Toyota Innova Crysta",
+    "year": 2018,
+    "last_service_date": "2026-04-22",
+    "odometer_km": 41335,
+    "insurance_expiry": "2027-04-12"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0104",
+  "name": "Naveen Mehta",
+  "phones": [
+   "+917966055287"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51DN9348",
+    "model": "Hyundai Creta",
+    "year": 2025,
+    "last_service_date": "2026-07-01",
+    "odometer_km": 124159,
+    "insurance_expiry": "2027-04-25"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0105",
+  "name": "Rahul Menon",
+  "phones": [
+   "+918245116689"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02PV1130",
+    "model": "Mahindra Scorpio-N",
+    "year": 2026,
+    "last_service_date": "2026-02-13",
+    "odometer_km": 19709,
+    "insurance_expiry": "2027-06-10"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0106",
+  "name": "Joseph Gowda",
+  "phones": [
+   "+916863644079"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41NZ8481",
+    "model": "Maruti Brezza",
+    "year": 2026,
+    "last_service_date": "2026-08-26",
+    "odometer_km": 91310,
+    "insurance_expiry": "2027-06-13",
+    "open_job": {
+     "job_id": "J47301",
+     "status": "awaiting_parts",
+     "estimate_inr": 12600
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0107",
+  "name": "Tanvi Iyer",
+  "phones": [
+   "+918668528070"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41PE3944",
+    "model": "Toyota Glanza",
+    "year": 2022,
+    "last_service_date": "2026-06-23",
+    "odometer_km": 57075,
+    "insurance_expiry": "2027-03-15"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0108",
+  "name": "Sunita Das",
+  "phones": [
+   "+918143720302"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09ET9019",
+    "model": "Maruti Baleno",
+    "year": 2017,
+    "last_service_date": "2026-02-03",
+    "odometer_km": 50408,
+    "insurance_expiry": "2027-01-22"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0109",
+  "name": "Rahul Mehta",
+  "phones": [
+   "+916556897103"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03BR3663",
+    "model": "Hyundai Verna",
+    "year": 2020,
+    "last_service_date": "2026-06-06",
+    "odometer_km": 46176,
+    "insurance_expiry": "2027-05-08"
+   }
+  ],
+  "pending_payment_inr": 19800
+ },
+ {
+  "customer_id": "C0110",
+  "name": "Imran Bhat",
+  "phones": [
+   "+916590730467"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04HG1381",
+    "model": "Hyundai Creta",
+    "year": 2017,
+    "last_service_date": "2026-10-25",
+    "odometer_km": 22883,
+    "insurance_expiry": "2027-05-17"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0111",
+  "name": "Swati Patel",
+  "phones": [
+   "+918490776637"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12SN3026",
+    "model": "Hyundai Verna",
+    "year": 2023,
+    "last_service_date": "2026-03-17",
+    "odometer_km": 88292,
+    "insurance_expiry": "2027-01-14"
+   }
+  ],
+  "pending_payment_inr": 16300
+ },
+ {
+  "customer_id": "C0112",
+  "name": "Sanjay Patel",
+  "phones": [
+   "+918123890674"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28UG8117",
+    "model": "Toyota Glanza",
+    "year": 2022,
+    "last_service_date": "2026-03-15",
+    "odometer_km": 82487,
+    "insurance_expiry": "2027-03-27"
+   },
+   {
+    "reg_number": "KA19MJ2912",
+    "model": "Hyundai Verna",
+    "year": 2025,
+    "last_service_date": "2026-12-19",
+    "odometer_km": 88060,
+    "insurance_expiry": "2026-12-26"
+   }
+  ],
+  "pending_payment_inr": 15800
+ },
+ {
+  "customer_id": "C0113",
+  "name": "Deepa Hegde",
+  "phones": [
+   "+917979679412"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12KM7981",
+    "model": "Tata Punch",
+    "year": 2026,
+    "last_service_date": "2026-12-06",
+    "odometer_km": 67178,
+    "insurance_expiry": "2027-04-26"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0114",
+  "name": "Gurpreet Khan",
+  "phones": [
+   "+917835072867"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03SE8480",
+    "model": "Maruti Brezza",
+    "year": 2022,
+    "last_service_date": "2026-06-03",
+    "odometer_km": 55632,
+    "insurance_expiry": "2027-04-11",
+    "open_job": {
+     "job_id": "J83311",
+     "status": "in_progress",
+     "estimate_inr": 20200
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0115",
+  "name": "Prakash Singh",
+  "phones": [
+   "+916831276686"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51JP2458",
+    "model": "Kia Sonet",
+    "year": 2024,
+    "last_service_date": "2026-04-11",
+    "odometer_km": 124095,
+    "insurance_expiry": "2027-04-15"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0116",
+  "name": "Prakash Sharma",
+  "phones": [
+   "+918958263122"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03UJ9850",
+    "model": "Toyota Glanza",
+    "year": 2025,
+    "last_service_date": "2026-01-26",
+    "odometer_km": 17468,
+    "insurance_expiry": "2027-03-19"
+   },
+   {
+    "reg_number": "TN09HT9310",
+    "model": "Hyundai Creta",
+    "year": 2019,
+    "last_service_date": "2026-04-03",
+    "odometer_km": 50619,
+    "insurance_expiry": "2027-01-03"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0117",
+  "name": "Arjun Gowda",
+  "phones": [
+   "+917481237782"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04HC3310",
+    "model": "Hyundai Creta",
+    "year": 2023,
+    "last_service_date": "2026-02-22",
+    "odometer_km": 30594,
+    "insurance_expiry": "2026-10-21"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0118",
+  "name": "Ashok Sharma",
+  "phones": [
+   "+918388647032",
+   "+918819272218"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09DG3209",
+    "model": "Toyota Innova Crysta",
+    "year": 2020,
+    "last_service_date": "2026-06-14",
+    "odometer_km": 76807,
+    "insurance_expiry": "2026-12-02"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0119",
+  "name": "Ayesha Shetty",
+  "phones": [
+   "+918812694108"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03YF4655",
+    "model": "Honda City",
+    "year": 2023,
+    "last_service_date": "2026-03-09",
+    "odometer_km": 40216,
+    "insurance_expiry": "2026-06-21"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0120",
+  "name": "Venkatesh Gowda",
+  "phones": [
+   "+918156959032"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA19PV8391",
+    "model": "Hyundai Venue",
+    "year": 2019,
+    "last_service_date": "2026-09-10",
+    "odometer_km": 15980,
+    "insurance_expiry": "2027-02-08"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0121",
+  "name": "Mohit Gupta",
+  "phones": [
+   "+919167416719"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05SV7810",
+    "model": "Tata Nexon",
+    "year": 2022,
+    "last_service_date": "2026-01-07",
+    "odometer_km": 59531,
+    "insurance_expiry": "2027-02-25"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0122",
+  "name": "Ayesha Menon",
+  "phones": [
+   "+916350056449"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51PK9817",
+    "model": "Hyundai i20",
+    "year": 2017,
+    "last_service_date": "2026-04-05",
+    "odometer_km": 98045,
+    "insurance_expiry": "2027-02-12"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0123",
+  "name": "Gurpreet Chopra",
+  "phones": [
+   "+917578795122"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03WG1667",
+    "model": "Hyundai Verna",
+    "year": 2024,
+    "last_service_date": "2026-05-21",
+    "odometer_km": 86937,
+    "insurance_expiry": "2026-08-07"
+   },
+   {
+    "reg_number": "KA02GB1831",
+    "model": "Hyundai Creta",
+    "year": 2023,
+    "last_service_date": "2026-12-24",
+    "odometer_km": 70781,
+    "insurance_expiry": "2026-09-08"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0124",
+  "name": "Tanvi Patel",
+  "phones": [
+   "+918650294016"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09YB7155",
+    "model": "Hyundai Venue",
+    "year": 2025,
+    "last_service_date": "2026-06-05",
+    "odometer_km": 6499,
+    "insurance_expiry": "2027-02-01"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0125",
+  "name": "Arjun Chopra",
+  "phones": [
+   "+917461924952",
+   "+916308441026"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03AA4990",
+    "model": "Honda City",
+    "year": 2022,
+    "last_service_date": "2026-11-24",
+    "odometer_km": 42304,
+    "insurance_expiry": "2027-06-21"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0126",
+  "name": "Karthik Verma",
+  "phones": [
+   "+918162754433"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04GB3168",
+    "model": "Honda City",
+    "year": 2018,
+    "last_service_date": "2026-05-25",
+    "odometer_km": 5099,
+    "insurance_expiry": "2027-05-02"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0127",
+  "name": "Sandeep Sheikh",
+  "phones": [
+   "+917750469069"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28WW1695",
+    "model": "Mahindra Scorpio-N",
+    "year": 2016,
+    "last_service_date": "2026-08-10",
+    "odometer_km": 78490,
+    "insurance_expiry": "2026-08-28"
+   },
+   {
+    "reg_number": "KA51MA7465",
+    "model": "Hyundai Venue",
+    "year": 2017,
+    "last_service_date": "2026-09-18",
+    "odometer_km": 112515,
+    "insurance_expiry": "2027-06-04"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0128",
+  "name": "Deepa Joshi",
+  "phones": [
+   "+917758209345"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28NN1010",
+    "model": "Mahindra XUV700",
+    "year": 2016,
+    "last_service_date": "2026-10-13",
+    "odometer_km": 58178,
+    "insurance_expiry": "2027-04-04"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0129",
+  "name": "Ravi Rao",
+  "phones": [
+   "+916406396467",
+   "+918449717210"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05ZD1631",
+    "model": "Hyundai Venue",
+    "year": 2017,
+    "last_service_date": "2026-05-28",
+    "odometer_km": 23790,
+    "insurance_expiry": "2026-08-17"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0130",
+  "name": "Bhavna Mehta",
+  "phones": [
+   "+916875484038"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41VX9886",
+    "model": "Kia Sonet",
+    "year": 2020,
+    "last_service_date": "2026-02-11",
+    "odometer_km": 96498,
+    "insurance_expiry": "2026-08-21",
+    "open_job": {
+     "job_id": "J92443",
+     "status": "awaiting_parts",
+     "estimate_inr": 12300
+    }
+   },
+   {
+    "reg_number": "KA19DW9215",
+    "model": "Maruti Brezza",
+    "year": 2023,
+    "last_service_date": "2026-04-28",
+    "odometer_km": 54263,
+    "insurance_expiry": "2027-03-03"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0131",
+  "name": "Siddharth Bhat",
+  "phones": [
+   "+919470509602"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28MG4127",
+    "model": "Hyundai Venue",
+    "year": 2017,
+    "last_service_date": "2026-07-21",
+    "odometer_km": 45271,
+    "insurance_expiry": "2026-11-04",
+    "open_job": {
+     "job_id": "J31204",
+     "status": "ready_for_delivery",
+     "estimate_inr": 8100
+    }
+   }
+  ],
+  "pending_payment_inr": 14400
+ },
+ {
+  "customer_id": "C0132",
+  "name": "Meera Agarwal",
+  "phones": [
+   "+917697913940"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41VD7137",
+    "model": "MG Hector",
+    "year": 2018,
+    "last_service_date": "2026-11-12",
+    "odometer_km": 95920,
+    "insurance_expiry": "2026-10-03"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0133",
+  "name": "Lakshmi Agarwal",
+  "phones": [
+   "+918733548202",
+   "+917905085823"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA19TB8726",
+    "model": "Maruti Baleno",
+    "year": 2026,
+    "last_service_date": "2026-11-19",
+    "odometer_km": 39819,
+    "insurance_expiry": "2027-06-12"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0134",
+  "name": "Arjun Menon",
+  "phones": [
+   "+919568472010"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12UB1480",
+    "model": "Tata Nexon",
+    "year": 2025,
+    "last_service_date": "2026-05-25",
+    "odometer_km": 108601,
+    "insurance_expiry": "2027-06-02"
+   }
+  ],
+  "pending_payment_inr": 16100
+ },
+ {
+  "customer_id": "C0135",
+  "name": "Gurpreet Hegde",
+  "phones": [
+   "+917382823205"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53YJ1993",
+    "model": "Tata Nexon",
+    "year": 2021,
+    "last_service_date": "2026-02-24",
+    "odometer_km": 33627,
+    "insurance_expiry": "2027-01-27",
+    "open_job": {
+     "job_id": "J38786",
+     "status": "awaiting_parts",
+     "estimate_inr": 14100
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0136",
+  "name": "Fatima Shetty",
+  "phones": [
+   "+919196592672"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12HU2074",
+    "model": "Mahindra XUV700",
+    "year": 2020,
+    "last_service_date": "2026-08-24",
+    "odometer_km": 87870,
+    "insurance_expiry": "2026-12-03"
+   }
+  ],
+  "pending_payment_inr": 2100
+ },
+ {
+  "customer_id": "C0137",
+  "name": "Kiran Sheikh",
+  "phones": [
+   "+917112782188",
+   "+917661900795"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53UX2633",
+    "model": "Mahindra Scorpio-N",
+    "year": 2022,
+    "last_service_date": "2026-03-21",
+    "odometer_km": 36930,
+    "insurance_expiry": "2026-10-22"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0138",
+  "name": "Karthik Agarwal",
+  "phones": [
+   "+916556139598",
+   "+916299542419"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02ZU7319",
+    "model": "Mahindra XUV700",
+    "year": 2022,
+    "last_service_date": "2026-01-11",
+    "odometer_km": 51078,
+    "insurance_expiry": "2026-06-26"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0139",
+  "name": "Mary Reddy",
+  "phones": [
+   "+916363842852",
+   "+919349734419"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09PG4666",
+    "model": "Maruti Swift",
+    "year": 2017,
+    "last_service_date": "2026-12-15",
+    "odometer_km": 32921,
+    "insurance_expiry": "2027-02-15"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0140",
+  "name": "Pooja Gowda",
+  "phones": [
+   "+917269223535"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03PX6637",
+    "model": "Mahindra Scorpio-N",
+    "year": 2024,
+    "last_service_date": "2026-04-16",
+    "odometer_km": 127534,
+    "insurance_expiry": "2027-01-21"
+   }
+  ],
+  "pending_payment_inr": 19100
+ },
+ {
+  "customer_id": "C0141",
+  "name": "Arjun Sharma",
+  "phones": [
+   "+916618903544"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05ZG6521",
+    "model": "Toyota Innova Crysta",
+    "year": 2022,
+    "last_service_date": "2026-06-02",
+    "odometer_km": 85221,
+    "insurance_expiry": "2026-06-21",
+    "open_job": {
+     "job_id": "J73229",
+     "status": "in_progress",
+     "estimate_inr": 11900
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0142",
+  "name": "Siddharth Kulkarni",
+  "phones": [
+   "+916886019838"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05YS7591",
+    "model": "Honda City",
+    "year": 2020,
+    "last_service_date": "2026-03-25",
+    "odometer_km": 136807,
+    "insurance_expiry": "2026-10-22",
+    "open_job": {
+     "job_id": "J30246",
+     "status": "in_progress",
+     "estimate_inr": 14200
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0143",
+  "name": "Ramesh Yadav",
+  "phones": [
+   "+918728884667"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28MU7114",
+    "model": "Kia Sonet",
+    "year": 2017,
+    "last_service_date": "2026-02-18",
+    "odometer_km": 91168,
+    "insurance_expiry": "2027-02-07"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0144",
+  "name": "Ritu Malhotra",
+  "phones": [
+   "+917734156991",
+   "+919307424946"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04RG6273",
+    "model": "Honda City",
+    "year": 2018,
+    "last_service_date": "2026-08-26",
+    "odometer_km": 104345,
+    "insurance_expiry": "2027-03-19"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0145",
+  "name": "Swati Malhotra",
+  "phones": [
+   "+919199714332",
+   "+918108162390"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09FC5785",
+    "model": "Honda City",
+    "year": 2026,
+    "last_service_date": "2026-10-02",
+    "odometer_km": 11867,
+    "insurance_expiry": "2026-12-24"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0146",
+  "name": "Shalini Verma",
+  "phones": [
+   "+919497452575"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51SN4002",
+    "model": "MG Hector",
+    "year": 2022,
+    "last_service_date": "2026-11-28",
+    "odometer_km": 89193,
+    "insurance_expiry": "2027-05-24"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0147",
+  "name": "Amit Pillai",
+  "phones": [
+   "+919633463915"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05EC8346",
+    "model": "Maruti Dzire",
+    "year": 2026,
+    "last_service_date": "2026-07-19",
+    "odometer_km": 13006,
+    "insurance_expiry": "2026-07-06",
+    "open_job": {
+     "job_id": "J53622",
+     "status": "in_progress",
+     "estimate_inr": 24900
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0148",
+  "name": "Prakash Verma",
+  "phones": [
+   "+919383880027"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09UJ4701",
+    "model": "Maruti Swift",
+    "year": 2017,
+    "last_service_date": "2026-08-26",
+    "odometer_km": 74997,
+    "insurance_expiry": "2026-07-03"
+   }
+  ],
+  "pending_payment_inr": 4200
+ },
+ {
+  "customer_id": "C0149",
+  "name": "Kavya Singh",
+  "phones": [
+   "+916714900999"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03AX3602",
+    "model": "Toyota Innova Crysta",
+    "year": 2019,
+    "last_service_date": "2026-10-07",
+    "odometer_km": 50984,
+    "insurance_expiry": "2027-01-07"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0150",
+  "name": "Kavya Jain",
+  "phones": [
+   "+918247651178"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03VC4843",
+    "model": "Honda City",
+    "year": 2020,
+    "last_service_date": "2026-03-04",
+    "odometer_km": 118898,
+    "insurance_expiry": "2026-07-08"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0151",
+  "name": "Swati Khan",
+  "phones": [
+   "+918806838997"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28HT2869",
+    "model": "Maruti Swift",
+    "year": 2019,
+    "last_service_date": "2026-09-27",
+    "odometer_km": 131383,
+    "insurance_expiry": "2026-06-14",
+    "open_job": {
+     "job_id": "J37052",
+     "status": "ready_for_delivery",
+     "estimate_inr": 10700
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0152",
+  "name": "Priya Gowda",
+  "phones": [
+   "+919281651317",
+   "+919179864883"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02ND7052",
+    "model": "Maruti Brezza",
+    "year": 2021,
+    "last_service_date": "2026-09-06",
+    "odometer_km": 23372,
+    "insurance_expiry": "2026-06-12"
+   },
+   {
+    "reg_number": "KA19UV9757",
+    "model": "Hyundai i20",
+    "year": 2022,
+    "last_service_date": "2026-05-16",
+    "odometer_km": 20150,
+    "insurance_expiry": "2026-06-04"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0153",
+  "name": "Pooja Sharma",
+  "phones": [
+   "+919649591323"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05WB8948",
+    "model": "Mahindra Scorpio-N",
+    "year": 2025,
+    "last_service_date": "2026-08-16",
+    "odometer_km": 83914,
+    "insurance_expiry": "2027-05-15"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0154",
+  "name": "Ishita Singh",
+  "phones": [
+   "+919703661317"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03NX1506",
+    "model": "Mahindra Scorpio-N",
+    "year": 2024,
+    "last_service_date": "2026-10-09",
+    "odometer_km": 39790,
+    "insurance_expiry": "2027-06-07"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0155",
+  "name": "Bhavna Mehta",
+  "phones": [
+   "+917368630383"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02RE8500",
+    "model": "Mahindra XUV700",
+    "year": 2024,
+    "last_service_date": "2026-03-04",
+    "odometer_km": 40028,
+    "insurance_expiry": "2027-05-05"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0156",
+  "name": "Suresh Nair",
+  "phones": [
+   "+918124927346"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA01XR2160",
+    "model": "Maruti Baleno",
+    "year": 2019,
+    "last_service_date": "2026-05-26",
+    "odometer_km": 22389,
+    "insurance_expiry": "2027-01-24"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0157",
+  "name": "Lakshmi Sharma",
+  "phones": [
+   "+919171132994",
+   "+919643560098"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09SK6761",
+    "model": "Maruti Baleno",
+    "year": 2023,
+    "last_service_date": "2026-04-08",
+    "odometer_km": 135071,
+    "insurance_expiry": "2026-08-27"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0158",
+  "name": "Zoya Joshi",
+  "phones": [
+   "+918891110773"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA19KK8375",
+    "model": "Honda City",
+    "year": 2026,
+    "last_service_date": "2026-02-24",
+    "odometer_km": 9670,
+    "insurance_expiry": "2026-08-23"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0159",
+  "name": "Harleen Pillai",
+  "phones": [
+   "+919190741548"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03AH5356",
+    "model": "Tata Nexon",
+    "year": 2021,
+    "last_service_date": "2026-03-03",
+    "odometer_km": 18378,
+    "insurance_expiry": "2027-06-19",
+    "open_job": {
+     "job_id": "J19919",
+     "status": "awaiting_approval",
+     "estimate_inr": 37200
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0160",
+  "name": "Vikram Mishra",
+  "phones": [
+   "+919672802613"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53NJ7295",
+    "model": "Hyundai Verna",
+    "year": 2024,
+    "last_service_date": "2026-04-07",
+    "odometer_km": 27188,
+    "insurance_expiry": "2026-09-18",
+    "open_job": {
+     "job_id": "J65388",
+     "status": "awaiting_approval",
+     "estimate_inr": 32200
+    }
+   },
+   {
+    "reg_number": "KA05YH2978",
+    "model": "Maruti Brezza",
+    "year": 2017,
+    "last_service_date": "2026-12-16",
+    "odometer_km": 101219,
+    "insurance_expiry": "2027-06-25"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0161",
+  "name": "Fatima Menon",
+  "phones": [
+   "+919731093488"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA01JB4620",
+    "model": "MG Hector",
+    "year": 2023,
+    "last_service_date": "2026-01-21",
+    "odometer_km": 120167,
+    "insurance_expiry": "2027-06-02"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0162",
+  "name": "Rahul Sheikh",
+  "phones": [
+   "+919174224684"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28JX5465",
+    "model": "Kia Sonet",
+    "year": 2018,
+    "last_service_date": "2026-12-16",
+    "odometer_km": 138425,
+    "insurance_expiry": "2026-08-19"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0163",
+  "name": "Ravi Bhat",
+  "phones": [
+   "+917371546396"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA19UN9977",
+    "model": "Tata Nexon",
+    "year": 2019,
+    "last_service_date": "2026-03-10",
+    "odometer_km": 96802,
+    "insurance_expiry": "2027-03-26"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0164",
+  "name": "Deepa Reddy",
+  "phones": [
+   "+919591336235"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03HF5695",
+    "model": "Maruti Brezza",
+    "year": 2023,
+    "last_service_date": "2026-09-08",
+    "odometer_km": 77006,
+    "insurance_expiry": "2027-06-16"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0165",
+  "name": "Sanjay Verma",
+  "phones": [
+   "+917340024073"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28YC1044",
+    "model": "Hyundai Venue",
+    "year": 2022,
+    "last_service_date": "2026-06-13",
+    "odometer_km": 74570,
+    "insurance_expiry": "2027-04-11"
+   }
+  ],
+  "pending_payment_inr": 23900
+ },
+ {
+  "customer_id": "C0166",
+  "name": "Arjun Hegde",
+  "phones": [
+   "+917740168583"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41AF3920",
+    "model": "Kia Seltos",
+    "year": 2023,
+    "last_service_date": "2026-10-06",
+    "odometer_km": 89937,
+    "insurance_expiry": "2027-03-02"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0167",
+  "name": "Divya Rao",
+  "phones": [
+   "+918673292716",
+   "+918773855559"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05UC1655",
+    "model": "Toyota Innova Crysta",
+    "year": 2016,
+    "last_service_date": "2026-10-07",
+    "odometer_km": 57882,
+    "insurance_expiry": "2027-01-20",
+    "open_job": {
+     "job_id": "J58702",
+     "status": "in_progress",
+     "estimate_inr": 34100
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0168",
+  "name": "Farhan Verma",
+  "phones": [
+   "+918268613057"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51NH6350",
+    "model": "Hyundai i20",
+    "year": 2024,
+    "last_service_date": "2026-04-25",
+    "odometer_km": 90900,
+    "insurance_expiry": "2027-02-07"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0169",
+  "name": "Deepa Iyer",
+  "phones": [
+   "+919967963778",
+   "+919989920069"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28KJ4117",
+    "model": "Tata Nexon",
+    "year": 2024,
+    "last_service_date": "2026-09-07",
+    "odometer_km": 21366,
+    "insurance_expiry": "2026-10-23"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0170",
+  "name": "Abdul Jain",
+  "phones": [
+   "+917635620093"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA01UB4138",
+    "model": "Tata Nexon",
+    "year": 2019,
+    "last_service_date": "2026-05-17",
+    "odometer_km": 101172,
+    "insurance_expiry": "2026-07-16"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0171",
+  "name": "Gurpreet Sharma",
+  "phones": [
+   "+918719254474"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03GU4311",
+    "model": "Hyundai Verna",
+    "year": 2024,
+    "last_service_date": "2026-02-24",
+    "odometer_km": 111319,
+    "insurance_expiry": "2026-06-13",
+    "open_job": {
+     "job_id": "J66756",
+     "status": "awaiting_approval",
+     "estimate_inr": 16700
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0172",
+  "name": "Naveen Bhat",
+  "phones": [
+   "+916262350191"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12BU5360",
+    "model": "Mahindra Scorpio-N",
+    "year": 2026,
+    "last_service_date": "2026-02-21",
+    "odometer_km": 31523,
+    "insurance_expiry": "2026-09-18"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0173",
+  "name": "Neha Menon",
+  "phones": [
+   "+917279789337",
+   "+919945285402"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA01JG3075",
+    "model": "Maruti Dzire",
+    "year": 2016,
+    "last_service_date": "2026-08-12",
+    "odometer_km": 77518,
+    "insurance_expiry": "2027-06-13"
+   },
+   {
+    "reg_number": "KA04BT3848",
+    "model": "MG Hector",
+    "year": 2016,
+    "last_service_date": "2026-04-06",
+    "odometer_km": 139610,
+    "insurance_expiry": "2027-06-01",
+    "open_job": {
+     "job_id": "J79775",
+     "status": "awaiting_parts",
+     "estimate_inr": 13500
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0174",
+  "name": "Joseph Khan",
+  "phones": [
+   "+919501833841"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09UA4015",
+    "model": "Maruti Brezza",
+    "year": 2018,
+    "last_service_date": "2026-04-23",
+    "odometer_km": 17448,
+    "insurance_expiry": "2027-06-11"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0175",
+  "name": "Zoya Sheikh",
+  "phones": [
+   "+917667318510",
+   "+919824466820"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53ZV2813",
+    "model": "Maruti Baleno",
+    "year": 2026,
+    "last_service_date": "2026-05-08",
+    "odometer_km": 32639,
+    "insurance_expiry": "2026-11-28"
+   }
+  ],
+  "pending_payment_inr": 16500
+ },
+ {
+  "customer_id": "C0176",
+  "name": "Joseph Joshi",
+  "phones": [
+   "+918154819434",
+   "+918443442955"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28NE5073",
+    "model": "Hyundai Verna",
+    "year": 2023,
+    "last_service_date": "2026-01-24",
+    "odometer_km": 49549,
+    "insurance_expiry": "2027-01-24"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0177",
+  "name": "Amit Singh",
+  "phones": [
+   "+917356650163"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12GB8136",
+    "model": "Toyota Glanza",
+    "year": 2018,
+    "last_service_date": "2026-01-01",
+    "odometer_km": 51894,
+    "insurance_expiry": "2027-04-03"
+   },
+   {
+    "reg_number": "KA53WN9862",
+    "model": "Maruti Dzire",
+    "year": 2024,
+    "last_service_date": "2026-09-25",
+    "odometer_km": 18486,
+    "insurance_expiry": "2027-06-14",
+    "open_job": {
+     "job_id": "J44682",
+     "status": "awaiting_approval",
+     "estimate_inr": 33200
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0178",
+  "name": "Ramesh Patel",
+  "phones": [
+   "+917530557089"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53DT6613",
+    "model": "Hyundai Venue",
+    "year": 2017,
+    "last_service_date": "2026-05-26",
+    "odometer_km": 13920,
+    "insurance_expiry": "2027-03-09"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0179",
+  "name": "Kiran Pillai",
+  "phones": [
+   "+918130835909"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03EG3750",
+    "model": "Toyota Innova Crysta",
+    "year": 2016,
+    "last_service_date": "2026-01-03",
+    "odometer_km": 102849,
+    "insurance_expiry": "2027-06-02"
+   }
+  ],
+  "pending_payment_inr": 21100
+ },
+ {
+  "customer_id": "C0180",
+  "name": "Ishita Malhotra",
+  "phones": [
+   "+919317284249"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05SX8982",
+    "model": "Mahindra Scorpio-N",
+    "year": 2023,
+    "last_service_date": "2026-11-08",
+    "odometer_km": 109286,
+    "insurance_expiry": "2026-10-13"
+   },
+   {
+    "reg_number": "KA01AM7773",
+    "model": "Tata Punch",
+    "year": 2020,
+    "last_service_date": "2026-02-18",
+    "odometer_km": 92846,
+    "insurance_expiry": "2026-09-15"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0181",
+  "name": "Rohit Pillai",
+  "phones": [
+   "+918534136844"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA01GH9950",
+    "model": "Maruti Dzire",
+    "year": 2023,
+    "last_service_date": "2026-10-16",
+    "odometer_km": 123691,
+    "insurance_expiry": "2027-04-14"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0182",
+  "name": "Prakash Sharma",
+  "phones": [
+   "+918524666776"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09SU7855",
+    "model": "Kia Sonet",
+    "year": 2017,
+    "last_service_date": "2026-07-15",
+    "odometer_km": 106579,
+    "insurance_expiry": "2026-11-20",
+    "open_job": {
+     "job_id": "J95912",
+     "status": "ready_for_delivery",
+     "estimate_inr": 31300
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0183",
+  "name": "Ishita Bhat",
+  "phones": [
+   "+918727315249",
+   "+919133665518"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05DR2656",
+    "model": "Tata Nexon",
+    "year": 2021,
+    "last_service_date": "2026-05-03",
+    "odometer_km": 37809,
+    "insurance_expiry": "2027-06-10"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0184",
+  "name": "Imran Kulkarni",
+  "phones": [
+   "+918161523994"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28ZK4517",
+    "model": "Tata Nexon",
+    "year": 2025,
+    "last_service_date": "2026-06-05",
+    "odometer_km": 82612,
+    "insurance_expiry": "2026-12-01"
+   },
+   {
+    "reg_number": "KA41XX4535",
+    "model": "Tata Nexon",
+    "year": 2017,
+    "last_service_date": "2026-04-13",
+    "odometer_km": 139494,
+    "insurance_expiry": "2027-05-03",
+    "open_job": {
+     "job_id": "J30987",
+     "status": "awaiting_approval",
+     "estimate_inr": 32800
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0185",
+  "name": "Sanjay Malhotra",
+  "phones": [
+   "+918146484652"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09NF8931",
+    "model": "Tata Punch",
+    "year": 2026,
+    "last_service_date": "2026-12-20",
+    "odometer_km": 131508,
+    "insurance_expiry": "2027-02-10",
+    "open_job": {
+     "job_id": "J77037",
+     "status": "ready_for_delivery",
+     "estimate_inr": 33000
+    }
+   },
+   {
+    "reg_number": "TN09HX3495",
+    "model": "Hyundai Creta",
+    "year": 2018,
+    "last_service_date": "2026-04-18",
+    "odometer_km": 57419,
+    "insurance_expiry": "2026-07-18"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0186",
+  "name": "Amit Kulkarni",
+  "phones": [
+   "+917512315217",
+   "+916747862813"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41RK8743",
+    "model": "Hyundai Venue",
+    "year": 2021,
+    "last_service_date": "2026-03-17",
+    "odometer_km": 6465,
+    "insurance_expiry": "2027-03-06"
+   },
+   {
+    "reg_number": "KA02VG6071",
+    "model": "Maruti Baleno",
+    "year": 2017,
+    "last_service_date": "2026-01-11",
+    "odometer_km": 34316,
+    "insurance_expiry": "2027-01-19"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0187",
+  "name": "Suresh Joshi",
+  "phones": [
+   "+918722096645"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA19WY3378",
+    "model": "Hyundai Creta",
+    "year": 2018,
+    "last_service_date": "2026-08-07",
+    "odometer_km": 32765,
+    "insurance_expiry": "2027-03-11"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0188",
+  "name": "Priya Nair",
+  "phones": [
+   "+918272385150"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05KC4417",
+    "model": "Maruti Baleno",
+    "year": 2024,
+    "last_service_date": "2026-11-18",
+    "odometer_km": 110471,
+    "insurance_expiry": "2026-10-10"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0189",
+  "name": "Neha Mishra",
+  "phones": [
+   "+916172403342"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53DK5286",
+    "model": "Hyundai Creta",
+    "year": 2021,
+    "last_service_date": "2026-06-25",
+    "odometer_km": 94380,
+    "insurance_expiry": "2027-02-23",
+    "open_job": {
+     "job_id": "J10816",
+     "status": "awaiting_parts",
+     "estimate_inr": 39500
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0190",
+  "name": "Kiran Khan",
+  "phones": [
+   "+916934045399",
+   "+918171507392"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53KB8542",
+    "model": "Toyota Glanza",
+    "year": 2016,
+    "last_service_date": "2026-04-19",
+    "odometer_km": 47756,
+    "insurance_expiry": "2027-02-07",
+    "open_job": {
+     "job_id": "J49165",
+     "status": "ready_for_delivery",
+     "estimate_inr": 25700
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0191",
+  "name": "Rohit Hegde",
+  "phones": [
+   "+918905163467"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04RY9514",
+    "model": "Toyota Innova Crysta",
+    "year": 2023,
+    "last_service_date": "2026-01-01",
+    "odometer_km": 20529,
+    "insurance_expiry": "2027-05-23"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0192",
+  "name": "Mary Chopra",
+  "phones": [
+   "+918617260413"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41DE3018",
+    "model": "Hyundai i20",
+    "year": 2023,
+    "last_service_date": "2026-07-02",
+    "odometer_km": 23385,
+    "insurance_expiry": "2027-01-14",
+    "open_job": {
+     "job_id": "J68650",
+     "status": "awaiting_parts",
+     "estimate_inr": 32800
+    }
+   },
+   {
+    "reg_number": "AP28FV9842",
+    "model": "Kia Sonet",
+    "year": 2024,
+    "last_service_date": "2026-08-23",
+    "odometer_km": 18507,
+    "insurance_expiry": "2026-08-22"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0193",
+  "name": "Ayesha Bhat",
+  "phones": [
+   "+916640328667",
+   "+917284671034"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03GR4779",
+    "model": "Hyundai Verna",
+    "year": 2024,
+    "last_service_date": "2026-07-02",
+    "odometer_km": 51341,
+    "insurance_expiry": "2027-04-24"
+   }
+  ],
+  "pending_payment_inr": 11100
+ },
+ {
+  "customer_id": "C0194",
+  "name": "Neha Patel",
+  "phones": [
+   "+917169877401"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28MT9341",
+    "model": "Toyota Innova Crysta",
+    "year": 2026,
+    "last_service_date": "2026-09-21",
+    "odometer_km": 57945,
+    "insurance_expiry": "2026-07-09"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0195",
+  "name": "Sunita Gowda",
+  "phones": [
+   "+919434535654"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03GW8037",
+    "model": "Maruti Dzire",
+    "year": 2025,
+    "last_service_date": "2026-03-20",
+    "odometer_km": 106129,
+    "insurance_expiry": "2027-05-28",
+    "open_job": {
+     "job_id": "J34689",
+     "status": "ready_for_delivery",
+     "estimate_inr": 23400
+    }
+   }
+  ],
+  "pending_payment_inr": 6600
+ },
+ {
+  "customer_id": "C0196",
+  "name": "Farhan Joshi",
+  "phones": [
+   "+917307182277"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04UK8391",
+    "model": "Hyundai i20",
+    "year": 2022,
+    "last_service_date": "2026-04-22",
+    "odometer_km": 18280,
+    "insurance_expiry": "2027-01-08"
+   },
+   {
+    "reg_number": "MH12JV1282",
+    "model": "Hyundai Venue",
+    "year": 2025,
+    "last_service_date": "2026-02-13",
+    "odometer_km": 139347,
+    "insurance_expiry": "2027-06-12"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0197",
+  "name": "Imran Gupta",
+  "phones": [
+   "+917671851091"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04ED1145",
+    "model": "Tata Punch",
+    "year": 2018,
+    "last_service_date": "2026-12-19",
+    "odometer_km": 80357,
+    "insurance_expiry": "2026-10-09"
+   }
+  ],
+  "pending_payment_inr": 18800
+ },
+ {
+  "customer_id": "C0198",
+  "name": "Kiran Verma",
+  "phones": [
+   "+916910205293"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04NY3626",
+    "model": "Hyundai Venue",
+    "year": 2026,
+    "last_service_date": "2026-09-03",
+    "odometer_km": 119561,
+    "insurance_expiry": "2026-06-11"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0199",
+  "name": "Suresh Joshi",
+  "phones": [
+   "+918323633363"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12UN6064",
+    "model": "Hyundai i20",
+    "year": 2019,
+    "last_service_date": "2026-10-22",
+    "odometer_km": 106858,
+    "insurance_expiry": "2027-03-16",
+    "open_job": {
+     "job_id": "J41621",
+     "status": "awaiting_parts",
+     "estimate_inr": 14700
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0200",
+  "name": "Meera Das",
+  "phones": [
+   "+918112295499"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12DN1006",
+    "model": "Honda City",
+    "year": 2026,
+    "last_service_date": "2026-01-25",
+    "odometer_km": 134060,
+    "insurance_expiry": "2026-12-15",
+    "open_job": {
+     "job_id": "J83227",
+     "status": "in_progress",
+     "estimate_inr": 19900
+    }
+   },
+   {
+    "reg_number": "KA53FC9072",
+    "model": "Toyota Glanza",
+    "year": 2019,
+    "last_service_date": "2026-04-15",
+    "odometer_km": 71994,
+    "insurance_expiry": "2027-05-25"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0201",
+  "name": "Ashok Gowda",
+  "phones": [
+   "+919238514521"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA19RC4057",
+    "model": "Toyota Innova Crysta",
+    "year": 2019,
+    "last_service_date": "2026-08-04",
+    "odometer_km": 39185,
+    "insurance_expiry": "2026-09-15"
+   },
+   {
+    "reg_number": "KA19AR8179",
+    "model": "Toyota Glanza",
+    "year": 2020,
+    "last_service_date": "2026-10-10",
+    "odometer_km": 9017,
+    "insurance_expiry": "2026-06-01"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0202",
+  "name": "Arjun Das",
+  "phones": [
+   "+918447469288"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28HH7538",
+    "model": "Maruti Swift",
+    "year": 2025,
+    "last_service_date": "2026-05-28",
+    "odometer_km": 62889,
+    "insurance_expiry": "2026-12-19"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0203",
+  "name": "Pooja Kulkarni",
+  "phones": [
+   "+918397271569"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53MG5288",
+    "model": "Maruti Brezza",
+    "year": 2016,
+    "last_service_date": "2026-09-28",
+    "odometer_km": 108306,
+    "insurance_expiry": "2027-06-20",
+    "open_job": {
+     "job_id": "J42951",
+     "status": "ready_for_delivery",
+     "estimate_inr": 33700
+    }
+   }
+  ],
+  "pending_payment_inr": 23400
+ },
+ {
+  "customer_id": "C0204",
+  "name": "Karthik Fernandes",
+  "phones": [
+   "+919720681720"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28RB2086",
+    "model": "Tata Punch",
+    "year": 2026,
+    "last_service_date": "2026-08-04",
+    "odometer_km": 52523,
+    "insurance_expiry": "2026-07-22"
+   }
+  ],
+  "pending_payment_inr": 13400
+ },
+ {
+  "customer_id": "C0205",
+  "name": "Harleen Gupta",
+  "phones": [
+   "+916926451939"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05BC2251",
+    "model": "Hyundai Creta",
+    "year": 2022,
+    "last_service_date": "2026-05-20",
+    "odometer_km": 130835,
+    "insurance_expiry": "2027-06-23",
+    "open_job": {
+     "job_id": "J77826",
+     "status": "awaiting_parts",
+     "estimate_inr": 24700
+    }
+   }
+  ],
+  "pending_payment_inr": 17400
+ },
+ {
+  "customer_id": "C0206",
+  "name": "Lakshmi Mehta",
+  "phones": [
+   "+916561215878"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02ZD8283",
+    "model": "Hyundai Venue",
+    "year": 2020,
+    "last_service_date": "2026-12-08",
+    "odometer_km": 56798,
+    "insurance_expiry": "2027-04-15"
+   }
+  ],
+  "pending_payment_inr": 5300
+ },
+ {
+  "customer_id": "C0207",
+  "name": "Mary Iyer",
+  "phones": [
+   "+917675970473"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09ZM7365",
+    "model": "Hyundai Creta",
+    "year": 2026,
+    "last_service_date": "2026-01-01",
+    "odometer_km": 36763,
+    "insurance_expiry": "2027-03-02"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0208",
+  "name": "Anjali Kulkarni",
+  "phones": [
+   "+917716862997",
+   "+919898345647"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA01SV8302",
+    "model": "Hyundai Creta",
+    "year": 2025,
+    "last_service_date": "2026-09-26",
+    "odometer_km": 41510,
+    "insurance_expiry": "2026-12-03"
+   },
+   {
+    "reg_number": "AP28XD5956",
+    "model": "Hyundai Venue",
+    "year": 2025,
+    "last_service_date": "2026-01-17",
+    "odometer_km": 55891,
+    "insurance_expiry": "2027-05-10"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0209",
+  "name": "Joseph Chopra",
+  "phones": [
+   "+919605683038"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09AW4876",
+    "model": "Hyundai Creta",
+    "year": 2024,
+    "last_service_date": "2026-04-08",
+    "odometer_km": 7051,
+    "insurance_expiry": "2026-07-25"
+   },
+   {
+    "reg_number": "TN09XF6414",
+    "model": "Kia Sonet",
+    "year": 2017,
+    "last_service_date": "2026-06-26",
+    "odometer_km": 22244,
+    "insurance_expiry": "2026-10-13"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0210",
+  "name": "Fatima Sheikh",
+  "phones": [
+   "+919802406354",
+   "+916373885023"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA19CV7029",
+    "model": "Mahindra XUV700",
+    "year": 2018,
+    "last_service_date": "2026-05-15",
+    "odometer_km": 115746,
+    "insurance_expiry": "2026-07-21"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0211",
+  "name": "Rahul Shetty",
+  "phones": [
+   "+916258230707"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12NC8929",
+    "model": "Toyota Innova Crysta",
+    "year": 2018,
+    "last_service_date": "2026-06-18",
+    "odometer_km": 33168,
+    "insurance_expiry": "2027-04-20"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0212",
+  "name": "Karthik Agarwal",
+  "phones": [
+   "+919674035562"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12XE2828",
+    "model": "Mahindra XUV700",
+    "year": 2017,
+    "last_service_date": "2026-12-25",
+    "odometer_km": 79898,
+    "insurance_expiry": "2027-05-21"
+   },
+   {
+    "reg_number": "AP28RB4877",
+    "model": "Hyundai i20",
+    "year": 2020,
+    "last_service_date": "2026-01-19",
+    "odometer_km": 14442,
+    "insurance_expiry": "2027-05-12"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0213",
+  "name": "Kavya Gupta",
+  "phones": [
+   "+917407804888"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04NW8564",
+    "model": "Toyota Glanza",
+    "year": 2026,
+    "last_service_date": "2026-09-09",
+    "odometer_km": 104437,
+    "insurance_expiry": "2026-12-26"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0214",
+  "name": "Kavya Mehta",
+  "phones": [
+   "+919870289029"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53WA4289",
+    "model": "Kia Sonet",
+    "year": 2025,
+    "last_service_date": "2026-05-28",
+    "odometer_km": 97357,
+    "insurance_expiry": "2027-03-07"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0215",
+  "name": "Anjali Rao",
+  "phones": [
+   "+919316487811"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04YK1019",
+    "model": "Mahindra XUV700",
+    "year": 2016,
+    "last_service_date": "2026-12-04",
+    "odometer_km": 94174,
+    "insurance_expiry": "2027-05-16"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0216",
+  "name": "Kavya Fernandes",
+  "phones": [
+   "+917445539851"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03XZ9938",
+    "model": "Maruti Baleno",
+    "year": 2017,
+    "last_service_date": "2026-03-14",
+    "odometer_km": 12879,
+    "insurance_expiry": "2026-07-25"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0217",
+  "name": "Bhavna Yadav",
+  "phones": [
+   "+919632487469"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41GX6551",
+    "model": "Toyota Innova Crysta",
+    "year": 2017,
+    "last_service_date": "2026-04-10",
+    "odometer_km": 106645,
+    "insurance_expiry": "2026-12-07"
+   },
+   {
+    "reg_number": "MH12GM7387",
+    "model": "Hyundai i20",
+    "year": 2024,
+    "last_service_date": "2026-09-01",
+    "odometer_km": 76779,
+    "insurance_expiry": "2027-01-03"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0218",
+  "name": "Rohit Iyer",
+  "phones": [
+   "+918903015977"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28XG2414",
+    "model": "Honda City",
+    "year": 2017,
+    "last_service_date": "2026-07-03",
+    "odometer_km": 16463,
+    "insurance_expiry": "2027-04-11",
+    "open_job": {
+     "job_id": "J27049",
+     "status": "awaiting_approval",
+     "estimate_inr": 13000
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0219",
+  "name": "Deepa Iyer",
+  "phones": [
+   "+917791291741"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12FU4202",
+    "model": "Maruti Brezza",
+    "year": 2019,
+    "last_service_date": "2026-05-27",
+    "odometer_km": 60967,
+    "insurance_expiry": "2026-06-21"
+   }
+  ],
+  "pending_payment_inr": 5500
+ },
+ {
+  "customer_id": "C0220",
+  "name": "Vikram Chopra",
+  "phones": [
+   "+916741565396",
+   "+916500387034"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA01VN7539",
+    "model": "Tata Punch",
+    "year": 2019,
+    "last_service_date": "2026-11-13",
+    "odometer_km": 56954,
+    "insurance_expiry": "2026-07-15"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0221",
+  "name": "Anjali Patel",
+  "phones": [
+   "+917983143738"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51UV1153",
+    "model": "Maruti Dzire",
+    "year": 2020,
+    "last_service_date": "2026-06-24",
+    "odometer_km": 122740,
+    "insurance_expiry": "2027-03-23",
+    "open_job": {
+     "job_id": "J47817",
+     "status": "in_progress",
+     "estimate_inr": 24600
+    }
+   }
+  ],
+  "pending_payment_inr": 3000
+ },
+ {
+  "customer_id": "C0222",
+  "name": "Kavya Menon",
+  "phones": [
+   "+919423754783"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA02YR7840",
+    "model": "Kia Sonet",
+    "year": 2021,
+    "last_service_date": "2026-11-13",
+    "odometer_km": 103912,
+    "insurance_expiry": "2026-07-03",
+    "open_job": {
+     "job_id": "J84954",
+     "status": "in_progress",
+     "estimate_inr": 7200
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0223",
+  "name": "Ishita Shetty",
+  "phones": [
+   "+919638570585"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA51HG4303",
+    "model": "Mahindra Scorpio-N",
+    "year": 2024,
+    "last_service_date": "2026-06-07",
+    "odometer_km": 10118,
+    "insurance_expiry": "2026-10-05",
+    "open_job": {
+     "job_id": "J30908",
+     "status": "in_progress",
+     "estimate_inr": 21600
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0224",
+  "name": "Imran Shetty",
+  "phones": [
+   "+918678109599",
+   "+918173766964"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41WN5779",
+    "model": "Hyundai Verna",
+    "year": 2023,
+    "last_service_date": "2026-06-14",
+    "odometer_km": 54222,
+    "insurance_expiry": "2026-07-16"
+   }
+  ],
+  "pending_payment_inr": 21100
+ },
+ {
+  "customer_id": "C0225",
+  "name": "Prakash Mishra",
+  "phones": [
+   "+916222917019"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28SK4647",
+    "model": "Hyundai Verna",
+    "year": 2018,
+    "last_service_date": "2026-12-05",
+    "odometer_km": 32282,
+    "insurance_expiry": "2027-02-13"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0226",
+  "name": "Shalini Sharma",
+  "phones": [
+   "+919881542928"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12ZA9085",
+    "model": "MG Hector",
+    "year": 2023,
+    "last_service_date": "2026-10-27",
+    "odometer_km": 96133,
+    "insurance_expiry": "2027-04-13"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0227",
+  "name": "Ravi Mishra",
+  "phones": [
+   "+919593445228"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05NW9100",
+    "model": "MG Hector",
+    "year": 2018,
+    "last_service_date": "2026-07-26",
+    "odometer_km": 44458,
+    "insurance_expiry": "2027-04-05",
+    "open_job": {
+     "job_id": "J77073",
+     "status": "ready_for_delivery",
+     "estimate_inr": 26200
+    }
+   },
+   {
+    "reg_number": "MH12UN5370",
+    "model": "Toyota Glanza",
+    "year": 2020,
+    "last_service_date": "2026-08-18",
+    "odometer_km": 84492,
+    "insurance_expiry": "2027-05-01",
+    "open_job": {
+     "job_id": "J64524",
+     "status": "awaiting_parts",
+     "estimate_inr": 36000
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0228",
+  "name": "Abdul Joshi",
+  "phones": [
+   "+919930847779"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12UJ2320",
+    "model": "Kia Sonet",
+    "year": 2016,
+    "last_service_date": "2026-01-18",
+    "odometer_km": 105609,
+    "insurance_expiry": "2026-12-03"
+   }
+  ],
+  "pending_payment_inr": 17000
+ },
+ {
+  "customer_id": "C0229",
+  "name": "Ishita Rao",
+  "phones": [
+   "+917596597830"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12AU6112",
+    "model": "Hyundai i20",
+    "year": 2026,
+    "last_service_date": "2026-08-01",
+    "odometer_km": 47176,
+    "insurance_expiry": "2027-01-11"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0230",
+  "name": "Abdul Nair",
+  "phones": [
+   "+919580925825"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09DG9402",
+    "model": "Hyundai i20",
+    "year": 2023,
+    "last_service_date": "2026-07-14",
+    "odometer_km": 35233,
+    "insurance_expiry": "2027-04-09",
+    "open_job": {
+     "job_id": "J21289",
+     "status": "awaiting_approval",
+     "estimate_inr": 11800
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0231",
+  "name": "Manoj Gowda",
+  "phones": [
+   "+918827507719"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA41PF6412",
+    "model": "Toyota Glanza",
+    "year": 2025,
+    "last_service_date": "2026-10-27",
+    "odometer_km": 89941,
+    "insurance_expiry": "2026-09-06"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0232",
+  "name": "Tanvi Sheikh",
+  "phones": [
+   "+916573378316"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05EP1505",
+    "model": "Kia Seltos",
+    "year": 2022,
+    "last_service_date": "2026-07-15",
+    "odometer_km": 61964,
+    "insurance_expiry": "2027-04-04"
+   }
+  ],
+  "pending_payment_inr": 21100
+ },
+ {
+  "customer_id": "C0233",
+  "name": "Rekha Das",
+  "phones": [
+   "+919420109134"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA04JU5779",
+    "model": "Hyundai Verna",
+    "year": 2019,
+    "last_service_date": "2026-08-10",
+    "odometer_km": 55002,
+    "insurance_expiry": "2026-06-13"
+   },
+   {
+    "reg_number": "KA03UB8844",
+    "model": "Kia Seltos",
+    "year": 2023,
+    "last_service_date": "2026-08-20",
+    "odometer_km": 45858,
+    "insurance_expiry": "2026-08-14"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0234",
+  "name": "Shalini Reddy",
+  "phones": [
+   "+916508076383"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "AP28TZ7675",
+    "model": "Hyundai Venue",
+    "year": 2026,
+    "last_service_date": "2026-07-21",
+    "odometer_km": 48157,
+    "insurance_expiry": "2026-09-02"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0235",
+  "name": "Suresh Yadav",
+  "phones": [
+   "+917856699272"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA53WG4088",
+    "model": "MG Hector",
+    "year": 2026,
+    "last_service_date": "2026-07-19",
+    "odometer_km": 56555,
+    "insurance_expiry": "2026-07-01"
+   }
+  ],
+  "pending_payment_inr": 20700
+ },
+ {
+  "customer_id": "C0236",
+  "name": "Lakshmi Reddy",
+  "phones": [
+   "+919576603495"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12RU9398",
+    "model": "Maruti Baleno",
+    "year": 2026,
+    "last_service_date": "2026-12-27",
+    "odometer_km": 119941,
+    "insurance_expiry": "2027-04-15"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0237",
+  "name": "Bhavna Hegde",
+  "phones": [
+   "+918372175217"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "MH12VN3759",
+    "model": "Tata Punch",
+    "year": 2019,
+    "last_service_date": "2026-11-16",
+    "odometer_km": 65247,
+    "insurance_expiry": "2027-06-03"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0238",
+  "name": "Meera Chopra",
+  "phones": [
+   "+918520061734"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA03BU9691",
+    "model": "Hyundai Verna",
+    "year": 2018,
+    "last_service_date": "2026-10-05",
+    "odometer_km": 44555,
+    "insurance_expiry": "2027-01-07"
+   },
+   {
+    "reg_number": "KA02KT9659",
+    "model": "Maruti Swift",
+    "year": 2016,
+    "last_service_date": "2026-10-28",
+    "odometer_km": 65533,
+    "insurance_expiry": "2027-04-16"
+   }
+  ]
+ },
+ {
+  "customer_id": "C0239",
+  "name": "Venkatesh Gupta",
+  "phones": [
+   "+916142670419"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "TN09AK1651",
+    "model": "Toyota Innova Crysta",
+    "year": 2019,
+    "last_service_date": "2026-08-21",
+    "odometer_km": 11237,
+    "insurance_expiry": "2027-02-27",
+    "open_job": {
+     "job_id": "J46301",
+     "status": "awaiting_parts",
+     "estimate_inr": 9300
+    }
+   }
+  ]
+ },
+ {
+  "customer_id": "C0240",
+  "name": "Gurpreet Verma",
+  "phones": [
+   "+918470024132",
+   "+918996378980"
+  ],
+  "vehicles": [
+   {
+    "reg_number": "KA05KB7020",
+    "model": "Maruti Dzire",
+    "year": 2020,
+    "last_service_date": "2026-06-04",
+    "odometer_km": 133762,
+    "insurance_expiry": "2027-01-19",
+    "open_job": {
+     "job_id": "J57467",
+     "status": "awaiting_approval",
+     "estimate_inr": 38700
+    }
+   }
+  ]
+ }
+]

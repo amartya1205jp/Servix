@@ -1,0 +1,43 @@
+{
+  "thread_id": "D064",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-14T15:25:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917772167198",
+      "ts": "2027-01-14T15:18:00+05:30",
+      "type": "text",
+      "text": "Urgent!! Glanza ke bonnet se dhuan nikal raha hai, kal hi service karwayi thi aapke yahan"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917772167198",
+      "ts": "2027-01-14T15:19:00+05:30",
+      "type": "text",
+      "text": "Hosur road pe side mein rok di hai, Silk Board ke paas. Kya karu? Start karu ya nahi?"
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+917772167198",
+      "ts": "2027-01-14T15:21:00+05:30",
+      "type": "text",
+      "text": "Ma'am please do NOT start the car. Hum towing bhej rahe hai, live location share kijiye."
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917772167198",
+      "ts": "2027-01-14T15:24:00+05:30",
+      "type": "text",
+      "text": "location bhej di. jaldi please 🙏"
+    }
+  ]
+}

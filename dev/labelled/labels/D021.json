@@ -1,0 +1,35 @@
+{
+  "thread_id": "D021",
+  "expected": {
+    "customer_id": "C0059",
+    "intent": "complaint",
+    "vehicle": {
+      "model": "Maruti Swift",
+      "reg_number": "KA04NW8576"
+    },
+    "issue_category": "none",
+    "urgency": "high",
+    "mood": "angry",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": true,
+      "reason": "legal_threat"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "dealer_replies"
+  ],
+  "notes": "Items missing from car; police complaint/FIR = legal_threat. No car fault -> issue none."
+}

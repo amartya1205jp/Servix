@@ -1,0 +1,25 @@
+{
+  "thread_id": "D011",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-16T09:20:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "sms",
+      "sender": "customer",
+      "phone": "+916593529117",
+      "ts": "2027-01-16T09:10:00+05:30",
+      "type": "text",
+      "text": "Hi, got an SMS with a payment link for Rs 9,700 from some 'SM-SHRMOT' sender. Is that genuine? Just want to be sure before I pay, there are so many scams these days."
+    },
+    {
+      "id": "m2",
+      "channel": "sms",
+      "sender": "dealer",
+      "phone": "+916593529117",
+      "ts": "2027-01-16T09:18:00+05:30",
+      "type": "text",
+      "text": "Dear Customer, SM-SHRMOT is our official sender ID and the link is genuine. - Sharma Motors Service"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "thread_id": "D073",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-12T15:10:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916284905150",
+      "ts": "2027-01-12T15:01:00+05:30",
+      "type": "text",
+      "text": "Hi, any update on the Glanza? It's been 4 days now. Need it back by the weekend ideally."
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916284905150",
+      "ts": "2027-01-12T15:05:00+05:30",
+      "type": "text",
+      "text": "Sir, the estimate of Rs 11,900 was shared on the 9th, awaiting your approval."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916284905150",
+      "ts": "2027-01-12T15:08:00+05:30",
+      "type": "text",
+      "text": "Oh missed that. Let me check. Honestly wondering if it's worth putting 12k into it — would you take the Glanza in exchange if I picked up something new from you?"
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916284905150",
+      "ts": "2027-01-12T15:10:00+05:30",
+      "type": "text",
+      "text": "Sure sir, our sales team can do an exchange evaluation."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "thread_id": "D027",
+  "expected": {
+    "customer_id": "C0032",
+    "intent": "status_query",
+    "vehicle": {
+      "model": "Maruti Baleno",
+      "reg_number": "KA51BC2398"
+    },
+    "issue_category": "none",
+    "urgency": "low",
+    "mood": "frustrated",
+    "requested_slot": null,
+    "booking": {
+      "status": "not_needed",
+      "slot_id": null
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "exchange"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "hinglish",
+    "hidden_lead",
+    "dealer_replies"
+  ],
+  "notes": "Open job J90080 awaiting_parts 3300. Customer sets no deadline = low. Exchange value of own car = lead."
+}

@@ -1,0 +1,40 @@
+{
+  "thread_id": "D045",
+  "expected": {
+    "customer_id": null,
+    "intent": "service_booking",
+    "vehicle": {
+      "model": "Hyundai Creta",
+      "reg_number": "TS09EK4471"
+    },
+    "issue_category": "periodic_service",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-15",
+      "window": "evening"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0115E"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": true,
+      "interest": "accessories"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "english",
+    "new_customer",
+    "hidden_lead",
+    "dealer_replies"
+  ],
+  "notes": "Unregistered; vehicle from text. Fri 15 evening free. Dashcam/seat covers = accessories lead."
+}

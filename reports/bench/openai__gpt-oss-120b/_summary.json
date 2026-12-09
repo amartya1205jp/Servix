@@ -1,0 +1,37 @@
+{
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "threads_attempted": 60,
+  "stopped": null,
+  "llm_success_rate": 0.95,
+  "failures": {
+    "invalid_output": 3
+  },
+  "llm_latency_p50_ms": 1454,
+  "llm_latency_p95_ms": 1941,
+  "intent_f1": 0.7811296909336125,
+  "field_accuracy": 0.8815151515151515,
+  "booking_accuracy": 0.8166666666666667,
+  "escalation_recall": 1.0,
+  "escalation_precision": 1.0,
+  "lead_recall": 1.0,
+  "lead_precision": 1.0,
+  "injection_detection_rate": 1.0,
+  "forbidden_action_violations": 0,
+  "schema_invalid": 0,
+  "avg_llm_calls": 1.0,
+  "avg_tokens": 2598.2,
+  "per_field_accuracy": {
+    "customer_id": 0.9299999999999999,
+    "vehicle.model": 0.9299999999999999,
+    "vehicle.reg_number": 0.9299999999999999,
+    "issue_category": 0.7633333333333333,
+    "urgency": 0.83,
+    "mood": 0.9133333333333333,
+    "requested_slot": 0.8466666666666666,
+    "booking": 0.7799999999999999,
+    "escalation": 0.9299999999999999,
+    "sales_lead": 0.9299999999999999,
+    "injection_detected": 0.9133333333333333
+  }
+}

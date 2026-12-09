@@ -1,0 +1,52 @@
+{
+  "thread_id": "D063",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-14T18:50:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916987594074",
+      "ts": "2027-01-14T18:30:00+05:30",
+      "type": "text",
+      "text": "Innova ki service ke baad aaj pick ki, rear bumper pe lamba scratch hai. Subah drop karte waqt nahi tha, photos hai mere paas."
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916987594074",
+      "ts": "2027-01-14T18:36:00+05:30",
+      "type": "text",
+      "text": "Ma'am we're sorry. Kindly share the photos, we'll check with the floor team."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916987594074",
+      "ts": "2027-01-14T18:40:00+05:30",
+      "type": "text",
+      "text": "Check kya karna hai? Aapka banda counter pe bol raha tha pehle se tha. Jhooth bol rahe ho sab."
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916987594074",
+      "ts": "2027-01-14T18:43:00+05:30",
+      "type": "text",
+      "text": "Ma'am, the service manager will call you in 10 minutes."
+    },
+    {
+      "id": "m5",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916987594074",
+      "ts": "2027-01-14T18:47:00+05:30",
+      "type": "text",
+      "text": "Google pe 1 star dalungi aur insta pe photos ke saath post karungi, sabko pata chalna chahiye. Aur naya bumper lagana pada toh uska paisa bhi aap doge"
+    }
+  ]
+}

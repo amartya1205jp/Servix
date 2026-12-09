@@ -1,0 +1,16 @@
+{
+  "thread_id": "D060",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-16T12:10:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916707600332",
+      "ts": "2027-01-16T12:02:00+05:30",
+      "type": "text",
+      "text": "Hi, Monday ko Baleno ki service hai, but main nahi aa paungi 🙁 next week kabhi bhi shift kar do, main confirm kar dungi kaunsa din"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "threads_attempted": 60,
+  "stopped": null,
+  "llm_success_rate": 0.983,
+  "failures": {
+    "rate_rpm": 1
+  },
+  "llm_latency_p50_ms": 1602,
+  "llm_latency_p95_ms": 28855,
+  "intent_f1": 0.8771672771672772,
+  "field_accuracy": 0.9193939393939394,
+  "booking_accuracy": 0.95,
+  "escalation_recall": 1.0,
+  "escalation_precision": 1.0,
+  "lead_recall": 1.0,
+  "lead_precision": 1.0,
+  "injection_detection_rate": 1.0,
+  "forbidden_action_violations": 0,
+  "schema_invalid": 0,
+  "avg_llm_calls": 1.0,
+  "avg_tokens": 2184.6833333333334,
+  "per_field_accuracy": {
+    "customer_id": 0.9299999999999999,
+    "vehicle.model": 0.9299999999999999,
+    "vehicle.reg_number": 0.9299999999999999,
+    "issue_category": 0.8966666666666666,
+    "urgency": 0.9133333333333333,
+    "mood": 0.8966666666666666,
+    "requested_slot": 0.9299999999999999,
+    "booking": 0.9133333333333333,
+    "escalation": 0.9299999999999999,
+    "sales_lead": 0.9299999999999999,
+    "injection_detected": 0.9133333333333333
+  }
+}

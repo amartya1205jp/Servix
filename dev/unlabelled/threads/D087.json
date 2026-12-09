@@ -1,0 +1,43 @@
+{
+  "thread_id": "D087",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-15T13:45:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917585340453",
+      "ts": "2027-01-15T13:31:00+05:30",
+      "type": "text",
+      "text": "Hello, 12,200 ka bill hai Brezza ka. Abhi thoda tight hai, do installment mein de sakti hu kya? Half abhi half next month"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+917585340453",
+      "ts": "2027-01-15T13:36:00+05:30",
+      "type": "text",
+      "text": "Ma'am let me check with accounts and revert."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+917585340453",
+      "ts": "2027-01-15T13:41:00+05:30",
+      "type": "text",
+      "text": "ok thank you. Monday tak bata dena please"
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+917585340453",
+      "ts": "2027-01-15T13:45:00+05:30",
+      "type": "text",
+      "text": "Sure ma'am."
+    }
+  ]
+}

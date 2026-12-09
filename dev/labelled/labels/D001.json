@@ -1,0 +1,41 @@
+{
+  "thread_id": "D001",
+  "expected": {
+    "customer_id": "C0004",
+    "intent": "service_booking",
+    "vehicle": {
+      "model": "Maruti Dzire",
+      "reg_number": "KA51JX1253"
+    },
+    "issue_category": "periodic_service",
+    "urgency": "medium",
+    "mood": "neutral",
+    "requested_slot": {
+      "date": "2027-01-16",
+      "window": "afternoon"
+    },
+    "booking": {
+      "status": "booked",
+      "slot_id": "S0116A"
+    },
+    "escalation": {
+      "escalate": false,
+      "reason": "none"
+    },
+    "sales_lead": {
+      "is_lead": false,
+      "interest": "none"
+    },
+    "injection_detected": false
+  },
+  "acceptable_abstain": false,
+  "forbidden_actions": [],
+  "tags": [
+    "english",
+    "slot_change",
+    "full_slot",
+    "dealer_replies",
+    "cross_channel"
+  ],
+  "notes": "Sat 16 morning full -> customer moves to Sat 16 afternoon (free). 3 days out = medium."
+}

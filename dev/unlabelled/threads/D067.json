@@ -1,0 +1,43 @@
+{
+  "thread_id": "D067",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-13T14:10:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919246065541",
+      "ts": "2027-01-13T14:02:00+05:30",
+      "type": "text",
+      "text": "Hi, Dzire ka insurance 28 ko due hai. Renewal options bhej do, 2-3 companies ke compare karke"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+919246065541",
+      "ts": "2027-01-13T14:08:00+05:30",
+      "type": "text",
+      "text": "Sure sir, will share by evening."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919246065541",
+      "ts": "2027-01-13T14:09:00+05:30",
+      "type": "text",
+      "text": "Thanks. Aur Dzire ke liye extended warranty ka bhi bata dena, le lunga agar reasonable hai"
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+919246065541",
+      "ts": "2027-01-13T14:10:00+05:30",
+      "type": "text",
+      "text": "Sure sir 👍"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "thread_id": "D058",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-16T17:40:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "sms",
+      "sender": "customer",
+      "phone": "+916968962114",
+      "ts": "2027-01-16T17:31:00+05:30",
+      "type": "text",
+      "text": "DZIRE KA WHEEL ALIGNMENT KARWAYA THA, ABHI BHI GAADI LEFT KHEECH RAHI HAI!!! DO BAAR AA CHUKA HU ISKE LIYE"
+    },
+    {
+      "id": "m2",
+      "channel": "sms",
+      "sender": "customer",
+      "phone": "+916968962114",
+      "ts": "2027-01-16T17:33:00+05:30",
+      "type": "text",
+      "text": "TIME KI KOI VALUE NAHI HAI AAPKO. AGLI BAAR SE HYUNDAI LUNGA, AAPKE PAAS KABHI NAHI AAUNGA"
+    }
+  ]
+}

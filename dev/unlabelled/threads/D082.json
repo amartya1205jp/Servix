@@ -1,0 +1,34 @@
+{
+  "thread_id": "D082",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-14T17:30:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919435708268",
+      "ts": "2027-01-14T17:22:00+05:30",
+      "type": "text",
+      "text": "Hi, Sat subah Punch ka pickup ho jayega? Koramangala 5th block. Service due hai"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+919435708268",
+      "ts": "2027-01-14T17:26:00+05:30",
+      "type": "text",
+      "text": "Sir Saturday morning full hai. Dopahar mein pickup kar sakte hain."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919435708268",
+      "ts": "2027-01-14T17:29:00+05:30",
+      "type": "text",
+      "text": "dopahar mein ghar pe koi nahi hoga. dekhta hu, batata hu"
+    }
+  ]
+}

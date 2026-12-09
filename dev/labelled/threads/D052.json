@@ -1,0 +1,115 @@
+{
+  "thread_id": "D052",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-13T16:40:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918304596504",
+      "ts": "2027-01-13T13:55:00+05:30",
+      "type": "text",
+      "text": "Hi, can I book Verna service Friday morning?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918304596504",
+      "ts": "2027-01-13T14:02:00+05:30",
+      "type": "text",
+      "text": "Hello sir, sure. May I have the registration number?"
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918304596504",
+      "ts": "2027-01-13T14:06:00+05:30",
+      "type": "text",
+      "text": "TN 09 ZK 5748"
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918304596504",
+      "ts": "2027-01-13T14:10:00+05:30",
+      "type": "text",
+      "text": "Thanks Mr. Rohit. Friday 15th morning is available. Shall I confirm?"
+    },
+    {
+      "id": "m5",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918304596504",
+      "ts": "2027-01-13T14:11:00+05:30",
+      "type": "text",
+      "text": "Do you do pickup from Marathahalli?"
+    },
+    {
+      "id": "m6",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918304596504",
+      "ts": "2027-01-13T14:15:00+05:30",
+      "type": "text",
+      "text": "Yes sir, pickup is chargeable at Rs 299."
+    },
+    {
+      "id": "m7",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918304596504",
+      "ts": "2027-01-13T14:18:00+05:30",
+      "type": "text",
+      "text": "ok no I'll drive in myself"
+    },
+    {
+      "id": "m8",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918304596504",
+      "ts": "2027-01-13T15:47:00+05:30",
+      "type": "text",
+      "text": "Actually make it Saturday morning, Friday I have a client visit"
+    },
+    {
+      "id": "m9",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918304596504",
+      "ts": "2027-01-13T15:55:00+05:30",
+      "type": "text",
+      "text": "Sorry sir, Saturday morning is full. Saturday afternoon?"
+    },
+    {
+      "id": "m10",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918304596504",
+      "ts": "2027-01-13T16:20:00+05:30",
+      "type": "text",
+      "text": "afternoon is cricket with the kids 😅"
+    },
+    {
+      "id": "m11",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918304596504",
+      "ts": "2027-01-13T16:30:00+05:30",
+      "type": "text",
+      "text": "Let's do Monday 18th evening then. Final 🙏"
+    },
+    {
+      "id": "m12",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918304596504",
+      "ts": "2027-01-13T16:36:00+05:30",
+      "type": "text",
+      "text": "Noted sir."
+    }
+  ]
+}

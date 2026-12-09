@@ -1,0 +1,43 @@
+{
+  "thread_id": "D017",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-11T13:31:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918749917191",
+      "ts": "2027-01-11T13:16:00+05:30",
+      "type": "text",
+      "text": "Hi, is this Sharma Motors service?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918749917191",
+      "ts": "2027-01-11T13:18:00+05:30",
+      "type": "text",
+      "text": "Hello! I'd like to book a full service for my Swift (MH12 YA 1245) on Saturday the 23rd, morning please. I can drop it by 9."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+918749917191",
+      "ts": "2027-01-11T13:24:00+05:30",
+      "type": "text",
+      "text": "Hi ma'am, 23rd morning is already full. 23rd afternoon or Monday 25th morning are open."
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+918749917191",
+      "ts": "2027-01-11T13:29:00+05:30",
+      "type": "text",
+      "text": "Hmm, let me check with my husband and get back to you."
+    }
+  ]
+}

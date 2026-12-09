@@ -1,0 +1,34 @@
+{
+  "thread_id": "D093",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-12T12:10:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919000056789",
+      "ts": "2027-01-12T11:47:00+05:30",
+      "type": "text",
+      "text": "Hi, I'm not a customer with you guys yet but I heard you do insurance renewals for all brands? My Hyundai i20, KA 03 NB 7781, policy expires on the 31st. Can you send a quote?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+919000056789",
+      "ts": "2027-01-12T11:55:00+05:30",
+      "type": "text",
+      "text": "Sure sir, please share the RC and previous policy copy."
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+919000056789",
+      "ts": "2027-01-12T12:06:00+05:30",
+      "type": "text",
+      "text": "Sent on mail. Name's Farhan btw."
+    }
+  ]
+}

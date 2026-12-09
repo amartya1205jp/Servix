@@ -1,0 +1,52 @@
+{
+  "thread_id": "D071",
+  "dealership": "Sharma Motors Service, Bengaluru",
+  "now": "2027-01-15T17:05:00+05:30",
+  "messages": [
+    {
+      "id": "m1",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916380067602",
+      "ts": "2027-01-15T16:20:00+05:30",
+      "type": "text",
+      "text": "Hector ki 2nd service — 28 tareekh subah?"
+    },
+    {
+      "id": "m2",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916380067602",
+      "ts": "2027-01-15T16:28:00+05:30",
+      "type": "text",
+      "text": "Ma'am 28 morning full hai. Same din dopahar?"
+    },
+    {
+      "id": "m3",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916380067602",
+      "ts": "2027-01-15T16:35:00+05:30",
+      "type": "text",
+      "text": "dopahar mein meeting hai. 27 shaam?"
+    },
+    {
+      "id": "m4",
+      "channel": "whatsapp",
+      "sender": "dealer",
+      "phone": "+916380067602",
+      "ts": "2027-01-15T16:41:00+05:30",
+      "type": "text",
+      "text": "27 evening bhi full hai ma'am 😔"
+    },
+    {
+      "id": "m5",
+      "channel": "whatsapp",
+      "sender": "customer",
+      "phone": "+916380067602",
+      "ts": "2027-01-15T16:58:00+05:30",
+      "type": "text",
+      "text": "okay 26 shaam kar do phir. chhutti hai us din toh easy rahega"
+    }
+  ]
+}
