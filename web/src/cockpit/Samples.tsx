@@ -1,8 +1,9 @@
 // Browse the conversations supplied with the Trackaroo starter kit and read one with the real pipeline.
 // They are synthetic test data and are labelled that way everywhere. Ground truth never reaches the browser.
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import { ArrowRight, CheckCircle2, FlaskConical, Forward, Inbox as InboxIcon, Mic, Search, Sparkles } from "lucide-react";
+import { ArrowRight, CheckCircle2, FlaskConical, Forward, Inbox as InboxIcon, Mic, RotateCw, Search, Sparkles } from "lucide-react";
+import { MessagesSkeleton, PaneSkeleton, useMinVisible } from "../components/CockpitLoader";
 import { api, ApiError } from "../lib/api";
 import { fmtTime } from "../lib/advisor";
 import type { SampleInfo, ThreadView } from "../lib/types";
@@ -26,22 +27,34 @@ function matches(s: SampleInfo, f: Filter): boolean {
   return true;
 }
 
+// The sample list is the same for everyone and rarely changes: keep the last copy so returning to this page is
+// instant (no skeleton), while a background refresh keeps the "in your inbox" markers accurate.
+let cached: { items: SampleInfo[]; notice: string } | null = null;
+
 export default function Samples() {
   const { sampleId } = useParams();
   const navigate = useNavigate();
   const { threads } = useCockpit();
-  const [items, setItems] = useState<SampleInfo[] | null>(null);
-  const [notice, setNotice] = useState("");
+  const [items, setItems] = useState<SampleInfo[] | null>(cached?.items ?? null);
+  const [notice, setNotice] = useState(cached?.notice ?? "");
   const [err, setErr] = useState<string | null>(null);
+  const [attempt, setAttempt] = useState(0);
   const [filter, setFilter] = useState<Filter>("all");
   const [query, setQuery] = useState("");
   const searchRef = useRef<HTMLInputElement>(null);
 
   // Re-list when the workspace changes so "In your inbox" stays accurate.
   useEffect(() => {
-    api.samples().then((r) => { setItems(r.items); setNotice(r.notice); setErr(null); })
-      .catch((e) => setErr(e instanceof ApiError ? e.message : "Could not load the sample conversations."));
-  }, [threads]);
+    let alive = true;
+    api.samples().then((r) => {
+      if (!alive) return;
+      cached = { items: r.items, notice: r.notice };
+      setItems(r.items); setNotice(r.notice); setErr(null);
+    }).catch((e) => alive && setErr(e instanceof ApiError ? e.message : "Could not load the sample conversations."));
+    return () => { alive = false; };
+  }, [threads, attempt]);
+  // Skeleton only while the list is genuinely loading for the first time (never a lone loading sentence).
+  const showSkeleton = useMinVisible(!items && !err);
 
   const list = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -63,8 +76,16 @@ export default function Samples() {
     return () => window.removeEventListener("keydown", onKey);
   }, [list, selected, navigate]);
 
-  if (err && !items) return <div className="mx-auto mt-16 max-w-md"><Notice tone="error">{err}</Notice></div>;
-  if (!items) return <div className="grid h-full place-items-center text-[14px] text-fg-3">Loading the sample conversations…</div>;
+  if (showSkeleton || (!items && !err)) return <PaneSkeleton layout="samples" label="Loading the sample conversations" />;
+  if (!items) return (
+    <div className="grid h-full place-items-center px-8" role="alert" data-testid="samples-error">
+      <div className="glass max-w-md rounded-2xl border p-7 text-center">
+        <h2 className="font-display text-[18px] font-semibold tracking-tight">Can't load the sample conversations</h2>
+        <p className="mt-2 text-[14.5px] leading-relaxed text-fg-2">{err}</p>
+        <Button kind="primary" className="mt-5" onClick={() => { setErr(null); setAttempt((a) => a + 1); }}><RotateCw className="h-4 w-4" />Try again</Button>
+      </div>
+    </div>
+  );
   const counts = Object.fromEntries(FILTERS.map((f) => [f.id, items.filter((s) => matches(s, f.id)).length]));
 
   return (
@@ -162,7 +183,11 @@ function Preview({ info }: { info: SampleInfo }) {
               books only what the customer asked for and writes the ticket. The result appears in your inbox. Nothing is sent to anyone.
             </p>
           )}
-          {thread ? <Timeline thread={thread} focus={null} /> : !err && <p className="text-[14px] text-fg-3">Loading the conversation…</p>}
+          {thread ? <Timeline thread={thread} focus={null} /> : !err && (
+            <div className="loader-content" style={{ "--loader-delay": "160ms" } as CSSProperties} role="status" aria-busy="true">
+              <span className="sr-only">Loading the conversation</span><div aria-hidden><MessagesSkeleton /></div>
+            </div>
+          )}
         </div>
       </div>
     </section>

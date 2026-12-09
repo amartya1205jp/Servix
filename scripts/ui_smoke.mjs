@@ -237,6 +237,16 @@ try {
     await waitFor(`document.querySelector("mark.evidence")`, 5000, "highlight");
   });
 
+  await check("details: urgency and mood are separate badges, never run together", async () => {
+    const r = await js(`(() => { const u = document.querySelector('[data-fact="Urgency"] [data-testid="urgency-badge"]');
+      const m = document.querySelector('[data-fact="Mood"] [data-testid="mood-badge"]');
+      return { u: u?.textContent, m: m?.textContent, rows: !!u && !!m && u.closest("[data-fact]") !== m.closest("[data-fact]"),
+        merged: document.querySelector('[data-fact="Urgency"] dd')?.textContent.trim() !== u?.textContent || document.querySelector('[data-fact="Mood"] dd')?.textContent.trim() !== m?.textContent }; })()`);
+    assert(r.u === "High" && r.m === "Angry", `badges: urgency=${r.u} mood=${r.m}`);
+    assert(r.rows, "urgency and mood are not in separate rows");
+    assert(!r.merged, "urgency and mood still run together as text");
+  });
+
   await check("ticket in schema format is available under technical details", async () => {
     const ok = await js(`(() => { const d = [...document.querySelectorAll("details")].find(x => x.textContent.includes("Ticket as returned")); if (!d) return false;
       d.closest("details").open = true; d.open = true; const j = JSON.parse(d.querySelector("pre").textContent); return j.thread_id === "D021" && "booking" in j && "usage" in j; })()`);
@@ -365,6 +375,62 @@ try {
     await send("Emulation.setEmulatedMedia", { features: [] });
     assert(still, "loader still animates with reduced motion");
     await waitFor(`!${LOADER}`, 10000, "loader gone");
+  });
+
+  await check("browse: a page-shaped skeleton while the samples load (no lone loading sentence), then the list", async () => {
+    await holdRequests("*/api/samples");
+    try {
+      await go("/app/samples");
+      await waitFor(`document.querySelector('[data-testid="pane-loading"]')`, 10000, "samples skeleton");
+      await sleep(800);
+      const shape = await js(`(() => { const p = document.querySelector('[data-testid="pane-loading"]');
+        return { skel: p.querySelectorAll(".skel").length, opacity: getComputedStyle(p).opacity, shell: !!document.querySelector("header h1") }; })()`);
+      assert(shape.skel > 20 && shape.opacity === "1" && shape.shell, `skeleton ${JSON.stringify(shape)}`);
+      assert(!(await js(`[...document.querySelectorAll("main *")].some(e => e.children.length === 0 && /Loading the sample conversations/.test(e.textContent) && e.offsetParent !== null && !e.classList.contains("sr-only"))`)), "a visible loading sentence");
+    } finally { await stopIntercepting(); }
+    await waitFor(`!document.querySelector('[data-testid="pane-loading"]') && document.body.textContent.includes("of 100 conversations")`, 10000, "list after skeleton");
+  });
+
+  await check("browse: returning to the page is instant (cached list, no skeleton)", async () => {
+    await key("1"); await sleep(300);
+    await js(`window.__paneSeen = false; new MutationObserver(() => { if (document.querySelector('[data-testid="pane-loading"]')) window.__paneSeen = true; }).observe(document.body, { childList: true, subtree: true }); true`);
+    await key("b");
+    await waitFor(`document.body.textContent.includes("of 100 conversations")`, 5000, "samples again");
+    assert(!(await js("window.__paneSeen")), "skeleton shown although the list was already loaded");
+  });
+
+  await check("browse: a failed samples request shows a retry, never a stuck skeleton", async () => {
+    await failRequests("*/api/samples");
+    try {
+      await go("/app/samples");
+      await waitFor(`document.querySelector('[data-testid="samples-error"]')`, 10000, "samples error state");
+      assert(!(await js(`!!document.querySelector('[data-testid="pane-loading"]')`)), "skeleton still showing with the error");
+    } finally { await stopIntercepting(); }
+    await clickText("button", "Try again");
+    await waitFor(`document.body.textContent.includes("of 100 conversations")`, 10000, "recovers after Try again");
+  });
+
+  await check("loader: once visible it stays briefly instead of flashing", async () => {
+    await holdRequests("*/api/threads*");
+    let still;
+    try {
+      await go("/app/inbox");
+      await waitFor(LOADER, 8000, "loader");
+      await sleep(320);
+      await releaseRequests();
+      await sleep(150);
+      still = await js(`!!${LOADER}`);
+    } finally { await stopIntercepting(); }
+    assert(still, "loader vanished immediately after a short load (flash)");
+    await waitFor(`!${LOADER}`, 5000, "loader goes away after its minimum time");
+  });
+
+  await check("header: no decorative status pill on any cockpit page", async () => {
+    for (const p of ["/app/inbox", "/app/samples", "/app/overview", "/app/sales", "/app/settings"]) {
+      await open(p);
+      const t = await js(`document.querySelector("header")?.innerText || ""`);
+      assert(!/Servix is ready|Basic mode|Connecting/.test(t), `${p} header: ${t.slice(0, 120)}`);
+    }
   });
 
   await check("appointments: confirmed, not confirmed and waiting states, consistent on Inbox, Overview and Appointments", async () => {

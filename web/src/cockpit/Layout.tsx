@@ -4,7 +4,7 @@ import {
   Activity, CalendarDays, Inbox, LayoutGrid, Library, Settings, ShieldAlert, Tag, HelpCircle, X, BookOpen, Compass, Keyboard, RotateCw, WifiOff,
 } from "lucide-react";
 import { Logo, Kbd, Button } from "../components/ui";
-import { CockpitLoader, PaneSkeleton } from "../components/CockpitLoader";
+import { CockpitLoader, PaneSkeleton, useLoaderHold } from "../components/CockpitLoader";
 import { tourState } from "../lib/prefs";
 import { CockpitProvider, useCockpit } from "./data";
 import Tour from "./Tour";
@@ -42,6 +42,8 @@ function Shell() {
   const nav = useNavigate();
   const loc = useLocation();
   const { metrics, records, threads, error, loading, refresh } = useCockpit();
+  // The branded loader covers the first workspace load; once visible it stays briefly so it never flashes.
+  const showLoader = useLoaderHold(loading);
   const [shortcuts, setShortcuts] = useState(false);
   const [helpOpen, setHelpOpen] = useState(false);
   const [tour, setTour] = useState(false);
@@ -51,7 +53,7 @@ function Shell() {
   const urgentOpen = Object.values(records).filter((r) => r.ticket.escalation.escalate && r.handover.status !== "with_human").length;
 
   // The tour waits until the workspace is on screen, so its spotlights have something to point at.
-  useEffect(() => { if (!loading && !tourState.completed()) { const t = setTimeout(() => setTour(true), 500); return () => clearTimeout(t); } }, [loading]);
+  useEffect(() => { if (!showLoader && !tourState.completed()) { const t = setTimeout(() => setTour(true), 500); return () => clearTimeout(t); } }, [showLoader]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -73,9 +75,8 @@ function Shell() {
     return () => document.removeEventListener("mousedown", close);
   }, [helpOpen]);
 
-  const aiReady = metrics?.config.llm_enabled;
   // First visit only: the shell waits for its workspace behind the branded loader (same layout, no jump).
-  if (loading) return <CockpitLoader pathname={loc.pathname} />;
+  if (showLoader) return <CockpitLoader pathname={loc.pathname} />;
   const unreachable = !!error && !metrics && threads.length === 0;
 
   const item = ({ to, label, icon: Icon, key, tour: t }: (typeof NAV)[number]) => (
@@ -134,14 +135,10 @@ function Shell() {
               <p className="hidden truncate text-[14px] text-fg-3 lg:block">{subtitle}</p>
             </div>
           </div>
-          {error && !metrics ? (
-            <span className="flex items-center gap-2 rounded-full border border-[#e5484d]/40 px-3 py-1 text-[13px] text-[#ffc9cb]" role="status">
+          {/* Only a real problem is shown here: no decorative "ready" status. */}
+          {error && !metrics && (
+            <span className="flex shrink-0 items-center gap-2 rounded-full border border-[#e5484d]/40 px-3 py-1 text-[13px] text-[#ffc9cb]" role="status">
               <span className="h-2 w-2 rounded-full bg-bad" />Can't reach Servix
-            </span>
-          ) : (
-            <span className="flex shrink-0 items-center gap-2 rounded-full border hairline bg-white/[0.03] px-3.5 py-1.5 text-[13px] text-fg-2" title={aiReady ? "Servix can read new conversations" : "AI is not configured, so Servix uses its safe rules only"}>
-              <span className={`h-2 w-2 rounded-full ${metrics ? (aiReady ? "bg-ok" : "bg-warn") : "bg-fg-3"}`} />
-              {!metrics ? "Connecting" : aiReady ? "Servix is ready" : "Basic mode (AI off)"}
             </span>
           )}
         </header>

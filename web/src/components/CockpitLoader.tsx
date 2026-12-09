@@ -6,7 +6,8 @@
 // - One "session" spans the bundle stage (Suspense fallback) and the data stage (cockpit shell), so the
 //   hand-over between them does not restart the fade or the animation.
 // - Each cockpit entry rotates to the next motif. Reduced motion: everything is static (see index.css).
-import { Component, useEffect, useState, type CSSProperties, type ReactNode } from "react";
+import { Component, useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { useLocation } from "react-router-dom";
 
 type Motif = { id: string; message: string; art: ReactNode };
 
@@ -70,9 +71,53 @@ function begin(pathname: string) {
   return session;
 }
 
-export type LoaderLayout = "inbox" | "page";
+export type LoaderLayout = "inbox" | "samples" | "page";
 export const layoutFor = (pathname: string): LoaderLayout =>
-  /^\/app(\/(inbox|samples)(\/.*)?)?\/?$/.test(pathname) ? "inbox" : "page";
+  /^\/app\/samples(\/.*)?$/.test(pathname) ? "samples"
+    : /^\/app(\/inbox(\/.*)?)?\/?$/.test(pathname) ? "inbox" : "page";
+
+// Timing shared by every skeleton: it fades in only if loading is still going after CONTENT_DELAY, and once
+// visible it stays at least MIN_VISIBLE so it never flashes. Fast loads (and cached data) show no skeleton at all.
+const CONTENT_DELAY = 220;
+const MIN_VISIBLE = 900;
+
+/** Remaining time the branded loader must stay up so it is not a flash (0 if its content never became visible). */
+function holdRemaining(): number {
+  if (!session) return 0;
+  const visibleAt = session.start + CONTENT_DELAY, now = performance.now();
+  return now < visibleAt ? 0 : Math.max(0, visibleAt + MIN_VISIBLE - now);
+}
+
+/** True while `loading`, plus the remaining minimum display time of the branded loader. */
+export function useLoaderHold(loading: boolean): boolean {
+  const [, tick] = useState(0);
+  const ms = loading ? 0 : holdRemaining();
+  useEffect(() => {
+    if (ms <= 0) return;
+    const t = setTimeout(() => tick((x) => x + 1), ms + 16);
+    return () => clearTimeout(t);
+  }, [ms > 0]); // eslint-disable-line react-hooks/exhaustive-deps
+  return loading || ms > 0;
+}
+
+/** Same rule for in-page skeletons: show while loading, and once visible keep it for MIN_VISIBLE. */
+export function useMinVisible(loading: boolean, delay = 160, min = 850): boolean {
+  const started = useRef<number | null>(null);
+  const [, tick] = useState(0);
+  if (loading && started.current === null) started.current = performance.now();
+  let hold = 0;
+  if (!loading && started.current !== null) {
+    const visibleAt = started.current + delay, now = performance.now();
+    hold = now < visibleAt ? 0 : Math.max(0, visibleAt + min - now);
+    if (hold === 0) started.current = null;
+  }
+  useEffect(() => {
+    if (hold <= 0) return;
+    const t = setTimeout(() => tick((x) => x + 1), hold + 16);
+    return () => clearTimeout(t);
+  }, [hold > 0]); // eslint-disable-line react-hooks/exhaustive-deps
+  return loading || hold > 0;
+}
 
 export function CockpitLoader({ pathname = typeof window !== "undefined" ? window.location.pathname : "/app" }: { pathname?: string }) {
   const [s] = useState(() => begin(pathname));
@@ -84,7 +129,7 @@ export function CockpitLoader({ pathname = typeof window !== "undefined" ? windo
   const motif = MOTIFS[s.motif];
   const continuing = elapsed > 40;           // handed over from an earlier stage: no second fade
   const vars = {
-    "--loader-delay": `${Math.max(0, 220 - elapsed)}ms`,
+    "--loader-delay": `${Math.max(0, CONTENT_DELAY - elapsed)}ms`,
     "--loader-phase": `${-Math.round(elapsed)}ms`,
   } as CSSProperties;
   const layout = layoutFor(pathname);
@@ -93,7 +138,7 @@ export function CockpitLoader({ pathname = typeof window !== "undefined" ? windo
     <div className={`cockpit-sky fixed inset-0 z-[70] overflow-hidden text-fg ${continuing ? "" : "loader-backdrop"}`} style={vars}
       role="status" aria-live="polite" aria-busy="true" data-testid="cockpit-loader">
       <span className="sr-only">Loading the Servix cockpit. {motif.message}.</span>
-      <div className={`flex h-full w-full ${elapsed >= 220 ? "" : "loader-content"}`} aria-hidden>
+      <div className={`flex h-full w-full ${elapsed >= CONTENT_DELAY ? "" : "loader-content"}`} aria-hidden>
         <aside className="glass-chrome flex w-[76px] shrink-0 flex-col border-r hairline px-3 pb-3 pt-5 xl:w-[236px] xl:px-4">
           <div className="mb-7 flex items-center gap-2.5 xl:px-1.5"><span className="skel h-[30px] w-[30px] rounded-[9px]" /><span className="skel hidden h-4 w-20 xl:block" /></div>
           <span className="skel mb-7 h-[42px] rounded-xl" />
@@ -106,10 +151,9 @@ export function CockpitLoader({ pathname = typeof window !== "undefined" ? windo
         <div className="flex min-w-0 flex-1 flex-col">
           <header className="glass-chrome flex h-[84px] shrink-0 items-center justify-between border-b hairline px-8">
             <div><span className="skel mb-2.5 block h-2.5 w-20" /><span className="skel block h-7 w-56" /></div>
-            <span className="skel h-8 w-36 rounded-full" />
           </header>
           <div className="relative min-h-0 flex-1">
-            {layout === "inbox" ? <InboxSkeleton /> : <PageSkeleton />}
+            {layout === "inbox" ? <InboxSkeleton /> : layout === "samples" ? <SamplesSkeleton /> : <PageSkeleton />}
             <div className="pointer-events-none absolute inset-0 grid place-items-center p-6">
               <div className="glass-strong sheen motif flex w-[320px] flex-col items-center rounded-2xl border px-7 py-7 text-center">
                 <div className="relative mb-4 grid h-20 w-20 place-items-center">
@@ -161,6 +205,48 @@ function InboxSkeleton() {
   );
 }
 
+/** Browse conversations: notice, search, filters and sample rows on the left; the conversation preview on the right. */
+export function SamplesSkeleton() {
+  return (
+    <div className="flex h-full">
+      <div className="w-[340px] shrink-0 space-y-3 border-r hairline p-4 2xl:w-[380px]">
+        <span className="skel block h-[74px] rounded-xl" />
+        <span className="skel block h-10 rounded-xl" />
+        <div className="flex flex-wrap gap-1.5">{[46, 92, 52, 56, 96, 80].map((w, i) => <span key={i} className="skel h-7 rounded-full" style={{ width: w }} />)}</div>
+        <span className="skel block h-3 w-36" />
+        <div className="space-y-4 pt-2">
+          {[0, 1, 2, 3, 4, 5].map((i) => (
+            <div key={i} className="space-y-2 border-b hairline pb-4" style={{ opacity: 1 - i * 0.13 }}>
+              <div className="flex gap-2"><span className="skel h-3.5 w-12" /><span className="skel h-3.5 w-24" /><span className="skel h-3.5 w-14" /></div>
+              <span className="skel block h-3 w-full" /><span className="skel block h-3 w-3/4" />
+            </div>
+          ))}
+        </div>
+      </div>
+      <div className="min-w-0 flex-1">
+        <div className="flex h-[60px] items-center justify-between border-b hairline px-7">
+          <div className="space-y-2"><span className="skel block h-4 w-48" /><span className="skel block h-3 w-72" /></div>
+          <span className="skel h-10 w-40 rounded-lg" />
+        </div>
+        <div className="mx-auto max-w-[760px] px-7 py-7"><MessagesSkeleton /></div>
+      </div>
+    </div>
+  );
+}
+
+/** A conversation timeline placeholder: alternating customer and dealership bubbles. */
+export function MessagesSkeleton() {
+  return (
+    <div className="space-y-4">
+      <span className="skel block h-[88px] rounded-2xl" />
+      <span className="skel block h-16 w-3/5 rounded-2xl" />
+      <span className="skel ml-auto block h-16 w-1/2 rounded-2xl" />
+      <span className="skel block h-20 w-2/3 rounded-2xl" />
+      <span className="skel ml-auto block h-14 w-2/5 rounded-2xl" />
+    </div>
+  );
+}
+
 function PageSkeleton() {
   return (
     <div className="mx-auto max-w-[1200px] space-y-10 px-8 pt-8">
@@ -171,11 +257,46 @@ function PageSkeleton() {
   );
 }
 
-/** In-pane placeholder for a cockpit screen whose code is still downloading. Never covers the shell. */
-export function PaneSkeleton() {
+/** In-pane placeholder in the shape of the current screen (code still downloading, or its data loading).
+ *  Never covers the shell, and fades in only if loading lasts beyond a short moment. */
+// Pane skeletons hand over like the branded loader: when the screen's code finishes downloading and the screen
+// shows its own skeleton straight away, the second one continues the first (no restarted fade, no flicker).
+let pane: { start: number; mounted: number; endedAt: number | null } | null = null;
+const PANE_DELAY = 160;
+const PANE_FADE = 450; // matches .loader-content in index.css
+
+/** Joins (or starts) the pane-skeleton session. React may render a skeleton well before it reaches the screen,
+ *  so the fade is set up when it is actually committed (layout effect, before paint), not at render time. */
+function usePaneTiming(ref: { current: HTMLDivElement | null }) {
+  useState(() => {
+    const now = performance.now();
+    if (!pane || (pane.mounted === 0 && pane.endedAt !== null && now - pane.endedAt > 1000)) pane = { start: now, mounted: 0, endedAt: null };
+    return null;
+  });
+  useLayoutEffect(() => {
+    const p = pane!, el = ref.current;
+    p.mounted += 1;
+    if (el) {
+      const elapsed = performance.now() - p.start;
+      el.style.setProperty("--loader-phase", `${-Math.round(elapsed)}ms`);
+      // Continue the earlier skeleton's fade from where it is (a negative delay resumes mid-way); once the
+      // fade has finished, show it as is.
+      if (elapsed >= PANE_DELAY + PANE_FADE) el.classList.remove("loader-content");
+      else el.style.setProperty("--loader-delay", `${Math.round(PANE_DELAY - elapsed)}ms`);
+    }
+    return () => { p.mounted -= 1; if (p.mounted === 0) p.endedAt = performance.now(); };
+  }, [ref]);
+}
+
+export function PaneSkeleton({ label = "Loading", layout }: { label?: string; layout?: LoaderLayout }) {
+  const { pathname } = useLocation();
+  const shape = layout ?? layoutFor(pathname);
+  const ref = useRef<HTMLDivElement>(null);
+  usePaneTiming(ref);
   return (
-    <div className="loader-content h-full" style={{ "--loader-delay": "220ms" } as CSSProperties} aria-hidden data-testid="pane-loading">
-      <PageSkeleton />
+    <div ref={ref} className="loader-content h-full" style={{ "--loader-delay": `${PANE_DELAY}ms` } as CSSProperties} role="status" aria-busy="true" data-testid="pane-loading">
+      <span className="sr-only">{label}</span>
+      <div aria-hidden className="h-full">{shape === "samples" ? <SamplesSkeleton /> : shape === "inbox" ? <InboxSkeleton /> : <PageSkeleton />}</div>
     </div>
   );
 }

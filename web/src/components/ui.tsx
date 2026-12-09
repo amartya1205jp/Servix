@@ -79,6 +79,34 @@ export function Button({ kind = "secondary", children, onClick, disabled, busy, 
   );
 }
 
+// Ticket urgency and customer mood: one shared, compact badge style so the two never run together as plain text.
+// Colour semantics: urgent/angry use the crimson warning tint, frustrated orange, medium a muted amber,
+// positive blue, and low/neutral stay quiet.
+const URGENCY_STYLE: Record<string, [string, string]> = {
+  high: ["High", "bg-[#e5484d]/[0.14] text-[#ff9599] ring-[#e5484d]/40"],
+  medium: ["Medium", "bg-[#e9bf74]/[0.10] text-[#e9c27a] ring-[#e9bf74]/25"],
+  low: ["Low", "bg-white/[0.05] text-fg-2 ring-white/10"],
+};
+const MOOD_STYLE: Record<string, [string, string]> = {
+  angry: ["Angry", "bg-[#e5484d]/[0.14] text-[#ff9599] ring-[#e5484d]/40"],
+  frustrated: ["Frustrated", "bg-[#ff873e]/[0.12] text-[#ffab78] ring-[#ff873e]/30"],
+  neutral: ["Neutral", "bg-white/[0.05] text-fg-2 ring-white/10"],
+  positive: ["Positive", "bg-[#3659d9]/[0.16] text-[#a4b5f7] ring-[#3659d9]/35"],
+};
+function MetaBadge({ style, testId }: { style: [string, string]; testId: string }) {
+  return (
+    <span data-testid={testId} className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-2.5 py-0.5 text-[12.5px] font-medium ring-1 ring-inset ${style[1]}`}>
+      <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-current opacity-80" />{style[0]}
+    </span>
+  );
+}
+export function UrgencyBadge({ value }: { value: string }) {
+  return <MetaBadge testId="urgency-badge" style={URGENCY_STYLE[value] ?? [value, URGENCY_STYLE.low[1]]} />;
+}
+export function MoodBadge({ value }: { value: string }) {
+  return <MetaBadge testId="mood-badge" style={MOOD_STYLE[value] ?? [value, MOOD_STYLE.neutral[1]]} />;
+}
+
 export function Kbd({ children }: { children: ReactNode }) {
   return <kbd className="rounded border hairline bg-white/[0.06] px-1.5 py-0.5 font-sans text-[11px] text-fg-2">{children}</kbd>;
 }

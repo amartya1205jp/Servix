@@ -3,7 +3,7 @@ import { Link, useLocation, useNavigate, useParams, useSearchParams } from "reac
 import {
   AlertTriangle, ArrowRight, Car, ChevronDown, ChevronRight, Forward, Mic, MessageCircle, MessageSquare, FlaskConical,
   Search, ShieldAlert, Sparkles, Tag, UserRound, Wrench, CalendarClock, Undo2, CheckCircle2, Info, PanelRightOpen,
-  PanelRightClose, Trash2, Timer, Cpu, Database as ToolIcon,
+  PanelRightClose, Trash2, Timer, Cpu, Database as ToolIcon, Gauge, Smile,
 } from "lucide-react";
 import { api, ApiError } from "../lib/api";
 import {
@@ -12,7 +12,7 @@ import {
 } from "../lib/advisor";
 import { prefs } from "../lib/prefs";
 import type { EvidenceItem, EvidenceSource, ThreadSummary, ThreadView, TicketRecord } from "../lib/types";
-import { Button, Empty, Notice, Pill } from "../components/ui";
+import { Button, Empty, MoodBadge, Notice, Pill, UrgencyBadge } from "../components/ui";
 import { useCockpit } from "./data";
 import { isTyping } from "./Layout";
 
@@ -475,18 +475,16 @@ function Facts({ record }: { record: TicketRecord }) {
     { icon: <UserRound className="h-4 w-4" />, label: "Customer", value: t.customer_id ?? <span className="text-fg-3">Not in records</span> },
     { icon: <Car className="h-4 w-4" />, label: "Vehicle", value: [t.vehicle.model, t.vehicle.reg_number].filter(Boolean).join(" · ") || <span className="text-fg-3">Not known</span> },
     { icon: <CalendarClock className="h-4 w-4" />, label: "Appointment", value: <AppointmentValue record={record} /> },
+    { icon: <Gauge className="h-4 w-4" />, label: "Urgency", value: <UrgencyBadge value={t.urgency} /> },
+    { icon: <Smile className="h-4 w-4" />, label: "Mood", value: <MoodBadge value={t.mood} /> },
   ];
   return (
     <dl className="surface divide-y divide-white/[0.07] rounded-2xl border hairline">
       {rows.map((r) => (
-        <div key={r.label} className="grid grid-cols-[20px_86px_1fr] items-start gap-2 px-4 py-2.5 text-[14px]">
+        <div key={r.label} className="grid grid-cols-[20px_86px_1fr] items-start gap-2 px-4 py-2.5 text-[14px]" data-fact={r.label}>
           <span className="mt-0.5 text-fg-3">{r.icon}</span><dt className="text-fg-3">{r.label}</dt><dd className="text-fg">{r.value}</dd>
         </div>
       ))}
-      <div className="grid grid-cols-[20px_86px_1fr] gap-2 px-4 py-2.5 text-[14px]">
-        <span /><dt className="text-fg-3">Urgency</dt>
-        <dd className="text-fg capitalize">{t.urgency} <span className="text-fg-3">· mood</span> <span className={t.mood === "angry" ? "text-bad" : t.mood === "frustrated" ? "text-warn" : ""}>{t.mood}</span></dd>
-      </div>
     </dl>
   );
 }
