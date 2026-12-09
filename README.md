@@ -8,7 +8,9 @@ Servix reads a dealership's customer conversations (WhatsApp and SMS threads in 
 
 The core design rule: **the language model interprets the conversation; deterministic Python code decides what the dealership system is allowed to do.**
 
-> **Project status.** Servix is a working prototype built on the conversations and mock dealership tools supplied for the Trackaroo Round 2 assignment. It runs locally with Docker Compose. A Vercel + Railway deployment is planned but **not yet live**. All accuracy figures below are development-set measurements, not production or hidden-test results.
+> **Project status.** Servix is a working prototype built on the conversations and mock dealership tools supplied for the Trackaroo Round 2 assignment. It is deployed (web app on Vercel, API and mock dealership tools on Railway) and also runs locally with Docker Compose. All accuracy figures below are development-set measurements, not production or hidden-test results.
+>
+> **Live:** https://servix-lake.vercel.app/ (landing page) and https://servix-lake.vercel.app/app (Service Advisor Cockpit). **API health:** https://servix-production-07dea6c1.up.railway.app/health
 
 ![The Servix Service Advisor Cockpit: conversation queue, the brief with the recommended next step, the conversation, and the evidence panel](web/public/screens/inbox.jpg)
 *The Service Advisor Cockpit reading one of the supplied sample conversations. Phone and registration numbers are partly masked on the server before they reach the browser.*
@@ -644,7 +646,7 @@ flowchart LR
 
 The agent starts once mock-tools passes its health check. The browser uses relative paths only, so the same build works behind any proxy.
 
-### 9.2 Proposed deployment architecture (not yet deployed)
+### 9.2 Production deployment
 
 ```mermaid
 flowchart LR
@@ -654,11 +656,22 @@ flowchart LR
     R --> LLM["Gemini / Groq APIs"]
 ```
 
-This is the **planned** topology documented in [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md). It has not been deployed or tested yet, so there are no live URLs. Key points from that guide:
+This topology is live:
 
-- [`web/vercel.json`](web/vercel.json) still contains a `RAILWAY_API_DOMAIN` placeholder, to be replaced with the Railway domain before the first deploy;
+| Part | Where | URL |
+|---|---|---|
+| Web app (landing page and cockpit) | Vercel, from `web/` on the `main` branch of the primary repository | https://servix-lake.vercel.app/ |
+| `servix-api` (this agent) | Railway, built from `agent/Dockerfile` | https://servix-production-07dea6c1.up.railway.app/health |
+| `mock-tools` | Railway, private network only | no public URL |
+
+Configuration is documented in [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md). In summary:
+- [`web/vercel.json`](web/vercel.json) rewrites `/api/*`, `/process` and `/health` to the Railway API domain and serves `index.html` for every other path; the frontend itself uses relative paths only;
+- `servix-api` reaches the mock tools through `MOCK_TOOLS_URL=http://mock-tools.railway.internal:8081`, and its provider keys are Railway service variables, never stored in Git;
 - the API runs as one replica, because workspaces and per-thread locks are process-local;
-- mock-tools needs a start command that listens on Railway's private network.
+- mock-tools uses a start command that listens on Railway's private network;
+- Vercel redeploys automatically when the primary repository's `main` branch changes.
+
+The deployed site uses the same mock dealership tools and free-tier models as the local setup, so the limitations in [section 10](#10-current-limitations-and-production-solutions) apply to it as well.
 
 ---
 
@@ -767,7 +780,7 @@ dev/          100 supplied conversations: 60 labelled, 40 unlabelled (unchanged)
 scripts/      Browser tests, screenshot capture, evaluation and benchmark helpers
 docs/         Engineering plan, local development and deployment guides
 reports/      Final evaluation score, an earlier run's score, and the model benchmark summary
-ai-logs/      Exported AI development session and its index
+ai-logs/      Exported Claude Code development sessions and their index
 ```
 
 | Document | What it provides |
@@ -777,7 +790,16 @@ ai-logs/      Exported AI development session and its index
 | [`reports/eval_final_score.json`](reports/eval_final_score.json) | Full official scorer output for that run, including per-field and per-intent results |
 | [`docs/PLAN.md`](docs/PLAN.md) | The step-by-step engineering plan and change log |
 | [`docs/LOCAL_DEVELOPMENT.md`](docs/LOCAL_DEVELOPMENT.md) | Detailed local setup, Make targets and troubleshooting |
-| [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) | Planned Railway and Vercel configuration and the deployment checklist |
-| [`ai-logs/README.md`](ai-logs/README.md) | Index of the exported AI development sessions and how AI tools were used |
+| [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) | Railway and Vercel configuration used for the production deployment, and the checklist |
+| [`ai-logs/ai-logs-readme.md`](ai-logs/ai-logs-readme.md) | Index of the exported AI development sessions and how AI tools were used |
 
 The official contract files ([`schema/`](schema/)) and the supplied [`mock-tools/`](mock-tools/), [`eval/`](eval/) and [`dev/`](dev/) directories are unmodified.
+
+### AI development logs
+
+Servix was built with Claude Code as the primary AI development tool, with ChatGPT used for planning, architecture discussion, review and guidance. The Claude Code session is exported in two parts in [`ai-logs/`](ai-logs/), for development-process transparency. [`ai-logs/ai-logs-readme.md`](ai-logs/ai-logs-readme.md) explains:
+- what each file covers and how it was produced;
+- what was redacted;
+- which work happened outside the logs.
+
+No ChatGPT transcript is included.

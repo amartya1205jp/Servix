@@ -81,11 +81,10 @@ Verification after deploy (cannot be done before the services exist):
 | Output directory | `dist` |
 | Environment variables | none needed |
 
-`web/vercel.json` holds the rewrites. **Before the first deploy, replace `RAILWAY_API_DOMAIN`**
-(three places) with the domain Railway generates for `servix-api`, e.g.
-`servix-api-production.up.railway.app`:
+`web/vercel.json` holds the rewrites. They point at the deployed `servix-api` domain,
+`servix-production-07dea6c1.up.railway.app` (if the Railway domain ever changes, update these three entries):
 
-- `/api/:path*`, `/process`, `/health` → `https://RAILWAY_API_DOMAIN/...` (listed first: first match wins)
+- `/api/:path*`, `/process`, `/health` → `https://servix-production-07dea6c1.up.railway.app/...` (listed first: first match wins)
 - `/(.*)` → `/index.html` (SPA fallback for `/app/...`, `/help`, etc.; static files such as
   `/assets/*` and `/screens/*` are served from the build output before rewrites apply)
 
