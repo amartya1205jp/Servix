@@ -5,9 +5,9 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://RAILWAY_API_DOMAIN/api/:path*" },
-    { "source": "/process", "destination": "https://RAILWAY_API_DOMAIN/process" },
-    { "source": "/health", "destination": "https://RAILWAY_API_DOMAIN/health" },
+    { "source": "/api/:path*", "destination": "https://servix-production-07dea6c1.up.railway.app/api/:path*" },
+    { "source": "/process", "destination": "https://servix-production-07dea6c1.up.railway.app/process" },
+    { "source": "/health", "destination": "https://servix-production-07dea6c1.up.railway.app/health" },
     { "source": "/(.*)", "destination": "/index.html" }
   ],
   "headers": [
