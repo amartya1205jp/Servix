@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Card, Kbd, PageBody, SectionHeader } from "../components/ui";
+import { Card, Kbd, MaskedValue, PageBody, SectionHeader } from "../components/ui";
 import { useCockpit } from "./data";
 
 function Row({ k, v }: { k: string; v: ReactNode }) {
@@ -30,7 +30,7 @@ export default function Settings() {
           <Card className="px-6 py-2">
           <dl>
             <Row k="Phone numbers" v="Hidden except the last 4 digits" />
-            <Row k="Registration numbers" v="Partly hidden (e.g. KA51••53)" />
+            <Row k="Registration numbers" v={<>Partly hidden (e.g. <MaskedValue value="KA51••53" kind="registration" />)</>} />
             <Row k="Where your conversations are kept" v="In this server's memory, only for your browser's workspace. They are lost when the server restarts." />
           </dl>
           </Card>

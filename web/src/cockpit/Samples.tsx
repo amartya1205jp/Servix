@@ -7,7 +7,7 @@ import { MessagesSkeleton, PaneSkeleton, useMinVisible } from "../components/Coc
 import { api, ApiError } from "../lib/api";
 import { fmtTime } from "../lib/advisor";
 import type { SampleInfo, ThreadView } from "../lib/types";
-import { Button, Empty, Notice } from "../components/ui";
+import { Button, Empty, MaskedValue, Notice } from "../components/ui";
 import { useCockpit } from "./data";
 import { Timeline } from "./Inbox";
 import { isTyping } from "./Layout";
@@ -127,7 +127,7 @@ export default function Samples() {
                   {s.processed ? <CheckCircle2 className="ml-auto h-4 w-4 text-ok" aria-label="Read, in your inbox" />
                     : s.in_workspace ? <InboxIcon className="ml-auto h-4 w-4 text-fg-3" aria-label="In your inbox" /> : null}
                 </div>
-                <p className="line-clamp-2 text-[13px] leading-snug text-fg-2">{s.preview}</p>
+                <p className="line-clamp-2 text-[13px] leading-snug text-fg-2"><MaskedValue value={s.preview} /></p>
               </button>
             </li>
           ))}

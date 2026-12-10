@@ -201,7 +201,7 @@ function QueueItem({ t, active, onOpen }: { t: ThreadSummary; active: boolean; o
           </span>
           <span className="shrink-0 text-[12px] text-fg-3">{fmtTime(t.last_message_at)}</span>
         </div>
-        <p className="mb-2.5 line-clamp-2 text-[13px] leading-snug text-fg-2">{t.preview}</p>
+        <p className="mb-2.5 line-clamp-2 text-[13px] leading-snug text-fg-2"><MaskedValue value={t.preview} /></p>
         <div className="flex items-center gap-2">
           {st ? <Pill tone={st.tone}>{st.label}</Pill> : <Pill tone="neutral">Not read yet</Pill>}
           <span className="ml-auto truncate text-[11.5px] text-fg-3">Sample {t.thread_id} · {t.channel_label}</span>
@@ -347,7 +347,7 @@ function Brief({ record, onFocus }: { record: TicketRecord; onFocus: (s: Evidenc
         {step.evidence && (
           <button onClick={() => onFocus(step.evidence!)} data-testid="advice-evidence"
             className="focus-ring ml-6 mt-3 block rounded-lg bg-black/25 px-3 py-2 text-left text-[13.5px] leading-relaxed text-fg hover:bg-black/40">
-            “{step.evidence.quote}”
+            “<MaskedValue value={step.evidence.quote} />”
             <span className="mt-0.5 block text-[11.5px] text-fg-3">{step.evidence.sender === "dealer" ? "Dealership" : "Customer"} · {fmtTime(step.evidence.ts)} · message {step.evidence.message_id.replace("m", "")} · click to find it</span>
           </button>
         )}
@@ -382,10 +382,10 @@ function RunStats({ record }: { record: TicketRecord }) {
 }
 
 function Highlighted({ text, quote }: { text: string; quote?: string }) {
-  if (!quote) return <>{text}</>;
+  if (!quote) return <MaskedValue value={text} />;
   const i = text.indexOf(quote);
-  if (i < 0) return <>{text}</>;
-  return <>{text.slice(0, i)}<mark className="evidence">{quote}</mark>{text.slice(i + quote.length)}</>;
+  if (i < 0) return <MaskedValue value={text} />;
+  return <><MaskedValue value={text.slice(0, i)} /><mark className="evidence"><MaskedValue value={quote} /></mark><MaskedValue value={text.slice(i + quote.length)} /></>;
 }
 
 export function Timeline({ thread, focus }: { thread: ThreadView; focus: EvidenceSource | null }) {
@@ -405,7 +405,7 @@ export function Timeline({ thread, focus }: { thread: ThreadView; focus: Evidenc
                 <div className="mb-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-[12px] text-fg-3">
                   <span className={`font-medium ${mine ? "text-accent" : "text-fg-2"}`}>{mine ? "Dealership" : "Customer"}</span>
                   <span className="inline-flex items-center gap-1">{m.channel === "whatsapp" ? <MessageCircle className="h-3 w-3" /> : <MessageSquare className="h-3 w-3" />}{m.channel === "whatsapp" ? "WhatsApp" : "SMS"}</span>
-                  {!mine && <MaskedValue value={m.number} />}
+                  {!mine && <span><MaskedValue value={m.number} kind="phone" /></span>}
                   {m.type === "voice_note_transcript" && <span className="inline-flex items-center gap-1 rounded-md bg-white/[0.07] px-1.5 text-fg-2"><Mic className="h-3 w-3" />Voice note</span>}
                   {m.type === "forwarded" && <span className="inline-flex items-center gap-1 rounded-md bg-white/[0.07] px-1.5 text-fg-2"><Forward className="h-3 w-3" />Forwarded</span>}
                   <span>{fmtTime(m.ts)}</span>
@@ -473,7 +473,7 @@ function Facts({ record }: { record: TicketRecord }) {
     { icon: <Wrench className="h-4 w-4" />, label: "Request", value: REQUEST_LABEL[t.intent] },
     { icon: <Wrench className="h-4 w-4 opacity-0" />, label: "Problem", value: ISSUE_LABEL[t.issue_category] },
     { icon: <UserRound className="h-4 w-4" />, label: "Customer", value: t.customer_id ?? <span className="text-fg-3">Not in records</span> },
-    { icon: <Car className="h-4 w-4" />, label: "Vehicle", value: [t.vehicle.model, t.vehicle.reg_number].filter(Boolean).join(" · ") || <span className="text-fg-3">Not known</span> },
+    { icon: <Car className="h-4 w-4" />, label: "Vehicle", value: t.vehicle.model || t.vehicle.reg_number ? <>{t.vehicle.model}{t.vehicle.model && t.vehicle.reg_number && " · "}{t.vehicle.reg_number && <MaskedValue value={t.vehicle.reg_number} kind="registration" />}</> : <span className="text-fg-3">Not known</span> },
     { icon: <CalendarClock className="h-4 w-4" />, label: "Appointment", value: <AppointmentValue record={record} /> },
     { icon: <Gauge className="h-4 w-4" />, label: "Urgency", value: <UrgencyBadge value={t.urgency} /> },
     { icon: <Smile className="h-4 w-4" />, label: "Mood", value: <MoodBadge value={t.mood} /> },
@@ -511,7 +511,7 @@ function AlertCard({ icon, tone, title, item, onFocus, footer, children }: { ico
 function QuoteButton({ s, onFocus }: { s: EvidenceSource; onFocus: (s: EvidenceSource) => void }) {
   return (
     <button onClick={() => onFocus(s)} className="focus-ring mb-1.5 block w-full rounded-lg bg-black/25 px-3 py-2 text-left text-[13.5px] leading-relaxed text-fg hover:bg-black/40">
-      “{s.quote.length > 220 ? s.quote.slice(0, 220) + "…" : s.quote}”
+      “<MaskedValue value={s.quote.length > 220 ? s.quote.slice(0, 220) + "…" : s.quote} />”
       <span className="mt-0.5 block text-[11.5px] text-fg-3">{s.sender === "customer" ? "Customer" : "Dealership"} · {fmtTime(s.ts)} · message {s.message_id.replace("m", "")}</span>
     </button>
   );
@@ -527,7 +527,7 @@ function EvidenceRow({ item, onFocus, focus }: { item: EvidenceItem; onFocus: (s
         {open ? <ChevronDown className="mt-0.5 h-4 w-4 shrink-0 text-fg-3" /> : <ChevronRight className="mt-0.5 h-4 w-4 shrink-0 text-fg-3" />}
         <span className="min-w-0 flex-1">
           <span className="block text-[12.5px] text-fg-3">{item.label}</span>
-          <span className="block text-[14px] leading-snug text-fg">{item.value}</span>
+          <span className="block text-[14px] leading-snug text-fg"><MaskedValue value={item.value} /></span>
         </span>
         <span className={`mt-0.5 shrink-0 rounded px-1.5 py-0.5 text-[11px] font-medium ${b.cls}`}>{b.label}</span>
       </button>

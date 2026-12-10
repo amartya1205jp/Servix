@@ -107,22 +107,43 @@ export function MoodBadge({ value }: { value: string }) {
   return <MetaBadge testId="mood-badge" style={MOOD_STYLE[value] ?? [value, MOOD_STYLE.neutral[1]]} />;
 }
 
-// Masked values arrive from the server already masked ("••••••3852"); the full number never reaches the browser.
-// The bullet character is a small, low-set glyph in Inter (about 4.4 px of ink in a 7.9 px advance at 14 px, with its
-// centre ~1 px below the digits' centre), so a run of them looks loose and misaligned. Each run is drawn instead as
-// evenly sized CSS dots (.mask-dots in index.css) centred on the digits, and announced as "phone number ending in …".
-export function MaskedValue({ value }: { value: string }) {
-  const spoken = value.replace(/•+(\d+)/g, "phone number ending in $1").replace(/•+/g, "hidden digits");
-  return (
-    <span className="whitespace-nowrap">
-      <span className="sr-only">{spoken}</span>
-      <span aria-hidden="true" data-testid="masked-value">
-        {value.split(/(•+)/).map((part, i) => /^•+$/.test(part)
-          ? <span key={i} className="mask-dots" data-dots={part.length}>{Array.from({ length: part.length }, (_, k) => <span key={k} />)}</span>
-          : <Fragment key={i}>{part}</Fragment>)}
-      </span>
-    </span>
-  );
+// Masked values arrive from the server already masked: phones as "••••••3852", registrations as "KA05••56", the same
+// forms inside message text. Nothing hidden ever reaches the browser. The bullet character is a small, low-set glyph in
+// Inter (about 4.4 px of ink in a 7.9 px advance at 14 px, centred ~1 px below the digits' centre), so runs of it look
+// loose and misaligned. Each masked token is drawn instead with evenly sized CSS dots (.mask-dots in index.css) centred
+// on the digit midline, and read to screen readers as a short description. Text around the tokens is left as it is.
+// kind: "phone" for a phone-number field, "registration" for a registration field, "text" for free text.
+type MaskKind = "phone" | "registration" | "text";
+const MASKED = /(?<![A-Za-z0-9])([A-Z0-9]{4})••([A-Z0-9]{2})(?![A-Za-z0-9])|(•+)(\d+)|•{2,}/g;
+const HIDDEN: Record<MaskKind, string> = { phone: "phone number hidden", registration: "vehicle registration hidden", text: "hidden characters" };
+
+export function MaskedValue({ value, kind = "text" }: { value: string; kind?: MaskKind }) {
+  const out: ReactNode[] = [];
+  let last = 0;
+  for (const m of value.matchAll(MASKED)) {
+    const [token, regStart, regEnd, run, digits] = m, at = m.index;
+    if (at > last) out.push(<Fragment key={`t${last}`}>{value.slice(last, at)}</Fragment>);
+    const t = regStart
+      ? { type: "registration", label: `vehicle registration starting ${regStart} and ending ${regEnd}, partly hidden`, before: regStart, dots: 2, after: regEnd }
+      : digits
+        ? { type: kind === "phone" ? "phone" : "number", label: kind === "phone" ? `phone number ending in ${digits}` : `number ending in ${digits}, partly hidden`, before: "", dots: run.length, after: digits }
+        : { type: kind === "text" ? "hidden" : kind, label: HIDDEN[kind], before: "", dots: token.length, after: "" };
+    out.push(
+      <span key={`m${at}`} className="whitespace-nowrap">
+        <span className="sr-only">{t.label}</span>
+        <span aria-hidden="true" data-testid="masked-value" data-kind={t.type}>
+          {t.before}
+          <span className="mask-dots" data-dots={t.dots} data-lead={t.before ? "" : undefined} data-trail={t.after ? "" : undefined}>
+            {Array.from({ length: t.dots }, (_, k) => <span key={k} />)}
+          </span>
+          {t.after}
+        </span>
+      </span>,
+    );
+    last = at + token.length;
+  }
+  if (last < value.length) out.push(<Fragment key={`t${last}`}>{value.slice(last)}</Fragment>);
+  return <>{out}</>;
 }
 
 export function Kbd({ children }: { children: ReactNode }) {

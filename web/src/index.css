@@ -164,7 +164,9 @@ body { font-family: var(--font-sans); }
 }
 
 /* Masked digits: evenly sized dots, centred on the digit midline (Inter digits: ~0.364em above the baseline). */
-.mask-dots { display: inline-flex; align-items: center; gap: 0.14em; height: 0.3em; margin-right: 0.14em; vertical-align: 0.214em; }
+.mask-dots { display: inline-flex; align-items: center; gap: 0.14em; height: 0.3em; vertical-align: 0.214em; }
+.mask-dots[data-lead] { margin-left: 0.14em; }
+.mask-dots[data-trail] { margin-right: 0.14em; }
 .mask-dots > span { flex: none; width: 0.3em; height: 0.3em; border-radius: 9999px; background: currentColor; opacity: 0.8; }
 
 mark.evidence { background: rgba(54, 89, 217, 0.32); color: inherit; border-radius: 3px; box-shadow: 0 0 0 1px rgba(147, 167, 245, 0.55); padding: 0 2px; }

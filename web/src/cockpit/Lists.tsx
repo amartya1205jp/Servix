@@ -86,7 +86,7 @@ export function Appointments() {
                         <p className="text-fg" data-testid="next-step">{step.text}</p>
                         {step.evidence && (
                           <Link to={`/app/inbox/${r.thread_id}?msg=${step.evidence.message_id}`} className="focus-ring mt-1 block rounded text-[12.5px] leading-snug text-fg-3 hover:text-fg-2">
-                            <MessageSquareQuote className="mr-1 inline h-3.5 w-3.5 align-[-2px]" />{step.evidence.sender === "dealer" ? "Dealership" : "Customer"}: “{step.evidence.quote}”
+                            <MessageSquareQuote className="mr-1 inline h-3.5 w-3.5 align-[-2px]" />{step.evidence.sender === "dealer" ? "Dealership" : "Customer"}: “<MaskedValue value={step.evidence.quote} />”
                           </Link>
                         )}
                         {g.id === "needs-person" && step.detail && <p className="mt-1 text-[12.5px] text-fg-3">{step.detail}</p>}
@@ -153,7 +153,7 @@ function EscalationCard({ r }: { r: TicketRecord }) {
         <span className="truncate text-[12.5px] text-fg-3">Sample {r.thread_id} · {REQUEST_LABEL[t.intent]}</span>
       </div>
       {quotes.slice(0, 2).map((q, i) => (
-        <blockquote key={i} className="mb-2 rounded-xl border-l-2 border-[#e5484d]/50 bg-white/[0.035] px-4 py-2.5 text-[14.5px] leading-relaxed text-fg">“{q.quote}”
+        <blockquote key={i} className="mb-2 rounded-xl border-l-2 border-[#e5484d]/50 bg-white/[0.035] px-4 py-2.5 text-[14.5px] leading-relaxed text-fg">“<MaskedValue value={q.quote} />”
           <span className="mt-1 block text-[12px] text-fg-3">Customer · {fmtTime(q.ts)}</span></blockquote>
       ))}
       <p className="mb-4 mt-4 text-[14.5px] text-fg"><span className="text-fg-3">Next step: </span>{nextStepFor(r).text}</p>
@@ -272,7 +272,7 @@ function OpportunityCard({ r, o }: { r: TicketRecord; o: SalesOpportunity }) {
             <p className="eyebrow mb-2">The customer said</p>
             <Link to={`/app/inbox/${r.thread_id}${o.quote.message_id ? `?msg=${o.quote.message_id}` : ""}`}
               className="focus-ring block rounded-xl border-l-2 border-[#ff873e]/45 bg-white/[0.035] px-4 py-3 text-[15px] leading-relaxed text-fg hover:bg-white/[0.06]" data-testid="sales-quote">
-              “{o.quote.quote}”
+              “<MaskedValue value={o.quote.quote} />”
               <span className="mt-1 block text-[12px] text-fg-3">Customer{o.quote.ts ? ` · ${fmtTime(o.quote.ts)}` : ""}{o.quote.message_id ? ` · message ${o.quote.message_id.replace("m", "")}` : ""}</span>
             </Link>
             {(o.preferences.length > 0 || o.vehicle_facts.length > 0) && (
@@ -288,8 +288,8 @@ function OpportunityCard({ r, o }: { r: TicketRecord; o: SalesOpportunity }) {
           </div>
           <dl className="divide-y divide-white/[0.06] self-start rounded-xl border hairline px-4 py-1">
             <Fact label="Customer" basis={o.customer_id ? "Dealership records" : "Not in records"}>{o.customer_id ?? "Not identified"}</Fact>
-            <Fact label="Contact" basis="Masked">{o.contact.length ? o.contact.map((c, i) => <Fragment key={c}>{i > 0 && ", "}<MaskedValue value={c} /></Fragment>) : "Not given"}</Fact>
-            <Fact label="Current vehicle" basis={o.vehicle ? basis(o.vehicle.basis) : "Not established"}>{o.vehicle ? [o.vehicle.value, o.vehicle.reg].filter(Boolean).join(" · ") : "Not known"}</Fact>
+            <Fact label="Contact" basis="Masked">{o.contact.length ? o.contact.map((c, i) => <Fragment key={c}>{i > 0 && ", "}<MaskedValue value={c} kind="phone" /></Fragment>) : "Not given"}</Fact>
+            <Fact label="Current vehicle" basis={o.vehicle ? basis(o.vehicle.basis) : "Not established"}>{o.vehicle ? <>{o.vehicle.value}{o.vehicle.reg && <> · <MaskedValue value={o.vehicle.reg} kind="registration" /></>}</> : "Not known"}</Fact>
             <Fact label="Interest" basis="Servix worked out">{o.category_label}</Fact>
             <Fact label="Service side" basis="Unchanged">{REQUEST_LABEL[o.service_request] ?? o.service_request} · {statusOf(r.ticket, r.handover).label}</Fact>
           </dl>

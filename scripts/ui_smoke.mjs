@@ -488,9 +488,9 @@ try {
           glyphs: v.textContent.includes("•"), digits: (v.textContent.match(/\\d{4}$/) || [""])[0],
           label: v.parentElement.querySelector(".sr-only")?.textContent || "" }; }); })()`);
     await open("/app/sales");
-    const sales = await inspect('[data-opportunity] [data-testid="masked-value"]');
+    const sales = await inspect('[data-opportunity] [data-testid="masked-value"][data-kind="phone"]');
     await open("/app/inbox/D047");
-    const timeline = await inspect('ol [data-testid="masked-value"]');
+    const timeline = await inspect('ol [data-testid="masked-value"][data-kind="phone"]');
     for (const [where, list] of [["sales card", sales], ["conversation header", timeline]]) {
       assert(list && list.length, `${where}: no masked value rendered`);
       for (const v of list) {
@@ -500,6 +500,43 @@ try {
       }
     }
     assert(!/\+91\d{10}|\b[6-9]\d{9}\b/.test(await text()), "a full phone number is visible");
+  });
+
+  await check("masked registrations: KA05 + two even CSS dots + 56, accessible label, no bullet glyphs (every location)", async () => {
+    const inspect = (sel) => js(`(() => [...document.querySelectorAll(${JSON.stringify(sel)})].map((v) => {
+      const box = v.querySelector(".mask-dots"), dots = [...box.children].map((d) => d.getBoundingClientRect()), cs = getComputedStyle(box);
+      const fs = parseFloat(getComputedStyle(v).fontSize);
+      return { text: v.textContent, dots: dots.length, sizes: [...new Set(dots.map((b) => (b.width / fs).toFixed(3) + "x" + (b.height / fs).toFixed(3)))],
+        gaps: [...new Set(dots.slice(1).map((b, i) => ((b.left - dots[i].right) / fs).toFixed(3)))],
+        margins: [(parseFloat(cs.marginLeft) / fs).toFixed(3), (parseFloat(cs.marginRight) / fs).toFixed(3)],
+        label: v.parentElement.querySelector(".sr-only")?.textContent || "" }; }))()`);
+    // Visible text nodes only: screen-reader labels and the plain-text summary preview (copied as is) are left out.
+    const glyphs = () => js(`(() => { const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); const hits = [];
+      while (w.nextNode()) { const n = w.currentNode; if (n.textContent.includes("•") && !n.parentElement.closest(".sr-only, pre")) hits.push(n.textContent.slice(0, 60)); }
+      return hits; })()`);
+    const sel = '[data-testid="masked-value"][data-kind="registration"]';
+    const found = {};
+    for (const [where, path, scope] of [["sales card", "/app/sales", "[data-opportunity]"], ["conversation facts", "/app/inbox/D017", '[data-fact="Vehicle"]'],
+      ["message text", "/app/inbox/D017", "ol"], ["evidence panel", "/app/inbox/D017", 'aside[aria-label="Details and evidence"]'], ["settings example", "/app/settings", "main"]]) {
+      await open(path);
+      found[where] = await inspect(`${scope} ${sel}`);
+      assert(found[where].length, `${where}: no masked registration rendered`);
+      for (const v of found[where]) {
+        const m = /^([A-Z0-9]{4})([A-Z0-9]{2})$/.exec(v.text);
+        assert(m && v.dots === 2, `${where}: not 4 characters + 2 dots + 2 characters ${JSON.stringify(v)}`);
+        const near = (x, want) => Math.abs(parseFloat(x) - want) < 0.006;
+        assert(v.sizes.length === 1 && v.sizes[0].split("x").every((x) => near(x, 0.3)) && v.gaps.length === 1 && near(v.gaps[0], 0.14)
+          && v.margins.every((x) => near(x, 0.14)), `${where}: dots or spacing ${JSON.stringify(v)}`);
+        assert(v.label === `vehicle registration starting ${m[1]} and ending ${m[2]}, partly hidden`, `${where}: accessible label ${v.label}`);
+      }
+      const left = await glyphs();
+      assert(!left.length, `${where}: bullet glyphs still visible ${JSON.stringify(left)}`);
+    }
+    // Same dot treatment as phone numbers (same em-based size and gap).
+    await open("/app/sales");
+    const phone = (await js(`(() => { const v = document.querySelector('[data-kind="phone"]'); const fs = parseFloat(getComputedStyle(v).fontSize);
+      const d = [...v.querySelectorAll(".mask-dots > span")].map((b) => b.getBoundingClientRect()); return [d[0].width / fs, (d[1].left - d[0].right) / fs]; })()`));
+    assert(Math.abs(phone[0] - 0.3) < 0.006 && Math.abs(phone[1] - 0.14) < 0.006, `phone dots differ: ${phone}`);
   });
 
   await check("sales: follow-up actions update status, counts and wording; summary copies exactly", async () => {
